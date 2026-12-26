@@ -1,0 +1,186 @@
+{
+ "id": "valencia",
+ "name": {
+  "local": "València",
+  "en": "Valencia"
+ },
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "box": {
+  "west": -0.43,
+  "south": 39.43,
+  "east": -0.31,
+  "north": 39.52
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Ajuntament de València, Bancos en vía pública",
+   "licence": "CC BY 4.0",
+   "url": "https://opendata.vlci.valencia.es/dataset/bancs-en-via-publica-bancos-en-via-publica",
+   "date": "2026-10-14"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4086/3115",
+   "bytes": 163462,
+   "gzip": 118464,
+   "brotli": 117029,
+   "seats": 151,
+   "places": 248,
+   "ways": 4213
+  },
+  {
+   "key": "13/4087/3115",
+   "bytes": 97757,
+   "gzip": 69749,
+   "brotli": 68597,
+   "seats": 66,
+   "places": 116,
+   "ways": 2352
+  },
+  {
+   "key": "13/4088/3115",
+   "bytes": 56079,
+   "gzip": 41759,
+   "brotli": 40908,
+   "seats": 24,
+   "places": 36,
+   "ways": 1430
+  },
+  {
+   "key": "13/4086/3116",
+   "bytes": 262984,
+   "gzip": 189628,
+   "brotli": 187664,
+   "seats": 852,
+   "places": 425,
+   "ways": 6914
+  },
+  {
+   "key": "13/4087/3116",
+   "bytes": 425996,
+   "gzip": 298012,
+   "brotli": 295865,
+   "seats": 2567,
+   "places": 1285,
+   "ways": 10629
+  },
+  {
+   "key": "13/4088/3116",
+   "bytes": 139856,
+   "gzip": 101379,
+   "brotli": 99825,
+   "seats": 844,
+   "places": 324,
+   "ways": 3518
+  },
+  {
+   "key": "13/4086/3117",
+   "bytes": 200219,
+   "gzip": 141441,
+   "brotli": 139937,
+   "seats": 365,
+   "places": 256,
+   "ways": 6104
+  },
+  {
+   "key": "13/4087/3117",
+   "bytes": 377327,
+   "gzip": 267395,
+   "brotli": 264952,
+   "seats": 2038,
+   "places": 1008,
+   "ways": 10055
+  },
+  {
+   "key": "13/4088/3117",
+   "bytes": 155873,
+   "gzip": 113426,
+   "brotli": 112009,
+   "seats": 767,
+   "places": 394,
+   "ways": 3723
+  },
+  {
+   "key": "13/4086/3118",
+   "bytes": 243371,
+   "gzip": 169368,
+   "brotli": 167274,
+   "seats": 1034,
+   "places": 177,
+   "ways": 6887
+  },
+  {
+   "key": "13/4087/3118",
+   "bytes": 144651,
+   "gzip": 102541,
+   "brotli": 101006,
+   "seats": 399,
+   "places": 169,
+   "ways": 3847
+  },
+  {
+   "key": "13/4088/3118",
+   "bytes": 29374,
+   "gzip": 22060,
+   "brotli": 21762,
+   "seats": 59,
+   "places": 22,
+   "ways": 687
+  }
+ ],
+ "seats": {
+  "kept": 9166,
+  "fromOsm": 3973,
+  "fromLists": {
+   "valencia": 5489
+  },
+  "merged": 296,
+  "dropped": {
+   "railway platform": 83,
+   "same stop twice": 35,
+   "next to a bench": 16,
+   "no way near": 105,
+   "blocked": 209,
+   "valencia: no way near": 64,
+   "access": 7,
+   "indoor": 20,
+   "other level": 3,
+   "valencia: blocked": 199,
+   "valencia: other level": 11,
+   "level": 1
+  }
+ },
+ "places": {
+  "kept": 4460,
+  "dropped": {
+   "no way near": 13,
+   "level": 37,
+   "blocked": 35,
+   "no path in park": 272,
+   "access": 13,
+   "disused": 2,
+   "indoor": 46,
+   "other level": 5
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 382,
+  "access": 663,
+  "main road without a pavement": 86,
+  "cars only": 38,
+  "driveway": 949,
+  "road tunnel": 84,
+  "cycle path": 3599,
+  "indoor": 148,
+  "moving walkway": 21
+ }
+}

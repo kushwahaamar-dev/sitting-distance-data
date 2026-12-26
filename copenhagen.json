@@ -1,0 +1,211 @@
+{
+ "id": "copenhagen",
+ "name": {
+  "local": "København",
+  "en": "Copenhagen"
+ },
+ "country": "DK",
+ "tz": "Europe/Copenhagen",
+ "box": {
+  "west": 12.5,
+  "south": 55.63,
+  "east": 12.65,
+  "north": 55.72
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4380/2562",
+   "bytes": 78618,
+   "gzip": 61380,
+   "brotli": 60470,
+   "seats": 215,
+   "places": 156,
+   "ways": 1955
+  },
+  {
+   "key": "13/4381/2562",
+   "bytes": 137018,
+   "gzip": 106246,
+   "brotli": 104957,
+   "seats": 418,
+   "places": 272,
+   "ways": 3917
+  },
+  {
+   "key": "13/4382/2562",
+   "bytes": 91577,
+   "gzip": 72097,
+   "brotli": 70920,
+   "seats": 282,
+   "places": 237,
+   "ways": 2628
+  },
+  {
+   "key": "13/4383/2562",
+   "bytes": 4725,
+   "gzip": 3628,
+   "brotli": 3553,
+   "seats": 1,
+   "places": 8,
+   "ways": 108
+  },
+  {
+   "key": "13/4380/2563",
+   "bytes": 113332,
+   "gzip": 88536,
+   "brotli": 87256,
+   "seats": 315,
+   "places": 321,
+   "ways": 3144
+  },
+  {
+   "key": "13/4381/2563",
+   "bytes": 182745,
+   "gzip": 139815,
+   "brotli": 137591,
+   "seats": 1081,
+   "places": 651,
+   "ways": 4649
+  },
+  {
+   "key": "13/4382/2563",
+   "bytes": 183987,
+   "gzip": 139240,
+   "brotli": 136928,
+   "seats": 1300,
+   "places": 637,
+   "ways": 4853
+  },
+  {
+   "key": "13/4383/2563",
+   "bytes": 14040,
+   "gzip": 11186,
+   "brotli": 10940,
+   "seats": 5,
+   "places": 19,
+   "ways": 346
+  },
+  {
+   "key": "13/4380/2564",
+   "bytes": 121262,
+   "gzip": 93356,
+   "brotli": 91891,
+   "seats": 333,
+   "places": 290,
+   "ways": 3461
+  },
+  {
+   "key": "13/4381/2564",
+   "bytes": 179146,
+   "gzip": 136320,
+   "brotli": 134426,
+   "seats": 910,
+   "places": 531,
+   "ways": 4827
+  },
+  {
+   "key": "13/4382/2564",
+   "bytes": 186792,
+   "gzip": 142856,
+   "brotli": 140966,
+   "seats": 958,
+   "places": 478,
+   "ways": 5272
+  },
+  {
+   "key": "13/4383/2564",
+   "bytes": 57110,
+   "gzip": 44771,
+   "brotli": 43989,
+   "seats": 137,
+   "places": 141,
+   "ways": 1633
+  },
+  {
+   "key": "13/4380/2565",
+   "bytes": 63091,
+   "gzip": 49469,
+   "brotli": 48903,
+   "seats": 109,
+   "places": 103,
+   "ways": 1745
+  },
+  {
+   "key": "13/4381/2565",
+   "bytes": 95318,
+   "gzip": 72709,
+   "brotli": 71672,
+   "seats": 230,
+   "places": 129,
+   "ways": 2551
+  },
+  {
+   "key": "13/4382/2565",
+   "bytes": 103715,
+   "gzip": 79902,
+   "brotli": 78963,
+   "seats": 309,
+   "places": 155,
+   "ways": 2846
+  },
+  {
+   "key": "13/4383/2565",
+   "bytes": 91276,
+   "gzip": 71179,
+   "brotli": 70312,
+   "seats": 161,
+   "places": 188,
+   "ways": 2652
+  }
+ ],
+ "seats": {
+  "kept": 6764,
+  "fromOsm": 6764,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "next to a bench": 23,
+   "no way near": 246,
+   "blocked": 173,
+   "railway platform": 36,
+   "level": 48,
+   "same stop twice": 47,
+   "access": 1,
+   "other level": 13
+  }
+ },
+ "places": {
+  "kept": 4316,
+  "dropped": {
+   "level": 111,
+   "no path in park": 576,
+   "access": 111,
+   "blocked": 42,
+   "no way near": 18,
+   "indoor": 18,
+   "other level": 1,
+   "disused": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1528,
+  "main road without a pavement": 7,
+  "access": 2596,
+  "driveway": 3626,
+  "area": 4,
+  "indoor": 319,
+  "road tunnel": 108,
+  "moving walkway": 179,
+  "bridleway": 1,
+  "cars only": 8
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "id": "tokyo",
+ "name": {
+  "local": "東京",
+  "en": "Tokyo"
+ },
+ "country": "JP",
+ "tz": "Asia/Tokyo",
+ "box": {
+  "west": 139.707,
+  "south": 35.662,
+  "east": 139.773,
+  "north": 35.708
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/7275/3225",
+   "bytes": 340596,
+   "gzip": 255645,
+   "brotli": 254560,
+   "seats": 278,
+   "places": 1795,
+   "ways": 9600
+  },
+  {
+   "key": "13/7276/3225",
+   "bytes": 529030,
+   "gzip": 400562,
+   "brotli": 399565,
+   "seats": 480,
+   "places": 2755,
+   "ways": 15354
+  },
+  {
+   "key": "13/7275/3226",
+   "bytes": 355751,
+   "gzip": 270472,
+   "brotli": 268782,
+   "seats": 242,
+   "places": 1962,
+   "ways": 9640
+  },
+  {
+   "key": "13/7276/3226",
+   "bytes": 343023,
+   "gzip": 255977,
+   "brotli": 254909,
+   "seats": 424,
+   "places": 1548,
+   "ways": 10469
+  }
+ ],
+ "seats": {
+  "kept": 1424,
+  "fromOsm": 1424,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 129,
+   "indoor": 33,
+   "same stop twice": 11,
+   "next to a bench": 7,
+   "blocked": 36,
+   "no way near": 45,
+   "railway platform": 3
+  }
+ },
+ "places": {
+  "kept": 8060,
+  "dropped": {
+   "level": 765,
+   "access": 54,
+   "indoor": 45,
+   "blocked": 19,
+   "other level": 4,
+   "no way near": 19,
+   "no path in park": 182,
+   "disused": 11
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1475,
+  "main road without a pavement": 13,
+  "road tunnel": 261,
+  "access": 1330,
+  "driveway": 1143,
+  "cycle path": 113,
+  "moving walkway": 580,
+  "area": 6,
+  "indoor": 2883
+ }
+}

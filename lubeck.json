@@ -1,0 +1,175 @@
+{
+ "id": "lubeck",
+ "name": {
+  "local": "Lübeck",
+  "en": "Lübeck"
+ },
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "box": {
+  "west": 10.634,
+  "south": 53.834,
+  "east": 10.74,
+  "north": 53.898
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4337/2634",
+   "bytes": 18232,
+   "gzip": 14367,
+   "brotli": 14074,
+   "seats": 9,
+   "places": 15,
+   "ways": 351
+  },
+  {
+   "key": "13/4338/2634",
+   "bytes": 68023,
+   "gzip": 52914,
+   "brotli": 51969,
+   "seats": 68,
+   "places": 132,
+   "ways": 1838
+  },
+  {
+   "key": "13/4339/2634",
+   "bytes": 60682,
+   "gzip": 47490,
+   "brotli": 46887,
+   "seats": 105,
+   "places": 96,
+   "ways": 1705
+  },
+  {
+   "key": "13/4340/2634",
+   "bytes": 19436,
+   "gzip": 15525,
+   "brotli": 15242,
+   "seats": 21,
+   "places": 30,
+   "ways": 467
+  },
+  {
+   "key": "13/4337/2635",
+   "bytes": 34031,
+   "gzip": 26938,
+   "brotli": 26488,
+   "seats": 13,
+   "places": 61,
+   "ways": 727
+  },
+  {
+   "key": "13/4338/2635",
+   "bytes": 112804,
+   "gzip": 87920,
+   "brotli": 86786,
+   "seats": 178,
+   "places": 256,
+   "ways": 3399
+  },
+  {
+   "key": "13/4339/2635",
+   "bytes": 138319,
+   "gzip": 106213,
+   "brotli": 104635,
+   "seats": 506,
+   "places": 428,
+   "ways": 3866
+  },
+  {
+   "key": "13/4340/2635",
+   "bytes": 45864,
+   "gzip": 35861,
+   "brotli": 35166,
+   "seats": 116,
+   "places": 65,
+   "ways": 1147
+  },
+  {
+   "key": "13/4337/2636",
+   "bytes": 29635,
+   "gzip": 23083,
+   "brotli": 22808,
+   "seats": 42,
+   "places": 57,
+   "ways": 773
+  },
+  {
+   "key": "13/4338/2636",
+   "bytes": 51092,
+   "gzip": 40234,
+   "brotli": 39500,
+   "seats": 41,
+   "places": 83,
+   "ways": 1395
+  },
+  {
+   "key": "13/4339/2636",
+   "bytes": 91656,
+   "gzip": 71007,
+   "brotli": 70012,
+   "seats": 277,
+   "places": 158,
+   "ways": 2719
+  },
+  {
+   "key": "13/4340/2636",
+   "bytes": 40947,
+   "gzip": 31829,
+   "brotli": 31367,
+   "seats": 52,
+   "places": 33,
+   "ways": 1135
+  }
+ ],
+ "seats": {
+  "kept": 1428,
+  "fromOsm": 1428,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "next to a bench": 3,
+   "no way near": 59,
+   "blocked": 9,
+   "same stop twice": 67,
+   "railway platform": 5,
+   "level": 19,
+   "disused": 1,
+   "other level": 3
+  }
+ },
+ "places": {
+  "kept": 1414,
+  "dropped": {
+   "disused": 2,
+   "access": 15,
+   "blocked": 12,
+   "no way near": 6,
+   "no path in park": 22,
+   "level": 25,
+   "other level": 2,
+   "indoor": 4
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 762,
+  "access": 2031,
+  "driveway": 1926,
+  "cycle path": 131,
+  "bridleway": 31,
+  "area": 7,
+  "road tunnel": 81,
+  "indoor": 138,
+  "moving walkway": 1,
+  "main road without a pavement": 1
+ }
+}

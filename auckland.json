@@ -1,0 +1,177 @@
+{
+ "id": "auckland",
+ "name": {
+  "local": "Tāmaki Makaurau",
+  "en": "Auckland"
+ },
+ "country": "NZ",
+ "tz": "Pacific/Auckland",
+ "box": {
+  "west": 174.703,
+  "south": -36.906,
+  "east": 174.827,
+  "north": -36.824
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/8071/4998",
+   "bytes": 41060,
+   "gzip": 30829,
+   "brotli": 30227,
+   "seats": 49,
+   "places": 86,
+   "ways": 800
+  },
+  {
+   "key": "13/8072/4998",
+   "bytes": 90503,
+   "gzip": 67552,
+   "brotli": 66277,
+   "seats": 322,
+   "places": 195,
+   "ways": 2582
+  },
+  {
+   "key": "13/8073/4998",
+   "bytes": 79446,
+   "gzip": 58489,
+   "brotli": 57484,
+   "seats": 142,
+   "places": 196,
+   "ways": 1809
+  },
+  {
+   "key": "13/8074/4998",
+   "bytes": 2260,
+   "gzip": 1746,
+   "brotli": 1794,
+   "seats": 0,
+   "places": 0,
+   "ways": 25
+  },
+  {
+   "key": "13/8071/4999",
+   "bytes": 101712,
+   "gzip": 74896,
+   "brotli": 74187,
+   "seats": 214,
+   "places": 196,
+   "ways": 3186
+  },
+  {
+   "key": "13/8072/4999",
+   "bytes": 335370,
+   "gzip": 243674,
+   "brotli": 241410,
+   "seats": 605,
+   "places": 1005,
+   "ways": 10606
+  },
+  {
+   "key": "13/8073/4999",
+   "bytes": 171275,
+   "gzip": 127752,
+   "brotli": 126007,
+   "seats": 300,
+   "places": 456,
+   "ways": 4915
+  },
+  {
+   "key": "13/8074/4999",
+   "bytes": 161611,
+   "gzip": 118686,
+   "brotli": 117299,
+   "seats": 152,
+   "places": 357,
+   "ways": 3682
+  },
+  {
+   "key": "13/8071/5000",
+   "bytes": 202498,
+   "gzip": 147877,
+   "brotli": 146355,
+   "seats": 241,
+   "places": 412,
+   "ways": 5720
+  },
+  {
+   "key": "13/8072/5000",
+   "bytes": 199038,
+   "gzip": 145638,
+   "brotli": 144104,
+   "seats": 175,
+   "places": 480,
+   "ways": 5020
+  },
+  {
+   "key": "13/8073/5000",
+   "bytes": 214832,
+   "gzip": 157624,
+   "brotli": 155777,
+   "seats": 84,
+   "places": 413,
+   "ways": 6161
+  },
+  {
+   "key": "13/8074/5000",
+   "bytes": 253696,
+   "gzip": 185318,
+   "brotli": 183567,
+   "seats": 143,
+   "places": 334,
+   "ways": 6914
+  }
+ ],
+ "seats": {
+  "kept": 2427,
+  "fromOsm": 2427,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "access": 28,
+   "level": 34,
+   "next to a bench": 15,
+   "same stop twice": 10,
+   "other level": 6,
+   "no way near": 216,
+   "blocked": 19,
+   "railway platform": 22,
+   "indoor": 2
+  }
+ },
+ "places": {
+  "kept": 4130,
+  "dropped": {
+   "access": 106,
+   "no path in park": 124,
+   "level": 37,
+   "no way near": 16,
+   "other level": 3,
+   "indoor": 3,
+   "disused": 6,
+   "blocked": 7
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 4229,
+  "main road without a pavement": 4,
+  "access": 13241,
+  "driveway": 4867,
+  "cycle path": 407,
+  "cars only": 7,
+  "indoor": 170,
+  "area": 6,
+  "road tunnel": 70,
+  "moving walkway": 43,
+  "bridleway": 22
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "id": "cambridge",
+ "name": {
+  "local": "Cambridge",
+  "en": "Cambridge"
+ },
+ "country": "GB",
+ "tz": "Europe/London",
+ "box": {
+  "west": 0.069,
+  "south": 52.178,
+  "east": 0.171,
+  "north": 52.232
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4097/2697",
+   "bytes": 38401,
+   "gzip": 29266,
+   "brotli": 28750,
+   "seats": 109,
+   "places": 40,
+   "ways": 1016
+  },
+  {
+   "key": "13/4098/2697",
+   "bytes": 134348,
+   "gzip": 102519,
+   "brotli": 101340,
+   "seats": 263,
+   "places": 132,
+   "ways": 3966
+  },
+  {
+   "key": "13/4099/2697",
+   "bytes": 110562,
+   "gzip": 84625,
+   "brotli": 83495,
+   "seats": 146,
+   "places": 151,
+   "ways": 3270
+  },
+  {
+   "key": "13/4097/2698",
+   "bytes": 31063,
+   "gzip": 24191,
+   "brotli": 23806,
+   "seats": 27,
+   "places": 17,
+   "ways": 813
+  },
+  {
+   "key": "13/4098/2698",
+   "bytes": 102478,
+   "gzip": 77908,
+   "brotli": 76611,
+   "seats": 308,
+   "places": 335,
+   "ways": 2759
+  },
+  {
+   "key": "13/4099/2698",
+   "bytes": 129464,
+   "gzip": 99467,
+   "brotli": 97931,
+   "seats": 243,
+   "places": 287,
+   "ways": 3692
+  },
+  {
+   "key": "13/4097/2699",
+   "bytes": 19381,
+   "gzip": 15065,
+   "brotli": 14693,
+   "seats": 57,
+   "places": 27,
+   "ways": 398
+  },
+  {
+   "key": "13/4098/2699",
+   "bytes": 63108,
+   "gzip": 48930,
+   "brotli": 48188,
+   "seats": 135,
+   "places": 103,
+   "ways": 1684
+  },
+  {
+   "key": "13/4099/2699",
+   "bytes": 67438,
+   "gzip": 52097,
+   "brotli": 51397,
+   "seats": 207,
+   "places": 129,
+   "ways": 1766
+  }
+ ],
+ "seats": {
+  "kept": 1495,
+  "fromOsm": 1495,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 8,
+   "access": 7,
+   "next to a bench": 12,
+   "no way near": 311,
+   "blocked": 67,
+   "railway platform": 17,
+   "same stop twice": 16,
+   "other level": 4
+  }
+ },
+ "places": {
+  "kept": 1221,
+  "dropped": {
+   "no way near": 21,
+   "no path in park": 97,
+   "blocked": 11,
+   "level": 6,
+   "indoor": 17,
+   "access": 36,
+   "disused": 3
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 365,
+  "main road without a pavement": 43,
+  "access": 3945,
+  "driveway": 418,
+  "road tunnel": 32,
+  "bridleway": 5,
+  "indoor": 92,
+  "area": 71,
+  "moving walkway": 12
+ }
+}

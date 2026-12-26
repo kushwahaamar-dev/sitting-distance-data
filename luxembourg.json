@@ -1,0 +1,119 @@
+{
+ "id": "luxembourg",
+ "name": {
+  "local": "Lëtzebuerg",
+  "en": "Luxembourg"
+ },
+ "country": "LU",
+ "tz": "Europe/Luxembourg",
+ "box": {
+  "west": 6.081,
+  "south": 49.584,
+  "east": 6.179,
+  "north": 49.638
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4234/2791",
+   "bytes": 80650,
+   "gzip": 62612,
+   "brotli": 61590,
+   "seats": 190,
+   "places": 124,
+   "ways": 1868
+  },
+  {
+   "key": "13/4235/2791",
+   "bytes": 165850,
+   "gzip": 127463,
+   "brotli": 125558,
+   "seats": 606,
+   "places": 369,
+   "ways": 4398
+  },
+  {
+   "key": "13/4236/2791",
+   "bytes": 96150,
+   "gzip": 73944,
+   "brotli": 72925,
+   "seats": 313,
+   "places": 198,
+   "ways": 2495
+  },
+  {
+   "key": "13/4234/2792",
+   "bytes": 65458,
+   "gzip": 51173,
+   "brotli": 50438,
+   "seats": 208,
+   "places": 125,
+   "ways": 1586
+  },
+  {
+   "key": "13/4235/2792",
+   "bytes": 177947,
+   "gzip": 135467,
+   "brotli": 133549,
+   "seats": 586,
+   "places": 430,
+   "ways": 4889
+  },
+  {
+   "key": "13/4236/2792",
+   "bytes": 41770,
+   "gzip": 32376,
+   "brotli": 31795,
+   "seats": 102,
+   "places": 27,
+   "ways": 813
+  }
+ ],
+ "seats": {
+  "kept": 2005,
+  "fromOsm": 2005,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "next to a bench": 5,
+   "no way near": 73,
+   "blocked": 31,
+   "access": 2,
+   "railway platform": 35,
+   "same stop twice": 16,
+   "level": 1,
+   "disused": 1
+  }
+ },
+ "places": {
+  "kept": 1273,
+  "dropped": {
+   "level": 13,
+   "no path in park": 25,
+   "blocked": 5,
+   "indoor": 13,
+   "access": 5,
+   "disused": 1,
+   "no way near": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1099,
+  "access": 1429,
+  "driveway": 464,
+  "main road without a pavement": 41,
+  "road tunnel": 46,
+  "cycle path": 90,
+  "indoor": 55,
+  "moving walkway": 19,
+  "area": 12
+ }
+}

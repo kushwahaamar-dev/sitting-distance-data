@@ -1,0 +1,350 @@
+{
+ "id": "madrid",
+ "name": {
+  "local": "Madrid",
+  "en": "Madrid"
+ },
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "box": {
+  "west": -3.8,
+  "south": 40.35,
+  "east": -3.6,
+  "north": 40.5
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-24"
+  },
+  {
+   "name": "Ayuntamiento de Madrid",
+   "licence": "Ayuntamiento de Madrid, condiciones generales de reutilización",
+   "url": "https://datos.madrid.es/dataset/300095-0-mobiliario-bancos",
+   "date": "2026-12-18"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4009/3086",
+   "bytes": 1312,
+   "gzip": 1053,
+   "brotli": 991,
+   "seats": 0,
+   "places": 1,
+   "ways": 48
+  },
+  {
+   "key": "13/4010/3086",
+   "bytes": 83440,
+   "gzip": 61185,
+   "brotli": 60173,
+   "seats": 88,
+   "places": 15,
+   "ways": 1104
+  },
+  {
+   "key": "13/4011/3086",
+   "bytes": 245938,
+   "gzip": 175965,
+   "brotli": 174020,
+   "seats": 2530,
+   "places": 496,
+   "ways": 5604
+  },
+  {
+   "key": "13/4012/3086",
+   "bytes": 294832,
+   "gzip": 213846,
+   "brotli": 211985,
+   "seats": 1804,
+   "places": 514,
+   "ways": 7680
+  },
+  {
+   "key": "13/4013/3086",
+   "bytes": 188087,
+   "gzip": 132815,
+   "brotli": 131364,
+   "seats": 1971,
+   "places": 183,
+   "ways": 4024
+  },
+  {
+   "key": "13/4014/3086",
+   "bytes": 32066,
+   "gzip": 23862,
+   "brotli": 23529,
+   "seats": 1,
+   "places": 26,
+   "ways": 702
+  },
+  {
+   "key": "13/4009/3087",
+   "bytes": 127927,
+   "gzip": 93634,
+   "brotli": 92331,
+   "seats": 681,
+   "places": 281,
+   "ways": 2903
+  },
+  {
+   "key": "13/4010/3087",
+   "bytes": 116330,
+   "gzip": 85457,
+   "brotli": 84210,
+   "seats": 407,
+   "places": 111,
+   "ways": 2233
+  },
+  {
+   "key": "13/4011/3087",
+   "bytes": 501544,
+   "gzip": 359522,
+   "brotli": 356260,
+   "seats": 4908,
+   "places": 1279,
+   "ways": 12114
+  },
+  {
+   "key": "13/4012/3087",
+   "bytes": 360250,
+   "gzip": 259488,
+   "brotli": 256798,
+   "seats": 3965,
+   "places": 950,
+   "ways": 8244
+  },
+  {
+   "key": "13/4013/3087",
+   "bytes": 324913,
+   "gzip": 233019,
+   "brotli": 230693,
+   "seats": 2977,
+   "places": 437,
+   "ways": 8008
+  },
+  {
+   "key": "13/4014/3087",
+   "bytes": 223486,
+   "gzip": 161383,
+   "brotli": 159428,
+   "seats": 1657,
+   "places": 308,
+   "ways": 6046
+  },
+  {
+   "key": "13/4009/3088",
+   "bytes": 187375,
+   "gzip": 138122,
+   "brotli": 136180,
+   "seats": 298,
+   "places": 373,
+   "ways": 3992
+  },
+  {
+   "key": "13/4010/3088",
+   "bytes": 178950,
+   "gzip": 132413,
+   "brotli": 130658,
+   "seats": 412,
+   "places": 10,
+   "ways": 2832
+  },
+  {
+   "key": "13/4011/3088",
+   "bytes": 485249,
+   "gzip": 341143,
+   "brotli": 338022,
+   "seats": 5725,
+   "places": 2067,
+   "ways": 11226
+  },
+  {
+   "key": "13/4012/3088",
+   "bytes": 445579,
+   "gzip": 315016,
+   "brotli": 312159,
+   "seats": 6246,
+   "places": 1479,
+   "ways": 9422
+  },
+  {
+   "key": "13/4013/3088",
+   "bytes": 349965,
+   "gzip": 250465,
+   "brotli": 247961,
+   "seats": 4609,
+   "places": 751,
+   "ways": 7085
+  },
+  {
+   "key": "13/4014/3088",
+   "bytes": 176414,
+   "gzip": 128749,
+   "brotli": 127096,
+   "seats": 725,
+   "places": 247,
+   "ways": 4118
+  },
+  {
+   "key": "13/4009/3089",
+   "bytes": 127358,
+   "gzip": 93334,
+   "brotli": 92327,
+   "seats": 340,
+   "places": 148,
+   "ways": 2653
+  },
+  {
+   "key": "13/4010/3089",
+   "bytes": 371057,
+   "gzip": 261290,
+   "brotli": 257904,
+   "seats": 3865,
+   "places": 932,
+   "ways": 8518
+  },
+  {
+   "key": "13/4011/3089",
+   "bytes": 441633,
+   "gzip": 309073,
+   "brotli": 306349,
+   "seats": 5763,
+   "places": 1736,
+   "ways": 9710
+  },
+  {
+   "key": "13/4012/3089",
+   "bytes": 438503,
+   "gzip": 309823,
+   "brotli": 306649,
+   "seats": 5585,
+   "places": 1143,
+   "ways": 10614
+  },
+  {
+   "key": "13/4013/3089",
+   "bytes": 395817,
+   "gzip": 277537,
+   "brotli": 274953,
+   "seats": 5870,
+   "places": 755,
+   "ways": 9495
+  },
+  {
+   "key": "13/4014/3089",
+   "bytes": 128597,
+   "gzip": 94502,
+   "brotli": 93462,
+   "seats": 877,
+   "places": 109,
+   "ways": 3135
+  },
+  {
+   "key": "13/4009/3090",
+   "bytes": 117803,
+   "gzip": 87871,
+   "brotli": 86828,
+   "seats": 223,
+   "places": 199,
+   "ways": 2794
+  },
+  {
+   "key": "13/4010/3090",
+   "bytes": 257836,
+   "gzip": 185390,
+   "brotli": 183694,
+   "seats": 2345,
+   "places": 506,
+   "ways": 6185
+  },
+  {
+   "key": "13/4011/3090",
+   "bytes": 356204,
+   "gzip": 250777,
+   "brotli": 248633,
+   "seats": 4481,
+   "places": 509,
+   "ways": 8984
+  },
+  {
+   "key": "13/4012/3090",
+   "bytes": 207059,
+   "gzip": 148497,
+   "brotli": 147072,
+   "seats": 2109,
+   "places": 285,
+   "ways": 5241
+  },
+  {
+   "key": "13/4013/3090",
+   "bytes": 207440,
+   "gzip": 143382,
+   "brotli": 141433,
+   "seats": 3490,
+   "places": 228,
+   "ways": 4829
+  },
+  {
+   "key": "13/4014/3090",
+   "bytes": 119104,
+   "gzip": 85582,
+   "brotli": 84683,
+   "seats": 1686,
+   "places": 104,
+   "ways": 2631
+  }
+ ],
+ "seats": {
+  "kept": 75638,
+  "fromOsm": 13337,
+  "fromLists": {
+   "madrid": 69874
+  },
+  "merged": 7573,
+  "dropped": {
+   "madrid: no way near": 4405,
+   "railway platform": 55,
+   "next to a bench": 97,
+   "blocked": 183,
+   "madrid: blocked": 651,
+   "no way near": 354,
+   "level": 228,
+   "same stop twice": 53,
+   "madrid: other level": 45,
+   "access": 5,
+   "other level": 11,
+   "indoor": 12
+  }
+ },
+ "places": {
+  "kept": 16182,
+  "dropped": {
+   "no way near": 56,
+   "no path in park": 790,
+   "level": 267,
+   "blocked": 117,
+   "access": 36,
+   "other level": 6,
+   "indoor": 40,
+   "disused": 18
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 2027,
+  "main road without a pavement": 193,
+  "access": 5259,
+  "road tunnel": 595,
+  "cars only": 74,
+  "cycle path": 1737,
+  "driveway": 1763,
+  "indoor": 567,
+  "moving walkway": 283,
+  "area": 5,
+  "bridleway": 1
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "id": "regensburg",
+ "name": {
+  "local": "Regensburg",
+  "en": "Regensburg"
+ },
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "box": {
+  "west": 12.059,
+  "south": 48.988,
+  "east": 12.141,
+  "north": 49.042
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4370/2811",
+   "bytes": 29763,
+   "gzip": 23048,
+   "brotli": 22644,
+   "seats": 33,
+   "places": 45,
+   "ways": 618
+  },
+  {
+   "key": "13/4371/2811",
+   "bytes": 57946,
+   "gzip": 44646,
+   "brotli": 43873,
+   "seats": 84,
+   "places": 115,
+   "ways": 1344
+  },
+  {
+   "key": "13/4372/2811",
+   "bytes": 40683,
+   "gzip": 31514,
+   "brotli": 30865,
+   "seats": 40,
+   "places": 57,
+   "ways": 886
+  },
+  {
+   "key": "13/4370/2812",
+   "bytes": 107586,
+   "gzip": 82862,
+   "brotli": 81946,
+   "seats": 328,
+   "places": 196,
+   "ways": 3023
+  },
+  {
+   "key": "13/4371/2812",
+   "bytes": 186173,
+   "gzip": 143365,
+   "brotli": 141504,
+   "seats": 551,
+   "places": 580,
+   "ways": 5175
+  },
+  {
+   "key": "13/4372/2812",
+   "bytes": 58987,
+   "gzip": 46287,
+   "brotli": 45676,
+   "seats": 74,
+   "places": 69,
+   "ways": 1503
+  },
+  {
+   "key": "13/4370/2813",
+   "bytes": 105477,
+   "gzip": 80176,
+   "brotli": 79214,
+   "seats": 251,
+   "places": 140,
+   "ways": 3016
+  },
+  {
+   "key": "13/4371/2813",
+   "bytes": 129643,
+   "gzip": 100186,
+   "brotli": 98931,
+   "seats": 253,
+   "places": 237,
+   "ways": 3879
+  },
+  {
+   "key": "13/4372/2813",
+   "bytes": 58679,
+   "gzip": 45483,
+   "brotli": 44838,
+   "seats": 72,
+   "places": 90,
+   "ways": 1465
+  }
+ ],
+ "seats": {
+  "kept": 1686,
+  "fromOsm": 1686,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "same stop twice": 147,
+   "no way near": 49,
+   "railway platform": 2,
+   "level": 6,
+   "next to a bench": 10,
+   "blocked": 5,
+   "indoor": 12,
+   "access": 1
+  }
+ },
+ "places": {
+  "kept": 1529,
+  "dropped": {
+   "blocked": 7,
+   "no path in park": 31,
+   "access": 7,
+   "disused": 5,
+   "level": 45,
+   "no way near": 5,
+   "indoor": 6
+  }
+ },
+ "waysDropped": {
+  "cars only": 72,
+  "main road without a pavement": 79,
+  "driveway": 2064,
+  "foot not allowed": 143,
+  "access": 1683,
+  "cycle path": 116,
+  "road tunnel": 55,
+  "indoor": 232,
+  "area": 25,
+  "moving walkway": 16
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "id": "graz",
+ "name": {
+  "local": "Graz",
+  "en": "Graz"
+ },
+ "country": "AT",
+ "tz": "Europe/Vienna",
+ "box": {
+  "west": 15.387,
+  "south": 47.034,
+  "east": 15.493,
+  "north": 47.106
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4446/2877",
+   "bytes": 80423,
+   "gzip": 61196,
+   "brotli": 60128,
+   "seats": 88,
+   "places": 135,
+   "ways": 1988
+  },
+  {
+   "key": "13/4447/2877",
+   "bytes": 74216,
+   "gzip": 56191,
+   "brotli": 55055,
+   "seats": 33,
+   "places": 65,
+   "ways": 1607
+  },
+  {
+   "key": "13/4448/2877",
+   "bytes": 57769,
+   "gzip": 43628,
+   "brotli": 43038,
+   "seats": 60,
+   "places": 50,
+   "ways": 1041
+  },
+  {
+   "key": "13/4446/2878",
+   "bytes": 179032,
+   "gzip": 136069,
+   "brotli": 134503,
+   "seats": 389,
+   "places": 406,
+   "ways": 5016
+  },
+  {
+   "key": "13/4447/2878",
+   "bytes": 327968,
+   "gzip": 238427,
+   "brotli": 235695,
+   "seats": 1478,
+   "places": 919,
+   "ways": 10117
+  },
+  {
+   "key": "13/4448/2878",
+   "bytes": 91946,
+   "gzip": 69628,
+   "brotli": 68530,
+   "seats": 137,
+   "places": 186,
+   "ways": 1929
+  },
+  {
+   "key": "13/4446/2879",
+   "bytes": 155383,
+   "gzip": 117927,
+   "brotli": 116454,
+   "seats": 384,
+   "places": 283,
+   "ways": 4382
+  },
+  {
+   "key": "13/4447/2879",
+   "bytes": 310729,
+   "gzip": 230953,
+   "brotli": 228869,
+   "seats": 885,
+   "places": 885,
+   "ways": 10162
+  },
+  {
+   "key": "13/4448/2879",
+   "bytes": 98769,
+   "gzip": 75459,
+   "brotli": 74470,
+   "seats": 104,
+   "places": 180,
+   "ways": 2365
+  },
+  {
+   "key": "13/4446/2880",
+   "bytes": 106091,
+   "gzip": 81233,
+   "brotli": 80358,
+   "seats": 100,
+   "places": 148,
+   "ways": 2863
+  },
+  {
+   "key": "13/4447/2880",
+   "bytes": 94524,
+   "gzip": 72738,
+   "brotli": 71861,
+   "seats": 122,
+   "places": 195,
+   "ways": 2450
+  },
+  {
+   "key": "13/4448/2880",
+   "bytes": 72028,
+   "gzip": 55589,
+   "brotli": 54627,
+   "seats": 99,
+   "places": 122,
+   "ways": 1739
+  }
+ ],
+ "seats": {
+  "kept": 3879,
+  "fromOsm": 3879,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "access": 17,
+   "same stop twice": 70,
+   "next to a bench": 34,
+   "blocked": 88,
+   "no way near": 178,
+   "disused": 4,
+   "level": 33,
+   "other level": 12,
+   "railway platform": 5,
+   "indoor": 1
+  }
+ },
+ "places": {
+  "kept": 3574,
+  "dropped": {
+   "access": 41,
+   "level": 135,
+   "no path in park": 53,
+   "disused": 6,
+   "blocked": 24,
+   "no way near": 27,
+   "indoor": 48,
+   "other level": 3
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 2279,
+  "access": 9960,
+  "main road without a pavement": 61,
+  "driveway": 5663,
+  "cycle path": 345,
+  "indoor": 493,
+  "moving walkway": 26,
+  "road tunnel": 131,
+  "area": 46,
+  "bridleway": 2
+ }
+}

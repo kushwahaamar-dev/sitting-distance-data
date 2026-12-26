@@ -1,0 +1,120 @@
+{
+ "id": "palma",
+ "name": {
+  "local": "Palma",
+  "en": "Palma"
+ },
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "box": {
+  "west": 2.603,
+  "south": 39.543,
+  "east": 2.697,
+  "north": 39.597
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4155/3113",
+   "bytes": 103493,
+   "gzip": 76113,
+   "brotli": 74823,
+   "seats": 127,
+   "places": 271,
+   "ways": 2077
+  },
+  {
+   "key": "13/4156/3113",
+   "bytes": 177333,
+   "gzip": 126920,
+   "brotli": 124776,
+   "seats": 285,
+   "places": 853,
+   "ways": 4601
+  },
+  {
+   "key": "13/4157/3113",
+   "bytes": 69798,
+   "gzip": 51547,
+   "brotli": 50545,
+   "seats": 38,
+   "places": 220,
+   "ways": 1909
+  },
+  {
+   "key": "13/4155/3114",
+   "bytes": 93535,
+   "gzip": 68624,
+   "brotli": 67299,
+   "seats": 195,
+   "places": 267,
+   "ways": 1804
+  },
+  {
+   "key": "13/4156/3114",
+   "bytes": 78569,
+   "gzip": 57194,
+   "brotli": 55846,
+   "seats": 100,
+   "places": 324,
+   "ways": 1990
+  },
+  {
+   "key": "13/4157/3114",
+   "bytes": 59991,
+   "gzip": 44698,
+   "brotli": 43791,
+   "seats": 27,
+   "places": 123,
+   "ways": 1598
+  }
+ ],
+ "seats": {
+  "kept": 772,
+  "fromOsm": 772,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "next to a bench": 14,
+   "same stop twice": 15,
+   "blocked": 33,
+   "no way near": 46,
+   "level": 9,
+   "railway platform": 4,
+   "other level": 6
+  }
+ },
+ "places": {
+  "kept": 2058,
+  "dropped": {
+   "level": 7,
+   "blocked": 17,
+   "no path in park": 89,
+   "indoor": 7,
+   "disused": 1,
+   "no way near": 6,
+   "access": 3
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 15,
+  "foot not allowed": 150,
+  "access": 541,
+  "cars only": 27,
+  "cycle path": 215,
+  "driveway": 248,
+  "road tunnel": 81,
+  "moving walkway": 18,
+  "indoor": 20,
+  "area": 5,
+  "bridleway": 1
+ }
+}

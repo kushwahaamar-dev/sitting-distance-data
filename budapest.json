@@ -1,0 +1,249 @@
+{
+ "id": "budapest",
+ "name": {
+  "local": "Budapest",
+  "en": "Budapest"
+ },
+ "country": "HU",
+ "tz": "Europe/Budapest",
+ "box": {
+  "west": 18.964,
+  "south": 47.453,
+  "east": 19.136,
+  "north": 47.543
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4527/2863",
+   "bytes": 76998,
+   "gzip": 58728,
+   "brotli": 57935,
+   "seats": 228,
+   "places": 103,
+   "ways": 1533
+  },
+  {
+   "key": "13/4528/2863",
+   "bytes": 89698,
+   "gzip": 69749,
+   "brotli": 68659,
+   "seats": 219,
+   "places": 183,
+   "ways": 2111
+  },
+  {
+   "key": "13/4529/2863",
+   "bytes": 191733,
+   "gzip": 146509,
+   "brotli": 144638,
+   "seats": 934,
+   "places": 648,
+   "ways": 5705
+  },
+  {
+   "key": "13/4530/2863",
+   "bytes": 129752,
+   "gzip": 101738,
+   "brotli": 100506,
+   "seats": 473,
+   "places": 431,
+   "ways": 3653
+  },
+  {
+   "key": "13/4531/2863",
+   "bytes": 97576,
+   "gzip": 75351,
+   "brotli": 74373,
+   "seats": 379,
+   "places": 307,
+   "ways": 2675
+  },
+  {
+   "key": "13/4527/2864",
+   "bytes": 82395,
+   "gzip": 60890,
+   "brotli": 59989,
+   "seats": 157,
+   "places": 68,
+   "ways": 1238
+  },
+  {
+   "key": "13/4528/2864",
+   "bytes": 140900,
+   "gzip": 108999,
+   "brotli": 107420,
+   "seats": 543,
+   "places": 539,
+   "ways": 3841
+  },
+  {
+   "key": "13/4529/2864",
+   "bytes": 277095,
+   "gzip": 209397,
+   "brotli": 206854,
+   "seats": 1601,
+   "places": 1620,
+   "ways": 7650
+  },
+  {
+   "key": "13/4530/2864",
+   "bytes": 165890,
+   "gzip": 125393,
+   "brotli": 123330,
+   "seats": 970,
+   "places": 638,
+   "ways": 4597
+  },
+  {
+   "key": "13/4531/2864",
+   "bytes": 110181,
+   "gzip": 85220,
+   "brotli": 84554,
+   "seats": 463,
+   "places": 355,
+   "ways": 3119
+  },
+  {
+   "key": "13/4527/2865",
+   "bytes": 111871,
+   "gzip": 82955,
+   "brotli": 82025,
+   "seats": 153,
+   "places": 104,
+   "ways": 2283
+  },
+  {
+   "key": "13/4528/2865",
+   "bytes": 195537,
+   "gzip": 148079,
+   "brotli": 146327,
+   "seats": 935,
+   "places": 321,
+   "ways": 4943
+  },
+  {
+   "key": "13/4529/2865",
+   "bytes": 292323,
+   "gzip": 219393,
+   "brotli": 216768,
+   "seats": 2414,
+   "places": 703,
+   "ways": 7837
+  },
+  {
+   "key": "13/4530/2865",
+   "bytes": 128804,
+   "gzip": 100277,
+   "brotli": 99033,
+   "seats": 370,
+   "places": 410,
+   "ways": 3871
+  },
+  {
+   "key": "13/4531/2865",
+   "bytes": 115424,
+   "gzip": 90148,
+   "brotli": 89040,
+   "seats": 287,
+   "places": 366,
+   "ways": 3439
+  },
+  {
+   "key": "13/4527/2866",
+   "bytes": 80504,
+   "gzip": 61977,
+   "brotli": 61139,
+   "seats": 179,
+   "places": 106,
+   "ways": 1968
+  },
+  {
+   "key": "13/4528/2866",
+   "bytes": 87755,
+   "gzip": 67457,
+   "brotli": 66621,
+   "seats": 125,
+   "places": 123,
+   "ways": 2130
+  },
+  {
+   "key": "13/4529/2866",
+   "bytes": 121987,
+   "gzip": 93890,
+   "brotli": 92730,
+   "seats": 641,
+   "places": 222,
+   "ways": 3373
+  },
+  {
+   "key": "13/4530/2866",
+   "bytes": 78407,
+   "gzip": 62401,
+   "brotli": 61621,
+   "seats": 69,
+   "places": 216,
+   "ways": 2333
+  },
+  {
+   "key": "13/4531/2866",
+   "bytes": 96426,
+   "gzip": 74484,
+   "brotli": 73626,
+   "seats": 219,
+   "places": 274,
+   "ways": 3016
+  }
+ ],
+ "seats": {
+  "kept": 11359,
+  "fromOsm": 11359,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "disused": 24,
+   "level": 79,
+   "railway platform": 221,
+   "same stop twice": 127,
+   "next to a bench": 104,
+   "no way near": 402,
+   "blocked": 425,
+   "other level": 5,
+   "access": 24,
+   "not a seat": 1,
+   "indoor": 8
+  }
+ },
+ "places": {
+  "kept": 7737,
+  "dropped": {
+   "level": 310,
+   "no way near": 40,
+   "indoor": 254,
+   "blocked": 102,
+   "no path in park": 319,
+   "access": 90,
+   "disused": 14,
+   "other level": 3
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1553,
+  "main road without a pavement": 178,
+  "road tunnel": 193,
+  "access": 9107,
+  "indoor": 3477,
+  "driveway": 1226,
+  "moving walkway": 171,
+  "area": 22,
+  "bridleway": 3
+ }
+}

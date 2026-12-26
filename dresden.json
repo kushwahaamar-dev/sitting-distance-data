@@ -1,0 +1,249 @@
+{
+ "id": "dresden",
+ "name": {
+  "local": "Dresden",
+  "en": "Dresden"
+ },
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "box": {
+  "west": 13.654,
+  "south": 51.009,
+  "east": 13.826,
+  "north": 51.091
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4406/2739",
+   "bytes": 37780,
+   "gzip": 29556,
+   "brotli": 28865,
+   "seats": 53,
+   "places": 71,
+   "ways": 955
+  },
+  {
+   "key": "13/4407/2739",
+   "bytes": 77902,
+   "gzip": 61072,
+   "brotli": 60176,
+   "seats": 139,
+   "places": 132,
+   "ways": 2347
+  },
+  {
+   "key": "13/4408/2739",
+   "bytes": 135585,
+   "gzip": 105053,
+   "brotli": 103769,
+   "seats": 377,
+   "places": 295,
+   "ways": 4219
+  },
+  {
+   "key": "13/4409/2739",
+   "bytes": 84460,
+   "gzip": 65920,
+   "brotli": 64999,
+   "seats": 140,
+   "places": 59,
+   "ways": 2512
+  },
+  {
+   "key": "13/4410/2739",
+   "bytes": 29024,
+   "gzip": 22891,
+   "brotli": 22607,
+   "seats": 11,
+   "places": 4,
+   "ways": 642
+  },
+  {
+   "key": "13/4406/2740",
+   "bytes": 72969,
+   "gzip": 55298,
+   "brotli": 54612,
+   "seats": 122,
+   "places": 75,
+   "ways": 2402
+  },
+  {
+   "key": "13/4407/2740",
+   "bytes": 137270,
+   "gzip": 105293,
+   "brotli": 104117,
+   "seats": 290,
+   "places": 258,
+   "ways": 4572
+  },
+  {
+   "key": "13/4408/2740",
+   "bytes": 249315,
+   "gzip": 189830,
+   "brotli": 187597,
+   "seats": 1221,
+   "places": 564,
+   "ways": 8195
+  },
+  {
+   "key": "13/4409/2740",
+   "bytes": 204668,
+   "gzip": 156387,
+   "brotli": 154481,
+   "seats": 1012,
+   "places": 425,
+   "ways": 6359
+  },
+  {
+   "key": "13/4410/2740",
+   "bytes": 100081,
+   "gzip": 77545,
+   "brotli": 76669,
+   "seats": 245,
+   "places": 182,
+   "ways": 2696
+  },
+  {
+   "key": "13/4406/2741",
+   "bytes": 126185,
+   "gzip": 96488,
+   "brotli": 95566,
+   "seats": 269,
+   "places": 126,
+   "ways": 3986
+  },
+  {
+   "key": "13/4407/2741",
+   "bytes": 134691,
+   "gzip": 102891,
+   "brotli": 101842,
+   "seats": 285,
+   "places": 137,
+   "ways": 4473
+  },
+  {
+   "key": "13/4408/2741",
+   "bytes": 223232,
+   "gzip": 169881,
+   "brotli": 168322,
+   "seats": 772,
+   "places": 324,
+   "ways": 8027
+  },
+  {
+   "key": "13/4409/2741",
+   "bytes": 182969,
+   "gzip": 137346,
+   "brotli": 135855,
+   "seats": 662,
+   "places": 258,
+   "ways": 5842
+  },
+  {
+   "key": "13/4410/2741",
+   "bytes": 144020,
+   "gzip": 110002,
+   "brotli": 108908,
+   "seats": 243,
+   "places": 194,
+   "ways": 4446
+  },
+  {
+   "key": "13/4406/2742",
+   "bytes": 175327,
+   "gzip": 133023,
+   "brotli": 131565,
+   "seats": 313,
+   "places": 183,
+   "ways": 5629
+  },
+  {
+   "key": "13/4407/2742",
+   "bytes": 91630,
+   "gzip": 70234,
+   "brotli": 69366,
+   "seats": 126,
+   "places": 89,
+   "ways": 2405
+  },
+  {
+   "key": "13/4408/2742",
+   "bytes": 43019,
+   "gzip": 33615,
+   "brotli": 33032,
+   "seats": 52,
+   "places": 55,
+   "ways": 1088
+  },
+  {
+   "key": "13/4409/2742",
+   "bytes": 86791,
+   "gzip": 66951,
+   "brotli": 66145,
+   "seats": 124,
+   "places": 112,
+   "ways": 2698
+  },
+  {
+   "key": "13/4410/2742",
+   "bytes": 95419,
+   "gzip": 74163,
+   "brotli": 73318,
+   "seats": 111,
+   "places": 206,
+   "ways": 2893
+  }
+ ],
+ "seats": {
+  "kept": 6567,
+  "fromOsm": 6567,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 253,
+   "next to a bench": 123,
+   "no way near": 205,
+   "blocked": 179,
+   "access": 28,
+   "same stop twice": 55,
+   "level": 55,
+   "disused": 9,
+   "indoor": 15,
+   "other level": 5
+  }
+ },
+ "places": {
+  "kept": 3749,
+  "dropped": {
+   "blocked": 27,
+   "level": 195,
+   "other level": 5,
+   "no way near": 8,
+   "access": 45,
+   "no path in park": 77,
+   "indoor": 173,
+   "disused": 11
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 2230,
+  "driveway": 8385,
+  "cycle path": 216,
+  "main road without a pavement": 37,
+  "access": 10346,
+  "road tunnel": 189,
+  "area": 102,
+  "indoor": 397,
+  "bridleway": 7,
+  "moving walkway": 17
+ }
+}

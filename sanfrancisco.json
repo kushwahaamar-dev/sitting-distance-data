@@ -1,0 +1,233 @@
+{
+ "id": "sanfrancisco",
+ "name": {
+  "local": "San Francisco",
+  "en": "San Francisco"
+ },
+ "country": "US",
+ "tz": "America/Los_Angeles",
+ "box": {
+  "west": -122.52,
+  "south": 37.71,
+  "east": -122.37,
+  "north": 37.81
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  },
+  {
+   "name": "City and County of San Francisco, Recreation and Parks Department",
+   "licence": "Open Data Commons Public Domain Dedication and License 1.0",
+   "url": "https://data.sf.gov/d/e3jj-mbb3",
+   "date": "2026-12-24"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/1307/3165",
+   "bytes": 3280,
+   "gzip": 2530,
+   "brotli": 2471,
+   "seats": 1,
+   "places": 2,
+   "ways": 55
+  },
+  {
+   "key": "13/1308/3165",
+   "bytes": 37494,
+   "gzip": 27989,
+   "brotli": 27529,
+   "seats": 46,
+   "places": 17,
+   "ways": 937
+  },
+  {
+   "key": "13/1309/3165",
+   "bytes": 195564,
+   "gzip": 139691,
+   "brotli": 138192,
+   "seats": 517,
+   "places": 270,
+   "ways": 6379
+  },
+  {
+   "key": "13/1310/3165",
+   "bytes": 289669,
+   "gzip": 204265,
+   "brotli": 201313,
+   "seats": 1082,
+   "places": 1040,
+   "ways": 10102
+  },
+  {
+   "key": "13/1311/3165",
+   "bytes": 18779,
+   "gzip": 14292,
+   "brotli": 13960,
+   "seats": 23,
+   "places": 22,
+   "ways": 502
+  },
+  {
+   "key": "13/1308/3166",
+   "bytes": 246435,
+   "gzip": 166627,
+   "brotli": 164572,
+   "seats": 556,
+   "places": 445,
+   "ways": 8379
+  },
+  {
+   "key": "13/1309/3166",
+   "bytes": 465121,
+   "gzip": 321839,
+   "brotli": 318536,
+   "seats": 1416,
+   "places": 943,
+   "ways": 15685
+  },
+  {
+   "key": "13/1310/3166",
+   "bytes": 483108,
+   "gzip": 345444,
+   "brotli": 341888,
+   "seats": 1170,
+   "places": 1200,
+   "ways": 17737
+  },
+  {
+   "key": "13/1311/3166",
+   "bytes": 30134,
+   "gzip": 22648,
+   "brotli": 22205,
+   "seats": 111,
+   "places": 15,
+   "ways": 1077
+  },
+  {
+   "key": "13/1308/3167",
+   "bytes": 218421,
+   "gzip": 151061,
+   "brotli": 149342,
+   "seats": 297,
+   "places": 315,
+   "ways": 6762
+  },
+  {
+   "key": "13/1309/3167",
+   "bytes": 382766,
+   "gzip": 269729,
+   "brotli": 266535,
+   "seats": 291,
+   "places": 652,
+   "ways": 10517
+  },
+  {
+   "key": "13/1310/3167",
+   "bytes": 238425,
+   "gzip": 171860,
+   "brotli": 169881,
+   "seats": 346,
+   "places": 761,
+   "ways": 7033
+  },
+  {
+   "key": "13/1311/3167",
+   "bytes": 52741,
+   "gzip": 39664,
+   "brotli": 38819,
+   "seats": 127,
+   "places": 136,
+   "ways": 1469
+  },
+  {
+   "key": "13/1308/3168",
+   "bytes": 72775,
+   "gzip": 52928,
+   "brotli": 52064,
+   "seats": 49,
+   "places": 94,
+   "ways": 1622
+  },
+  {
+   "key": "13/1309/3168",
+   "bytes": 171726,
+   "gzip": 122953,
+   "brotli": 121072,
+   "seats": 140,
+   "places": 333,
+   "ways": 4812
+  },
+  {
+   "key": "13/1310/3168",
+   "bytes": 95539,
+   "gzip": 69558,
+   "brotli": 68537,
+   "seats": 100,
+   "places": 185,
+   "ways": 2305
+  },
+  {
+   "key": "13/1311/3168",
+   "bytes": 7166,
+   "gzip": 5489,
+   "brotli": 5441,
+   "seats": 2,
+   "places": 4,
+   "ways": 157
+  }
+ ],
+ "seats": {
+  "kept": 6274,
+  "fromOsm": 4414,
+  "fromLists": {
+   "sanfrancisco": 2787
+  },
+  "merged": 927,
+  "dropped": {
+   "no way near": 156,
+   "access": 38,
+   "disused": 4,
+   "next to a bench": 25,
+   "sanfrancisco: no way near": 273,
+   "blocked": 60,
+   "sanfrancisco: blocked": 142,
+   "railway platform": 52,
+   "level": 136,
+   "indoor": 81,
+   "same stop twice": 10,
+   "other level": 13,
+   "sanfrancisco: other level": 8
+  }
+ },
+ "places": {
+  "kept": 6434,
+  "dropped": {
+   "level": 136,
+   "no path in park": 77,
+   "disused": 24,
+   "blocked": 121,
+   "access": 33,
+   "indoor": 53,
+   "no way near": 4,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "access": 2395,
+  "foot not allowed": 1105,
+  "driveway": 900,
+  "cars only": 156,
+  "main road without a pavement": 169,
+  "indoor": 310,
+  "road tunnel": 126,
+  "moving walkway": 142,
+  "area": 1,
+  "bridleway": 1
+ }
+}

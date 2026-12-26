@@ -1,0 +1,122 @@
+{
+ "id": "perth",
+ "name": {
+  "local": "Perth",
+  "en": "Perth"
+ },
+ "country": "AU",
+ "tz": "Australia/Perth",
+ "box": {
+  "west": 115.802,
+  "south": -31.982,
+  "east": 115.918,
+  "north": -31.918
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/6731/4863",
+   "bytes": 218169,
+   "gzip": 157126,
+   "brotli": 155360,
+   "seats": 403,
+   "places": 406,
+   "ways": 6933
+  },
+  {
+   "key": "13/6732/4863",
+   "bytes": 242946,
+   "gzip": 179106,
+   "brotli": 176767,
+   "seats": 416,
+   "places": 658,
+   "ways": 6856
+  },
+  {
+   "key": "13/6733/4863",
+   "bytes": 115502,
+   "gzip": 86236,
+   "brotli": 84919,
+   "seats": 128,
+   "places": 254,
+   "ways": 2632
+  },
+  {
+   "key": "13/6731/4864",
+   "bytes": 139752,
+   "gzip": 103187,
+   "brotli": 102059,
+   "seats": 137,
+   "places": 294,
+   "ways": 3834
+  },
+  {
+   "key": "13/6732/4864",
+   "bytes": 191778,
+   "gzip": 142322,
+   "brotli": 140578,
+   "seats": 390,
+   "places": 482,
+   "ways": 5016
+  },
+  {
+   "key": "13/6733/4864",
+   "bytes": 181835,
+   "gzip": 135115,
+   "brotli": 133663,
+   "seats": 196,
+   "places": 429,
+   "ways": 4569
+  }
+ ],
+ "seats": {
+  "kept": 1670,
+  "fromOsm": 1670,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 70,
+   "railway platform": 33,
+   "next to a bench": 12,
+   "same stop twice": 5,
+   "no way near": 158,
+   "blocked": 12,
+   "indoor": 1,
+   "disused": 1,
+   "other level": 1
+  }
+ },
+ "places": {
+  "kept": 2523,
+  "dropped": {
+   "level": 97,
+   "indoor": 35,
+   "blocked": 15,
+   "access": 37,
+   "no way near": 9,
+   "no path in park": 156,
+   "disused": 3,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 717,
+  "cars only": 73,
+  "main road without a pavement": 29,
+  "access": 953,
+  "driveway": 929,
+  "indoor": 260,
+  "cycle path": 104,
+  "road tunnel": 61,
+  "moving walkway": 36,
+  "area": 5
+ }
+}

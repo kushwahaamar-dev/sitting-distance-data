@@ -1,0 +1,146 @@
+{
+ "id": "christchurch",
+ "name": {
+  "local": "Ōtautahi",
+  "en": "Christchurch"
+ },
+ "country": "NZ",
+ "tz": "Pacific/Auckland",
+ "box": {
+  "west": 172.579,
+  "south": -43.566,
+  "east": 172.691,
+  "north": -43.494
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/8023/5197",
+   "bytes": 184019,
+   "gzip": 133100,
+   "brotli": 131261,
+   "seats": 147,
+   "places": 260,
+   "ways": 4315
+  },
+  {
+   "key": "13/8024/5197",
+   "bytes": 145278,
+   "gzip": 105410,
+   "brotli": 104208,
+   "seats": 80,
+   "places": 202,
+   "ways": 3476
+  },
+  {
+   "key": "13/8025/5197",
+   "bytes": 131188,
+   "gzip": 95036,
+   "brotli": 93746,
+   "seats": 59,
+   "places": 151,
+   "ways": 2580
+  },
+  {
+   "key": "13/8023/5198",
+   "bytes": 238703,
+   "gzip": 174157,
+   "brotli": 172318,
+   "seats": 248,
+   "places": 299,
+   "ways": 7123
+  },
+  {
+   "key": "13/8024/5198",
+   "bytes": 320254,
+   "gzip": 228830,
+   "brotli": 226720,
+   "seats": 762,
+   "places": 506,
+   "ways": 10445
+  },
+  {
+   "key": "13/8025/5198",
+   "bytes": 148738,
+   "gzip": 108864,
+   "brotli": 107544,
+   "seats": 162,
+   "places": 189,
+   "ways": 3609
+  },
+  {
+   "key": "13/8023/5199",
+   "bytes": 162518,
+   "gzip": 118380,
+   "brotli": 117223,
+   "seats": 76,
+   "places": 157,
+   "ways": 3537
+  },
+  {
+   "key": "13/8024/5199",
+   "bytes": 181458,
+   "gzip": 130939,
+   "brotli": 129019,
+   "seats": 153,
+   "places": 255,
+   "ways": 3674
+  },
+  {
+   "key": "13/8025/5199",
+   "bytes": 127889,
+   "gzip": 91209,
+   "brotli": 90070,
+   "seats": 72,
+   "places": 123,
+   "ways": 2371
+  }
+ ],
+ "seats": {
+  "kept": 1759,
+  "fromOsm": 1759,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 6,
+   "next to a bench": 17,
+   "same stop twice": 15,
+   "other level": 1,
+   "no way near": 122,
+   "blocked": 28,
+   "access": 3
+  }
+ },
+ "places": {
+  "kept": 2142,
+  "dropped": {
+   "access": 13,
+   "indoor": 54,
+   "no path in park": 96,
+   "blocked": 22,
+   "level": 10,
+   "no way near": 9,
+   "disused": 10
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 419,
+  "access": 1709,
+  "driveway": 3996,
+  "main road without a pavement": 17,
+  "cycle path": 843,
+  "road tunnel": 94,
+  "indoor": 127,
+  "cars only": 1,
+  "bridleway": 4,
+  "moving walkway": 7
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "id": "bratislava",
+ "name": {
+  "local": "Bratislava",
+  "en": "Bratislava"
+ },
+ "country": "SK",
+ "tz": "Europe/Bratislava",
+ "box": {
+  "west": 17.04,
+  "south": 48.112,
+  "east": 17.174,
+  "north": 48.184
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4483/2841",
+   "bytes": 124077,
+   "gzip": 92500,
+   "brotli": 91392,
+   "seats": 473,
+   "places": 114,
+   "ways": 3429
+  },
+  {
+   "key": "13/4484/2841",
+   "bytes": 114237,
+   "gzip": 86258,
+   "brotli": 85326,
+   "seats": 220,
+   "places": 124,
+   "ways": 3274
+  },
+  {
+   "key": "13/4485/2841",
+   "bytes": 125361,
+   "gzip": 95521,
+   "brotli": 94698,
+   "seats": 320,
+   "places": 136,
+   "ways": 3406
+  },
+  {
+   "key": "13/4486/2841",
+   "bytes": 140728,
+   "gzip": 109566,
+   "brotli": 108676,
+   "seats": 290,
+   "places": 228,
+   "ways": 4450
+  },
+  {
+   "key": "13/4483/2842",
+   "bytes": 96372,
+   "gzip": 71296,
+   "brotli": 70509,
+   "seats": 319,
+   "places": 67,
+   "ways": 3213
+  },
+  {
+   "key": "13/4484/2842",
+   "bytes": 195801,
+   "gzip": 146022,
+   "brotli": 144407,
+   "seats": 815,
+   "places": 213,
+   "ways": 6100
+  },
+  {
+   "key": "13/4485/2842",
+   "bytes": 353113,
+   "gzip": 265581,
+   "brotli": 263399,
+   "seats": 1452,
+   "places": 994,
+   "ways": 11591
+  },
+  {
+   "key": "13/4486/2842",
+   "bytes": 268366,
+   "gzip": 203366,
+   "brotli": 201863,
+   "seats": 993,
+   "places": 470,
+   "ways": 8802
+  },
+  {
+   "key": "13/4483/2843",
+   "bytes": 567,
+   "gzip": 528,
+   "brotli": 490,
+   "seats": 0,
+   "places": 0,
+   "ways": 7
+  },
+  {
+   "key": "13/4484/2843",
+   "bytes": 34624,
+   "gzip": 26873,
+   "brotli": 26510,
+   "seats": 31,
+   "places": 22,
+   "ways": 1073
+  },
+  {
+   "key": "13/4485/2843",
+   "bytes": 249368,
+   "gzip": 187824,
+   "brotli": 186458,
+   "seats": 833,
+   "places": 354,
+   "ways": 8653
+  },
+  {
+   "key": "13/4486/2843",
+   "bytes": 26707,
+   "gzip": 20778,
+   "brotli": 20481,
+   "seats": 10,
+   "places": 36,
+   "ways": 694
+  }
+ ],
+ "seats": {
+  "kept": 5756,
+  "fromOsm": 5756,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 117,
+   "next to a bench": 16,
+   "blocked": 173,
+   "no way near": 117,
+   "disused": 5,
+   "same stop twice": 9,
+   "level": 32,
+   "access": 17,
+   "other level": 2
+  }
+ },
+ "places": {
+  "kept": 2758,
+  "dropped": {
+   "blocked": 25,
+   "level": 131,
+   "no way near": 23,
+   "access": 35,
+   "no path in park": 221,
+   "indoor": 36,
+   "disused": 23,
+   "other level": 15
+  }
+ },
+ "waysDropped": {
+  "access": 5062,
+  "foot not allowed": 1270,
+  "driveway": 4018,
+  "main road without a pavement": 96,
+  "road tunnel": 230,
+  "moving walkway": 68,
+  "indoor": 876,
+  "cycle path": 231,
+  "area": 10,
+  "bridleway": 3
+ }
+}

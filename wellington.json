@@ -1,0 +1,156 @@
+{
+ "id": "wellington",
+ "name": {
+  "local": "Te Whanganui-a-Tara",
+  "en": "Wellington"
+ },
+ "country": "NZ",
+ "tz": "Pacific/Auckland",
+ "box": {
+  "west": 174.74,
+  "south": -41.34,
+  "east": 174.84,
+  "north": -41.26
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  },
+  {
+   "name": "Wellington City Council",
+   "licence": "CC BY 4.0",
+   "url": "https://data-wcc.opendata.arcgis.com/",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/8072/5128",
+   "bytes": 81163,
+   "gzip": 57254,
+   "brotli": 56415,
+   "seats": 161,
+   "places": 59,
+   "ways": 963
+  },
+  {
+   "key": "13/8073/5128",
+   "bytes": 125795,
+   "gzip": 89431,
+   "brotli": 88032,
+   "seats": 222,
+   "places": 199,
+   "ways": 2440
+  },
+  {
+   "key": "13/8074/5128",
+   "bytes": 2015,
+   "gzip": 1592,
+   "brotli": 1531,
+   "seats": 0,
+   "places": 0,
+   "ways": 42
+  },
+  {
+   "key": "13/8072/5129",
+   "bytes": 204395,
+   "gzip": 142479,
+   "brotli": 140467,
+   "seats": 592,
+   "places": 293,
+   "ways": 3133
+  },
+  {
+   "key": "13/8073/5129",
+   "bytes": 263903,
+   "gzip": 185147,
+   "brotli": 183003,
+   "seats": 1533,
+   "places": 563,
+   "ways": 7115
+  },
+  {
+   "key": "13/8074/5129",
+   "bytes": 33984,
+   "gzip": 23470,
+   "brotli": 23020,
+   "seats": 80,
+   "places": 70,
+   "ways": 362
+  },
+  {
+   "key": "13/8072/5130",
+   "bytes": 66172,
+   "gzip": 45823,
+   "brotli": 45102,
+   "seats": 57,
+   "places": 68,
+   "ways": 627
+  },
+  {
+   "key": "13/8073/5130",
+   "bytes": 174496,
+   "gzip": 123586,
+   "brotli": 122042,
+   "seats": 453,
+   "places": 338,
+   "ways": 3813
+  },
+  {
+   "key": "13/8074/5130",
+   "bytes": 81634,
+   "gzip": 56281,
+   "brotli": 55400,
+   "seats": 218,
+   "places": 166,
+   "ways": 1243
+  }
+ ],
+ "seats": {
+  "kept": 3316,
+  "fromOsm": 1491,
+  "fromLists": {
+   "wellington": 2592
+  },
+  "merged": 767,
+  "dropped": {
+   "access": 10,
+   "railway platform": 5,
+   "next to a bench": 14,
+   "no way near": 48,
+   "wellington: no way near": 125,
+   "level": 1,
+   "same stop twice": 5,
+   "blocked": 36,
+   "wellington: blocked": 48,
+   "wellington: other level": 4,
+   "disused": 2,
+   "other level": 1
+  }
+ },
+ "places": {
+  "kept": 1756,
+  "dropped": {
+   "blocked": 9,
+   "access": 55,
+   "no path in park": 61,
+   "level": 17,
+   "no way near": 6
+  }
+ },
+ "waysDropped": {
+  "driveway": 3218,
+  "access": 883,
+  "cars only": 15,
+  "foot not allowed": 212,
+  "main road without a pavement": 5,
+  "road tunnel": 44,
+  "indoor": 43,
+  "cycle path": 233,
+  "moving walkway": 6
+ }
+}

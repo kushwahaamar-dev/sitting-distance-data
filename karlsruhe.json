@@ -1,0 +1,213 @@
+{
+ "id": "karlsruhe",
+ "name": {
+  "local": "Karlsruhe",
+  "en": "Karlsruhe"
+ },
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "box": {
+  "west": 8.342,
+  "south": 48.975,
+  "east": 8.466,
+  "north": 49.039
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4285/2811",
+   "bytes": 20561,
+   "gzip": 16297,
+   "brotli": 15951,
+   "seats": 10,
+   "places": 7,
+   "ways": 567
+  },
+  {
+   "key": "13/4286/2811",
+   "bytes": 57933,
+   "gzip": 45742,
+   "brotli": 45236,
+   "seats": 105,
+   "places": 66,
+   "ways": 1560
+  },
+  {
+   "key": "13/4287/2811",
+   "bytes": 30483,
+   "gzip": 24472,
+   "brotli": 24130,
+   "seats": 58,
+   "places": 27,
+   "ways": 855
+  },
+  {
+   "key": "13/4288/2811",
+   "bytes": 60377,
+   "gzip": 47329,
+   "brotli": 46785,
+   "seats": 120,
+   "places": 53,
+   "ways": 1846
+  },
+  {
+   "key": "13/4285/2812",
+   "bytes": 66384,
+   "gzip": 52243,
+   "brotli": 51601,
+   "seats": 104,
+   "places": 52,
+   "ways": 1956
+  },
+  {
+   "key": "13/4286/2812",
+   "bytes": 178204,
+   "gzip": 137691,
+   "brotli": 136373,
+   "seats": 638,
+   "places": 282,
+   "ways": 5289
+  },
+  {
+   "key": "13/4287/2812",
+   "bytes": 166375,
+   "gzip": 129276,
+   "brotli": 127781,
+   "seats": 538,
+   "places": 205,
+   "ways": 5584
+  },
+  {
+   "key": "13/4288/2812",
+   "bytes": 122265,
+   "gzip": 95412,
+   "brotli": 94347,
+   "seats": 249,
+   "places": 145,
+   "ways": 4026
+  },
+  {
+   "key": "13/4285/2813",
+   "bytes": 86853,
+   "gzip": 67887,
+   "brotli": 67074,
+   "seats": 213,
+   "places": 101,
+   "ways": 2451
+  },
+  {
+   "key": "13/4286/2813",
+   "bytes": 203240,
+   "gzip": 156572,
+   "brotli": 155223,
+   "seats": 471,
+   "places": 308,
+   "ways": 6581
+  },
+  {
+   "key": "13/4287/2813",
+   "bytes": 186835,
+   "gzip": 143855,
+   "brotli": 142232,
+   "seats": 562,
+   "places": 314,
+   "ways": 6277
+  },
+  {
+   "key": "13/4288/2813",
+   "bytes": 126915,
+   "gzip": 98843,
+   "brotli": 97724,
+   "seats": 258,
+   "places": 190,
+   "ways": 3859
+  },
+  {
+   "key": "13/4285/2814",
+   "bytes": 43399,
+   "gzip": 34501,
+   "brotli": 33799,
+   "seats": 79,
+   "places": 46,
+   "ways": 1174
+  },
+  {
+   "key": "13/4286/2814",
+   "bytes": 41564,
+   "gzip": 32735,
+   "brotli": 32258,
+   "seats": 67,
+   "places": 15,
+   "ways": 1109
+  },
+  {
+   "key": "13/4287/2814",
+   "bytes": 64199,
+   "gzip": 50011,
+   "brotli": 49402,
+   "seats": 141,
+   "places": 56,
+   "ways": 1815
+  },
+  {
+   "key": "13/4288/2814",
+   "bytes": 67141,
+   "gzip": 51844,
+   "brotli": 51154,
+   "seats": 150,
+   "places": 62,
+   "ways": 1668
+  }
+ ],
+ "seats": {
+  "kept": 3763,
+  "fromOsm": 3763,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 288,
+   "same stop twice": 14,
+   "no way near": 204,
+   "blocked": 155,
+   "disused": 37,
+   "next to a bench": 66,
+   "level": 85,
+   "access": 32,
+   "indoor": 66,
+   "other level": 5
+  }
+ },
+ "places": {
+  "kept": 1929,
+  "dropped": {
+   "blocked": 15,
+   "disused": 9,
+   "no path in park": 37,
+   "access": 53,
+   "no way near": 4,
+   "level": 109,
+   "indoor": 504
+  }
+ },
+ "waysDropped": {
+  "access": 5538,
+  "foot not allowed": 2249,
+  "main road without a pavement": 125,
+  "cycle path": 242,
+  "driveway": 3705,
+  "cars only": 538,
+  "indoor": 789,
+  "area": 240,
+  "road tunnel": 353,
+  "bridleway": 6,
+  "moving walkway": 82
+ }
+}

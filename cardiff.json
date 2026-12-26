@@ -1,0 +1,191 @@
+{
+ "id": "cardiff",
+ "name": {
+  "local": "Caerdydd",
+  "en": "Cardiff"
+ },
+ "country": "GB",
+ "tz": "Europe/London",
+ "box": {
+  "west": -3.245,
+  "south": 51.448,
+  "east": -3.115,
+  "north": 51.512
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4022/2723",
+   "bytes": 126243,
+   "gzip": 93548,
+   "brotli": 92468,
+   "seats": 67,
+   "places": 110,
+   "ways": 2838
+  },
+  {
+   "key": "13/4023/2723",
+   "bytes": 156348,
+   "gzip": 113350,
+   "brotli": 112048,
+   "seats": 63,
+   "places": 156,
+   "ways": 3623
+  },
+  {
+   "key": "13/4024/2723",
+   "bytes": 150640,
+   "gzip": 110905,
+   "brotli": 109617,
+   "seats": 19,
+   "places": 108,
+   "ways": 3724
+  },
+  {
+   "key": "13/4025/2723",
+   "bytes": 91514,
+   "gzip": 67405,
+   "brotli": 66520,
+   "seats": 11,
+   "places": 54,
+   "ways": 2052
+  },
+  {
+   "key": "13/4022/2724",
+   "bytes": 144155,
+   "gzip": 108186,
+   "brotli": 106534,
+   "seats": 89,
+   "places": 192,
+   "ways": 3496
+  },
+  {
+   "key": "13/4023/2724",
+   "bytes": 263637,
+   "gzip": 193923,
+   "brotli": 191647,
+   "seats": 403,
+   "places": 458,
+   "ways": 7452
+  },
+  {
+   "key": "13/4024/2724",
+   "bytes": 161704,
+   "gzip": 119467,
+   "brotli": 118005,
+   "seats": 27,
+   "places": 196,
+   "ways": 4489
+  },
+  {
+   "key": "13/4025/2724",
+   "bytes": 11280,
+   "gzip": 8666,
+   "brotli": 8548,
+   "seats": 0,
+   "places": 0,
+   "ways": 282
+  },
+  {
+   "key": "13/4022/2725",
+   "bytes": 51680,
+   "gzip": 39916,
+   "brotli": 39065,
+   "seats": 18,
+   "places": 65,
+   "ways": 1317
+  },
+  {
+   "key": "13/4023/2725",
+   "bytes": 246644,
+   "gzip": 181520,
+   "brotli": 179832,
+   "seats": 237,
+   "places": 396,
+   "ways": 7815
+  },
+  {
+   "key": "13/4024/2725",
+   "bytes": 71123,
+   "gzip": 53518,
+   "brotli": 52736,
+   "seats": 51,
+   "places": 43,
+   "ways": 2189
+  },
+  {
+   "key": "13/4022/2726",
+   "bytes": 37939,
+   "gzip": 29053,
+   "brotli": 28351,
+   "seats": 2,
+   "places": 28,
+   "ways": 727
+  },
+  {
+   "key": "13/4023/2726",
+   "bytes": 121245,
+   "gzip": 90248,
+   "brotli": 89127,
+   "seats": 235,
+   "places": 126,
+   "ways": 3096
+  },
+  {
+   "key": "13/4024/2726",
+   "bytes": 2501,
+   "gzip": 1999,
+   "brotli": 1924,
+   "seats": 13,
+   "places": 1,
+   "ways": 49
+  }
+ ],
+ "seats": {
+  "kept": 1235,
+  "fromOsm": 1235,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "disused": 1,
+   "railway platform": 27,
+   "next to a bench": 5,
+   "blocked": 58,
+   "level": 6,
+   "same stop twice": 10,
+   "no way near": 53
+  }
+ },
+ "places": {
+  "kept": 1933,
+  "dropped": {
+   "blocked": 30,
+   "level": 20,
+   "disused": 2,
+   "no way near": 2,
+   "indoor": 8,
+   "no path in park": 23,
+   "access": 6,
+   "other level": 2
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 407,
+  "cars only": 40,
+  "driveway": 1302,
+  "main road without a pavement": 93,
+  "access": 1751,
+  "indoor": 31,
+  "road tunnel": 203,
+  "bridleway": 4,
+  "area": 4
+ }
+}

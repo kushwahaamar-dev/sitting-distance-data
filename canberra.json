@@ -1,0 +1,257 @@
+{
+ "id": "canberra",
+ "name": {
+  "local": "Canberra",
+  "en": "Canberra"
+ },
+ "country": "AU",
+ "tz": "Australia/Sydney",
+ "box": {
+  "west": 149.05,
+  "south": -35.35,
+  "east": 149.2,
+  "north": -35.22
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  },
+  {
+   "name": "ACT Government, City Services and Parks and Conservation Service",
+   "licence": "CC BY 4.0 (Australian Capital Territory)",
+   "url": "https://www.arcgis.com/home/item.html?id=649283215aea415bb115c9e4e730e125",
+   "date": "2026-12-06"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/7487/4953",
+   "bytes": 206929,
+   "gzip": 150947,
+   "brotli": 149204,
+   "seats": 305,
+   "places": 315,
+   "ways": 4807
+  },
+  {
+   "key": "13/7488/4953",
+   "bytes": 235904,
+   "gzip": 171882,
+   "brotli": 170098,
+   "seats": 524,
+   "places": 281,
+   "ways": 5517
+  },
+  {
+   "key": "13/7489/4953",
+   "bytes": 102099,
+   "gzip": 76133,
+   "brotli": 75136,
+   "seats": 53,
+   "places": 101,
+   "ways": 2181
+  },
+  {
+   "key": "13/7490/4953",
+   "bytes": 71097,
+   "gzip": 52525,
+   "brotli": 51605,
+   "seats": 205,
+   "places": 57,
+   "ways": 1470
+  },
+  {
+   "key": "13/7491/4953",
+   "bytes": 6005,
+   "gzip": 4523,
+   "brotli": 4463,
+   "seats": 0,
+   "places": 1,
+   "ways": 53
+  },
+  {
+   "key": "13/7487/4954",
+   "bytes": 89031,
+   "gzip": 66191,
+   "brotli": 65179,
+   "seats": 122,
+   "places": 97,
+   "ways": 1845
+  },
+  {
+   "key": "13/7488/4954",
+   "bytes": 122630,
+   "gzip": 91375,
+   "brotli": 90219,
+   "seats": 173,
+   "places": 119,
+   "ways": 2637
+  },
+  {
+   "key": "13/7489/4954",
+   "bytes": 267143,
+   "gzip": 196081,
+   "brotli": 194077,
+   "seats": 986,
+   "places": 447,
+   "ways": 6882
+  },
+  {
+   "key": "13/7490/4954",
+   "bytes": 58461,
+   "gzip": 43505,
+   "brotli": 42965,
+   "seats": 37,
+   "places": 29,
+   "ways": 1151
+  },
+  {
+   "key": "13/7491/4954",
+   "bytes": 854,
+   "gzip": 770,
+   "brotli": 722,
+   "seats": 0,
+   "places": 0,
+   "ways": 18
+  },
+  {
+   "key": "13/7487/4955",
+   "bytes": 116697,
+   "gzip": 84243,
+   "brotli": 83204,
+   "seats": 223,
+   "places": 49,
+   "ways": 2190
+  },
+  {
+   "key": "13/7488/4955",
+   "bytes": 87922,
+   "gzip": 65384,
+   "brotli": 64612,
+   "seats": 191,
+   "places": 67,
+   "ways": 1490
+  },
+  {
+   "key": "13/7489/4955",
+   "bytes": 258029,
+   "gzip": 187114,
+   "brotli": 185448,
+   "seats": 753,
+   "places": 277,
+   "ways": 6649
+  },
+  {
+   "key": "13/7490/4955",
+   "bytes": 112884,
+   "gzip": 81418,
+   "brotli": 80507,
+   "seats": 163,
+   "places": 90,
+   "ways": 2478
+  },
+  {
+   "key": "13/7491/4955",
+   "bytes": 12040,
+   "gzip": 8941,
+   "brotli": 8793,
+   "seats": 4,
+   "places": 8,
+   "ways": 321
+  },
+  {
+   "key": "13/7487/4956",
+   "bytes": 170617,
+   "gzip": 125281,
+   "brotli": 123481,
+   "seats": 299,
+   "places": 255,
+   "ways": 3823
+  },
+  {
+   "key": "13/7488/4956",
+   "bytes": 184401,
+   "gzip": 136631,
+   "brotli": 134648,
+   "seats": 457,
+   "places": 276,
+   "ways": 4375
+  },
+  {
+   "key": "13/7489/4956",
+   "bytes": 133773,
+   "gzip": 99849,
+   "brotli": 98726,
+   "seats": 158,
+   "places": 155,
+   "ways": 2703
+  },
+  {
+   "key": "13/7490/4956",
+   "bytes": 68937,
+   "gzip": 51426,
+   "brotli": 50636,
+   "seats": 45,
+   "places": 132,
+   "ways": 1616
+  },
+  {
+   "key": "13/7491/4956",
+   "bytes": 56115,
+   "gzip": 42495,
+   "brotli": 41758,
+   "seats": 34,
+   "places": 73,
+   "ways": 1230
+  }
+ ],
+ "seats": {
+  "kept": 4732,
+  "fromOsm": 2736,
+  "fromLists": {
+   "canberra": 2683
+  },
+  "merged": 687,
+  "dropped": {
+   "disused": 2,
+   "next to a bench": 21,
+   "same stop twice": 19,
+   "no way near": 300,
+   "canberra: no way near": 347,
+   "level": 3,
+   "railway platform": 18,
+   "blocked": 22,
+   "canberra: blocked": 26,
+   "other level": 4,
+   "canberra: other level": 3
+  }
+ },
+ "places": {
+  "kept": 2829,
+  "dropped": {
+   "access": 28,
+   "no path in park": 198,
+   "level": 81,
+   "no way near": 16,
+   "disused": 1,
+   "blocked": 2
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 734,
+  "cars only": 62,
+  "main road without a pavement": 49,
+  "driveway": 4100,
+  "access": 4797,
+  "road tunnel": 101,
+  "cycle path": 539,
+  "bridleway": 21,
+  "indoor": 188,
+  "area": 8,
+  "moving walkway": 13
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "id": "verona",
+ "name": {
+  "local": "Verona",
+  "en": "Verona"
+ },
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "box": {
+  "west": 10.941,
+  "south": 45.408,
+  "east": 11.043,
+  "north": 45.472
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4344/2931",
+   "bytes": 26440,
+   "gzip": 20649,
+   "brotli": 20172,
+   "seats": 42,
+   "places": 48,
+   "ways": 655
+  },
+  {
+   "key": "13/4345/2931",
+   "bytes": 50778,
+   "gzip": 39207,
+   "brotli": 38437,
+   "seats": 35,
+   "places": 61,
+   "ways": 1072
+  },
+  {
+   "key": "13/4346/2931",
+   "bytes": 39084,
+   "gzip": 29294,
+   "brotli": 28705,
+   "seats": 30,
+   "places": 67,
+   "ways": 661
+  },
+  {
+   "key": "13/4347/2931",
+   "bytes": 35425,
+   "gzip": 26058,
+   "brotli": 25640,
+   "seats": 5,
+   "places": 59,
+   "ways": 468
+  },
+  {
+   "key": "13/4344/2932",
+   "bytes": 27692,
+   "gzip": 21954,
+   "brotli": 21523,
+   "seats": 27,
+   "places": 60,
+   "ways": 752
+  },
+  {
+   "key": "13/4345/2932",
+   "bytes": 181327,
+   "gzip": 137801,
+   "brotli": 136419,
+   "seats": 536,
+   "places": 482,
+   "ways": 4831
+  },
+  {
+   "key": "13/4346/2932",
+   "bytes": 174156,
+   "gzip": 129284,
+   "brotli": 127154,
+   "seats": 520,
+   "places": 594,
+   "ways": 4519
+  },
+  {
+   "key": "13/4347/2932",
+   "bytes": 56197,
+   "gzip": 43263,
+   "brotli": 42336,
+   "seats": 39,
+   "places": 166,
+   "ways": 1464
+  },
+  {
+   "key": "13/4344/2933",
+   "bytes": 44348,
+   "gzip": 34362,
+   "brotli": 33771,
+   "seats": 20,
+   "places": 38,
+   "ways": 1167
+  },
+  {
+   "key": "13/4345/2933",
+   "bytes": 104873,
+   "gzip": 79801,
+   "brotli": 78788,
+   "seats": 160,
+   "places": 246,
+   "ways": 3071
+  },
+  {
+   "key": "13/4346/2933",
+   "bytes": 57944,
+   "gzip": 44763,
+   "brotli": 43857,
+   "seats": 97,
+   "places": 140,
+   "ways": 1465
+  },
+  {
+   "key": "13/4347/2933",
+   "bytes": 21819,
+   "gzip": 16797,
+   "brotli": 16416,
+   "seats": 0,
+   "places": 28,
+   "ways": 469
+  }
+ ],
+ "seats": {
+  "kept": 1511,
+  "fromOsm": 1511,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "no way near": 110,
+   "next to a bench": 8,
+   "blocked": 20,
+   "same stop twice": 1
+  }
+ },
+ "places": {
+  "kept": 1989,
+  "dropped": {
+   "no way near": 16,
+   "no path in park": 101,
+   "level": 7,
+   "indoor": 9,
+   "access": 12,
+   "blocked": 4
+  }
+ },
+ "waysDropped": {
+  "cars only": 8,
+  "foot not allowed": 325,
+  "access": 937,
+  "main road without a pavement": 60,
+  "cycle path": 131,
+  "driveway": 227,
+  "road tunnel": 136,
+  "area": 5,
+  "indoor": 67,
+  "moving walkway": 2
+ }
+}

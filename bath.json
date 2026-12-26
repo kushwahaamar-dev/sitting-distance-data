@@ -1,0 +1,144 @@
+{
+ "id": "bath",
+ "name": {
+  "local": "Bath",
+  "en": "Bath"
+ },
+ "country": "GB",
+ "tz": "Europe/London",
+ "box": {
+  "west": -2.396,
+  "south": 51.358,
+  "east": -2.324,
+  "north": 51.404
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4041/2727",
+   "bytes": 24374,
+   "gzip": 19138,
+   "brotli": 18696,
+   "seats": 43,
+   "places": 21,
+   "ways": 517
+  },
+  {
+   "key": "13/4042/2727",
+   "bytes": 32412,
+   "gzip": 25259,
+   "brotli": 24752,
+   "seats": 17,
+   "places": 26,
+   "ways": 694
+  },
+  {
+   "key": "13/4043/2727",
+   "bytes": 35145,
+   "gzip": 27011,
+   "brotli": 26489,
+   "seats": 45,
+   "places": 44,
+   "ways": 738
+  },
+  {
+   "key": "13/4041/2728",
+   "bytes": 112827,
+   "gzip": 87159,
+   "brotli": 85909,
+   "seats": 280,
+   "places": 278,
+   "ways": 2817
+  },
+  {
+   "key": "13/4042/2728",
+   "bytes": 161614,
+   "gzip": 122656,
+   "brotli": 120840,
+   "seats": 570,
+   "places": 442,
+   "ways": 4221
+  },
+  {
+   "key": "13/4043/2728",
+   "bytes": 40197,
+   "gzip": 31047,
+   "brotli": 30434,
+   "seats": 91,
+   "places": 43,
+   "ways": 1000
+  },
+  {
+   "key": "13/4041/2729",
+   "bytes": 51308,
+   "gzip": 39936,
+   "brotli": 39006,
+   "seats": 46,
+   "places": 113,
+   "ways": 1169
+  },
+  {
+   "key": "13/4042/2729",
+   "bytes": 56456,
+   "gzip": 43552,
+   "brotli": 42694,
+   "seats": 87,
+   "places": 101,
+   "ways": 1232
+  },
+  {
+   "key": "13/4043/2729",
+   "bytes": 17655,
+   "gzip": 13401,
+   "brotli": 13061,
+   "seats": 9,
+   "places": 21,
+   "ways": 310
+  }
+ ],
+ "seats": {
+  "kept": 1188,
+  "fromOsm": 1188,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "no way near": 98,
+   "next to a bench": 19,
+   "blocked": 34,
+   "railway platform": 2,
+   "other level": 2,
+   "level": 8,
+   "same stop twice": 16
+  }
+ },
+ "places": {
+  "kept": 1089,
+  "dropped": {
+   "blocked": 8,
+   "disused": 35,
+   "no path in park": 6,
+   "access": 10,
+   "level": 21,
+   "indoor": 10
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 10,
+  "cars only": 18,
+  "access": 768,
+  "foot not allowed": 59,
+  "driveway": 340,
+  "bridleway": 9,
+  "indoor": 22,
+  "road tunnel": 30,
+  "moving walkway": 2
+ }
+}

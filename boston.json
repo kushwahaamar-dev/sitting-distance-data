@@ -1,0 +1,211 @@
+{
+ "id": "boston",
+ "name": {
+  "local": "Boston",
+  "en": "Boston"
+ },
+ "country": "US",
+ "tz": "America/New_York",
+ "box": {
+  "west": -71.16,
+  "south": 42.3,
+  "east": -71.03,
+  "north": 42.4
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-24"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/2476/3028",
+   "bytes": 180522,
+   "gzip": 131031,
+   "brotli": 129255,
+   "seats": 230,
+   "places": 203,
+   "ways": 3799
+  },
+  {
+   "key": "13/2477/3028",
+   "bytes": 278758,
+   "gzip": 202997,
+   "brotli": 200846,
+   "seats": 309,
+   "places": 422,
+   "ways": 8332
+  },
+  {
+   "key": "13/2478/3028",
+   "bytes": 210766,
+   "gzip": 154442,
+   "brotli": 152951,
+   "seats": 222,
+   "places": 296,
+   "ways": 5943
+  },
+  {
+   "key": "13/2479/3028",
+   "bytes": 183701,
+   "gzip": 133212,
+   "brotli": 131740,
+   "seats": 223,
+   "places": 316,
+   "ways": 4701
+  },
+  {
+   "key": "13/2476/3029",
+   "bytes": 275146,
+   "gzip": 199964,
+   "brotli": 197959,
+   "seats": 310,
+   "places": 233,
+   "ways": 7129
+  },
+  {
+   "key": "13/2477/3029",
+   "bytes": 380582,
+   "gzip": 277242,
+   "brotli": 274855,
+   "seats": 959,
+   "places": 446,
+   "ways": 10887
+  },
+  {
+   "key": "13/2478/3029",
+   "bytes": 416325,
+   "gzip": 304615,
+   "brotli": 302577,
+   "seats": 1017,
+   "places": 557,
+   "ways": 13251
+  },
+  {
+   "key": "13/2479/3029",
+   "bytes": 227229,
+   "gzip": 166619,
+   "brotli": 165004,
+   "seats": 831,
+   "places": 396,
+   "ways": 6573
+  },
+  {
+   "key": "13/2476/3030",
+   "bytes": 248612,
+   "gzip": 176972,
+   "brotli": 174668,
+   "seats": 129,
+   "places": 199,
+   "ways": 5910
+  },
+  {
+   "key": "13/2477/3030",
+   "bytes": 402320,
+   "gzip": 290051,
+   "brotli": 287140,
+   "seats": 595,
+   "places": 472,
+   "ways": 9808
+  },
+  {
+   "key": "13/2478/3030",
+   "bytes": 395621,
+   "gzip": 289031,
+   "brotli": 286343,
+   "seats": 1048,
+   "places": 703,
+   "ways": 11804
+  },
+  {
+   "key": "13/2479/3030",
+   "bytes": 191305,
+   "gzip": 141766,
+   "brotli": 140209,
+   "seats": 214,
+   "places": 366,
+   "ways": 6151
+  },
+  {
+   "key": "13/2476/3031",
+   "bytes": 122307,
+   "gzip": 88259,
+   "brotli": 87225,
+   "seats": 28,
+   "places": 88,
+   "ways": 2361
+  },
+  {
+   "key": "13/2477/3031",
+   "bytes": 208806,
+   "gzip": 152211,
+   "brotli": 150260,
+   "seats": 232,
+   "places": 195,
+   "ways": 4052
+  },
+  {
+   "key": "13/2478/3031",
+   "bytes": 192787,
+   "gzip": 141109,
+   "brotli": 138746,
+   "seats": 126,
+   "places": 379,
+   "ways": 4463
+  },
+  {
+   "key": "13/2479/3031",
+   "bytes": 93424,
+   "gzip": 68594,
+   "brotli": 67694,
+   "seats": 157,
+   "places": 113,
+   "ways": 2376
+  }
+ ],
+ "seats": {
+  "kept": 6630,
+  "fromOsm": 6630,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "next to a bench": 89,
+   "no way near": 178,
+   "blocked": 129,
+   "level": 53,
+   "railway platform": 82,
+   "indoor": 57,
+   "access": 10,
+   "same stop twice": 35,
+   "other level": 9
+  }
+ },
+ "places": {
+  "kept": 5384,
+  "dropped": {
+   "blocked": 18,
+   "no path in park": 220,
+   "level": 150,
+   "access": 35,
+   "indoor": 31,
+   "no way near": 20,
+   "disused": 6,
+   "other level": 2
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 195,
+  "road tunnel": 250,
+  "driveway": 6494,
+  "foot not allowed": 796,
+  "access": 3598,
+  "cars only": 21,
+  "indoor": 909,
+  "moving walkway": 107,
+  "area": 1
+ }
+}

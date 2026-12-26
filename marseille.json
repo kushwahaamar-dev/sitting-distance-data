@@ -1,0 +1,204 @@
+{
+ "id": "marseille",
+ "name": {
+  "local": "Marseille",
+  "en": "Marseille"
+ },
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "box": {
+  "west": 5.312,
+  "south": 43.255,
+  "east": 5.448,
+  "north": 43.337
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4216/2999",
+   "bytes": 5777,
+   "gzip": 4230,
+   "brotli": 4136,
+   "seats": 2,
+   "places": 1,
+   "ways": 49
+  },
+  {
+   "key": "13/4217/2999",
+   "bytes": 72337,
+   "gzip": 53691,
+   "brotli": 52794,
+   "seats": 57,
+   "places": 162,
+   "ways": 1884
+  },
+  {
+   "key": "13/4218/2999",
+   "bytes": 130867,
+   "gzip": 96219,
+   "brotli": 94908,
+   "seats": 212,
+   "places": 298,
+   "ways": 3339
+  },
+  {
+   "key": "13/4219/2999",
+   "bytes": 147408,
+   "gzip": 107978,
+   "brotli": 106432,
+   "seats": 321,
+   "places": 389,
+   "ways": 3728
+  },
+  {
+   "key": "13/4217/3000",
+   "bytes": 10235,
+   "gzip": 7775,
+   "brotli": 7575,
+   "seats": 43,
+   "places": 3,
+   "ways": 319
+  },
+  {
+   "key": "13/4218/3000",
+   "bytes": 288832,
+   "gzip": 207613,
+   "brotli": 205085,
+   "seats": 903,
+   "places": 1311,
+   "ways": 8580
+  },
+  {
+   "key": "13/4219/3000",
+   "bytes": 145771,
+   "gzip": 106975,
+   "brotli": 105261,
+   "seats": 183,
+   "places": 454,
+   "ways": 3696
+  },
+  {
+   "key": "13/4216/3001",
+   "bytes": 12203,
+   "gzip": 9211,
+   "brotli": 9064,
+   "seats": 17,
+   "places": 9,
+   "ways": 250
+  },
+  {
+   "key": "13/4217/3001",
+   "bytes": 38510,
+   "gzip": 28462,
+   "brotli": 27795,
+   "seats": 123,
+   "places": 128,
+   "ways": 966
+  },
+  {
+   "key": "13/4218/3001",
+   "bytes": 233524,
+   "gzip": 170581,
+   "brotli": 168589,
+   "seats": 575,
+   "places": 877,
+   "ways": 6805
+  },
+  {
+   "key": "13/4219/3001",
+   "bytes": 167486,
+   "gzip": 122894,
+   "brotli": 121266,
+   "seats": 229,
+   "places": 372,
+   "ways": 4586
+  },
+  {
+   "key": "13/4216/3002",
+   "bytes": 472,
+   "gzip": 367,
+   "brotli": 338,
+   "seats": 0,
+   "places": 0,
+   "ways": 1
+  },
+  {
+   "key": "13/4217/3002",
+   "bytes": 9487,
+   "gzip": 7181,
+   "brotli": 7023,
+   "seats": 11,
+   "places": 14,
+   "ways": 173
+  },
+  {
+   "key": "13/4218/3002",
+   "bytes": 138046,
+   "gzip": 102670,
+   "brotli": 101265,
+   "seats": 236,
+   "places": 302,
+   "ways": 3542
+  },
+  {
+   "key": "13/4219/3002",
+   "bytes": 116710,
+   "gzip": 86023,
+   "brotli": 84816,
+   "seats": 232,
+   "places": 192,
+   "ways": 2680
+  }
+ ],
+ "seats": {
+  "kept": 3144,
+  "fromOsm": 3144,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 40,
+   "same stop twice": 83,
+   "railway platform": 110,
+   "no way near": 98,
+   "other level": 3,
+   "blocked": 54,
+   "next to a bench": 47,
+   "access": 8,
+   "disused": 1
+  }
+ },
+ "places": {
+  "kept": 4512,
+  "dropped": {
+   "no way near": 27,
+   "blocked": 20,
+   "no path in park": 49,
+   "level": 76,
+   "access": 14,
+   "disused": 7,
+   "indoor": 7,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 146,
+  "road tunnel": 190,
+  "access": 7156,
+  "driveway": 288,
+  "cars only": 12,
+  "indoor": 322,
+  "cycle path": 551,
+  "area": 5,
+  "moving walkway": 119,
+  "main road without a pavement": 3,
+  "bridleway": 13
+ }
+}

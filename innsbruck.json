@@ -1,0 +1,145 @@
+{
+ "id": "innsbruck",
+ "name": {
+  "local": "Innsbruck",
+  "en": "Innsbruck"
+ },
+ "country": "AT",
+ "tz": "Europe/Vienna",
+ "box": {
+  "west": 11.349,
+  "south": 47.242,
+  "east": 11.441,
+  "north": 47.288
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4354/2871",
+   "bytes": 41397,
+   "gzip": 29692,
+   "brotli": 29168,
+   "seats": 69,
+   "places": 10,
+   "ways": 328
+  },
+  {
+   "key": "13/4355/2871",
+   "bytes": 85280,
+   "gzip": 63984,
+   "brotli": 63029,
+   "seats": 285,
+   "places": 65,
+   "ways": 1381
+  },
+  {
+   "key": "13/4356/2871",
+   "bytes": 72076,
+   "gzip": 53962,
+   "brotli": 52994,
+   "seats": 180,
+   "places": 73,
+   "ways": 1402
+  },
+  {
+   "key": "13/4354/2872",
+   "bytes": 118458,
+   "gzip": 89929,
+   "brotli": 88722,
+   "seats": 354,
+   "places": 194,
+   "ways": 2812
+  },
+  {
+   "key": "13/4355/2872",
+   "bytes": 282722,
+   "gzip": 207397,
+   "brotli": 204593,
+   "seats": 1646,
+   "places": 1058,
+   "ways": 7899
+  },
+  {
+   "key": "13/4356/2872",
+   "bytes": 135269,
+   "gzip": 101584,
+   "brotli": 100597,
+   "seats": 392,
+   "places": 252,
+   "ways": 3578
+  },
+  {
+   "key": "13/4354/2873",
+   "bytes": 60546,
+   "gzip": 45384,
+   "brotli": 44832,
+   "seats": 118,
+   "places": 49,
+   "ways": 923
+  },
+  {
+   "key": "13/4355/2873",
+   "bytes": 74149,
+   "gzip": 56575,
+   "brotli": 55723,
+   "seats": 167,
+   "places": 54,
+   "ways": 1335
+  },
+  {
+   "key": "13/4356/2873",
+   "bytes": 63128,
+   "gzip": 47082,
+   "brotli": 46415,
+   "seats": 104,
+   "places": 51,
+   "ways": 925
+  }
+ ],
+ "seats": {
+  "kept": 3315,
+  "fromOsm": 3315,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "no way near": 59,
+   "level": 10,
+   "disused": 11,
+   "access": 20,
+   "next to a bench": 97,
+   "same stop twice": 23,
+   "blocked": 42,
+   "railway platform": 36
+  }
+ },
+ "places": {
+  "kept": 1806,
+  "dropped": {
+   "level": 56,
+   "blocked": 24,
+   "access": 15,
+   "no path in park": 41,
+   "indoor": 26,
+   "no way near": 4
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1172,
+  "driveway": 4519,
+  "main road without a pavement": 96,
+  "access": 1099,
+  "indoor": 221,
+  "cycle path": 129,
+  "road tunnel": 106,
+  "area": 11,
+  "moving walkway": 15
+ }
+}

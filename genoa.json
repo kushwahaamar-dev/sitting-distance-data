@@ -1,0 +1,128 @@
+{
+ "id": "genoa",
+ "name": {
+  "local": "Genova",
+  "en": "Genoa"
+ },
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "box": {
+  "west": 8.873,
+  "south": 44.387,
+  "east": 8.987,
+  "north": 44.433
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4297/2965",
+   "bytes": 118265,
+   "gzip": 87398,
+   "brotli": 85945,
+   "seats": 167,
+   "places": 419,
+   "ways": 2856
+  },
+  {
+   "key": "13/4298/2965",
+   "bytes": 196040,
+   "gzip": 144046,
+   "brotli": 141656,
+   "seats": 320,
+   "places": 667,
+   "ways": 4625
+  },
+  {
+   "key": "13/4299/2965",
+   "bytes": 402225,
+   "gzip": 286624,
+   "brotli": 284098,
+   "seats": 747,
+   "places": 1635,
+   "ways": 10260
+  },
+  {
+   "key": "13/4300/2965",
+   "bytes": 133113,
+   "gzip": 97938,
+   "brotli": 96748,
+   "seats": 54,
+   "places": 419,
+   "ways": 2525
+  },
+  {
+   "key": "13/4298/2966",
+   "bytes": 1165,
+   "gzip": 1007,
+   "brotli": 968,
+   "seats": 0,
+   "places": 0,
+   "ways": 25
+  },
+  {
+   "key": "13/4299/2966",
+   "bytes": 87290,
+   "gzip": 66782,
+   "brotli": 65609,
+   "seats": 295,
+   "places": 272,
+   "ways": 2369
+  },
+  {
+   "key": "13/4300/2966",
+   "bytes": 98838,
+   "gzip": 74051,
+   "brotli": 72652,
+   "seats": 134,
+   "places": 313,
+   "ways": 2235
+  }
+ ],
+ "seats": {
+  "kept": 1717,
+  "fromOsm": 1717,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 25,
+   "same stop twice": 52,
+   "next to a bench": 10,
+   "no way near": 35,
+   "level": 21,
+   "blocked": 12,
+   "other level": 1
+  }
+ },
+ "places": {
+  "kept": 3725,
+  "dropped": {
+   "level": 37,
+   "no way near": 3,
+   "disused": 5,
+   "no path in park": 107,
+   "blocked": 19,
+   "access": 9,
+   "indoor": 4,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 193,
+  "road tunnel": 108,
+  "access": 1117,
+  "main road without a pavement": 16,
+  "driveway": 518,
+  "area": 3,
+  "indoor": 151,
+  "moving walkway": 18,
+  "cycle path": 39
+ }
+}

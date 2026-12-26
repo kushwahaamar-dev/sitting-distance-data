@@ -1,0 +1,118 @@
+{
+ "id": "victoria",
+ "name": {
+  "local": "Victoria",
+  "en": "Victoria"
+ },
+ "country": "CA",
+ "tz": "America/Vancouver",
+ "box": {
+  "west": -123.412,
+  "south": 48.401,
+  "east": -123.318,
+  "north": 48.455
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/1287/2832",
+   "bytes": 89720,
+   "gzip": 66064,
+   "brotli": 64974,
+   "seats": 284,
+   "places": 184,
+   "ways": 2250
+  },
+  {
+   "key": "13/1288/2832",
+   "bytes": 178496,
+   "gzip": 132612,
+   "brotli": 131053,
+   "seats": 487,
+   "places": 342,
+   "ways": 5120
+  },
+  {
+   "key": "13/1289/2832",
+   "bytes": 122374,
+   "gzip": 90873,
+   "brotli": 89763,
+   "seats": 383,
+   "places": 297,
+   "ways": 2808
+  },
+  {
+   "key": "13/1287/2833",
+   "bytes": 23208,
+   "gzip": 17367,
+   "brotli": 17030,
+   "seats": 127,
+   "places": 49,
+   "ways": 602
+  },
+  {
+   "key": "13/1288/2833",
+   "bytes": 148470,
+   "gzip": 110183,
+   "brotli": 108788,
+   "seats": 949,
+   "places": 289,
+   "ways": 3923
+  },
+  {
+   "key": "13/1289/2833",
+   "bytes": 83863,
+   "gzip": 62632,
+   "brotli": 61653,
+   "seats": 352,
+   "places": 226,
+   "ways": 2128
+  }
+ ],
+ "seats": {
+  "kept": 2582,
+  "fromOsm": 2582,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 4,
+   "no way near": 163,
+   "blocked": 22,
+   "same stop twice": 9,
+   "next to a bench": 6,
+   "other level": 8
+  }
+ },
+ "places": {
+  "kept": 1387,
+  "dropped": {
+   "no path in park": 73,
+   "access": 2,
+   "no way near": 4,
+   "blocked": 5,
+   "level": 24,
+   "indoor": 10,
+   "disused": 1
+  }
+ },
+ "waysDropped": {
+  "cars only": 63,
+  "main road without a pavement": 19,
+  "foot not allowed": 154,
+  "cycle path": 113,
+  "access": 617,
+  "driveway": 673,
+  "road tunnel": 52,
+  "area": 12,
+  "indoor": 14,
+  "moving walkway": 2
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "zaragoza",
+ "name": {
+  "local": "Zaragoza",
+  "en": "Zaragoza"
+ },
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "box": {
+  "west": -0.943,
+  "south": 41.614,
+  "east": -0.835,
+  "north": 41.686
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4074/3050",
+   "bytes": 31305,
+   "gzip": 23135,
+   "brotli": 22756,
+   "seats": 6,
+   "places": 11,
+   "ways": 507
+  },
+  {
+   "key": "13/4075/3050",
+   "bytes": 78144,
+   "gzip": 59018,
+   "brotli": 58169,
+   "seats": 13,
+   "places": 82,
+   "ways": 2063
+  },
+  {
+   "key": "13/4076/3050",
+   "bytes": 59989,
+   "gzip": 44495,
+   "brotli": 43539,
+   "seats": 80,
+   "places": 105,
+   "ways": 1517
+  },
+  {
+   "key": "13/4074/3051",
+   "bytes": 87883,
+   "gzip": 65626,
+   "brotli": 64588,
+   "seats": 27,
+   "places": 100,
+   "ways": 2298
+  },
+  {
+   "key": "13/4075/3051",
+   "bytes": 412341,
+   "gzip": 295629,
+   "brotli": 293503,
+   "seats": 474,
+   "places": 1291,
+   "ways": 13322
+  },
+  {
+   "key": "13/4076/3051",
+   "bytes": 249442,
+   "gzip": 179183,
+   "brotli": 177416,
+   "seats": 210,
+   "places": 630,
+   "ways": 7774
+  },
+  {
+   "key": "13/4074/3052",
+   "bytes": 106020,
+   "gzip": 78720,
+   "brotli": 77598,
+   "seats": 85,
+   "places": 129,
+   "ways": 2580
+  },
+  {
+   "key": "13/4075/3052",
+   "bytes": 221979,
+   "gzip": 164296,
+   "brotli": 162708,
+   "seats": 183,
+   "places": 400,
+   "ways": 6545
+  },
+  {
+   "key": "13/4076/3052",
+   "bytes": 146197,
+   "gzip": 108555,
+   "brotli": 106897,
+   "seats": 92,
+   "places": 179,
+   "ways": 3768
+  }
+ ],
+ "seats": {
+  "kept": 1170,
+  "fromOsm": 1170,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 22,
+   "no way near": 44,
+   "blocked": 19,
+   "same stop twice": 9,
+   "level": 7,
+   "indoor": 1,
+   "next to a bench": 3,
+   "other level": 1,
+   "disused": 13
+  }
+ },
+ "places": {
+  "kept": 2927,
+  "dropped": {
+   "blocked": 10,
+   "indoor": 12,
+   "level": 26,
+   "access": 8,
+   "no path in park": 88,
+   "no way near": 5,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1765,
+  "main road without a pavement": 69,
+  "access": 1071,
+  "cycle path": 1358,
+  "road tunnel": 98,
+  "driveway": 368,
+  "indoor": 58,
+  "cars only": 2,
+  "moving walkway": 8,
+  "area": 1
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "id": "dublin",
+ "name": {
+  "local": "Baile Átha Cliath",
+  "en": "Dublin"
+ },
+ "country": "IE",
+ "tz": "Europe/Dublin",
+ "box": {
+  "west": -6.33,
+  "south": 53.31,
+  "east": -6.2,
+  "north": 53.37
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/3951/2654",
+   "bytes": 87357,
+   "gzip": 65386,
+   "brotli": 64567,
+   "seats": 56,
+   "places": 79,
+   "ways": 1691
+  },
+  {
+   "key": "13/3952/2654",
+   "bytes": 95891,
+   "gzip": 73082,
+   "brotli": 71990,
+   "seats": 57,
+   "places": 223,
+   "ways": 2294
+  },
+  {
+   "key": "13/3953/2654",
+   "bytes": 161595,
+   "gzip": 122728,
+   "brotli": 121029,
+   "seats": 250,
+   "places": 365,
+   "ways": 4068
+  },
+  {
+   "key": "13/3954/2654",
+   "bytes": 93612,
+   "gzip": 71156,
+   "brotli": 70058,
+   "seats": 76,
+   "places": 238,
+   "ways": 2281
+  },
+  {
+   "key": "13/3951/2655",
+   "bytes": 96511,
+   "gzip": 73593,
+   "brotli": 72784,
+   "seats": 60,
+   "places": 160,
+   "ways": 2175
+  },
+  {
+   "key": "13/3952/2655",
+   "bytes": 134852,
+   "gzip": 102517,
+   "brotli": 101039,
+   "seats": 166,
+   "places": 351,
+   "ways": 3495
+  },
+  {
+   "key": "13/3953/2655",
+   "bytes": 303345,
+   "gzip": 227519,
+   "brotli": 225111,
+   "seats": 642,
+   "places": 1318,
+   "ways": 8797
+  },
+  {
+   "key": "13/3954/2655",
+   "bytes": 94306,
+   "gzip": 72296,
+   "brotli": 71196,
+   "seats": 137,
+   "places": 199,
+   "ways": 2767
+  },
+  {
+   "key": "13/3951/2656",
+   "bytes": 113946,
+   "gzip": 85769,
+   "brotli": 84797,
+   "seats": 40,
+   "places": 159,
+   "ways": 2776
+  },
+  {
+   "key": "13/3952/2656",
+   "bytes": 120099,
+   "gzip": 90456,
+   "brotli": 89247,
+   "seats": 36,
+   "places": 279,
+   "ways": 2707
+  },
+  {
+   "key": "13/3953/2656",
+   "bytes": 165401,
+   "gzip": 123786,
+   "brotli": 121975,
+   "seats": 111,
+   "places": 356,
+   "ways": 4310
+  },
+  {
+   "key": "13/3954/2656",
+   "bytes": 126051,
+   "gzip": 94502,
+   "brotli": 93299,
+   "seats": 196,
+   "places": 215,
+   "ways": 3345
+  }
+ ],
+ "seats": {
+  "kept": 1827,
+  "fromOsm": 1827,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "no way near": 78,
+   "blocked": 62,
+   "railway platform": 60,
+   "same stop twice": 14,
+   "next to a bench": 19,
+   "level": 23,
+   "other level": 7,
+   "disused": 3
+  }
+ },
+ "places": {
+  "kept": 3942,
+  "dropped": {
+   "level": 59,
+   "blocked": 19,
+   "access": 24,
+   "no path in park": 104,
+   "disused": 29,
+   "no way near": 9,
+   "indoor": 4,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 53,
+  "access": 4630,
+  "foot not allowed": 682,
+  "cycle path": 639,
+  "driveway": 6020,
+  "cars only": 25,
+  "indoor": 268,
+  "road tunnel": 91,
+  "area": 4,
+  "moving walkway": 9
+ }
+}

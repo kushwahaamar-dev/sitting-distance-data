@@ -1,0 +1,175 @@
+{
+ "id": "brno",
+ "name": {
+  "local": "Brno",
+  "en": "Brno"
+ },
+ "country": "CZ",
+ "tz": "Europe/Prague",
+ "box": {
+  "west": 16.546,
+  "south": 49.163,
+  "east": 16.67,
+  "north": 49.227
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4472/2805",
+   "bytes": 106305,
+   "gzip": 81841,
+   "brotli": 81050,
+   "seats": 319,
+   "places": 131,
+   "ways": 2812
+  },
+  {
+   "key": "13/4473/2805",
+   "bytes": 240082,
+   "gzip": 181402,
+   "brotli": 179876,
+   "seats": 1471,
+   "places": 355,
+   "ways": 6932
+  },
+  {
+   "key": "13/4474/2805",
+   "bytes": 146378,
+   "gzip": 111261,
+   "brotli": 110136,
+   "seats": 729,
+   "places": 233,
+   "ways": 3761
+  },
+  {
+   "key": "13/4475/2805",
+   "bytes": 77181,
+   "gzip": 59272,
+   "brotli": 58600,
+   "seats": 95,
+   "places": 32,
+   "ways": 1639
+  },
+  {
+   "key": "13/4472/2806",
+   "bytes": 94282,
+   "gzip": 71845,
+   "brotli": 70962,
+   "seats": 360,
+   "places": 94,
+   "ways": 2217
+  },
+  {
+   "key": "13/4473/2806",
+   "bytes": 277015,
+   "gzip": 208630,
+   "brotli": 206443,
+   "seats": 1637,
+   "places": 688,
+   "ways": 7822
+  },
+  {
+   "key": "13/4474/2806",
+   "bytes": 194006,
+   "gzip": 149038,
+   "brotli": 147719,
+   "seats": 682,
+   "places": 555,
+   "ways": 5393
+  },
+  {
+   "key": "13/4475/2806",
+   "bytes": 171874,
+   "gzip": 129110,
+   "brotli": 128040,
+   "seats": 663,
+   "places": 189,
+   "ways": 4750
+  },
+  {
+   "key": "13/4472/2807",
+   "bytes": 120101,
+   "gzip": 91487,
+   "brotli": 90566,
+   "seats": 331,
+   "places": 126,
+   "ways": 3712
+  },
+  {
+   "key": "13/4473/2807",
+   "bytes": 126778,
+   "gzip": 98069,
+   "brotli": 97282,
+   "seats": 362,
+   "places": 162,
+   "ways": 3875
+  },
+  {
+   "key": "13/4474/2807",
+   "bytes": 70474,
+   "gzip": 54557,
+   "brotli": 53801,
+   "seats": 192,
+   "places": 108,
+   "ways": 1881
+  },
+  {
+   "key": "13/4475/2807",
+   "bytes": 61897,
+   "gzip": 47533,
+   "brotli": 47151,
+   "seats": 61,
+   "places": 84,
+   "ways": 1845
+  }
+ ],
+ "seats": {
+  "kept": 6902,
+  "fromOsm": 6902,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 109,
+   "next to a bench": 89,
+   "same stop twice": 38,
+   "no way near": 89,
+   "blocked": 139,
+   "level": 18,
+   "other level": 3,
+   "access": 9,
+   "indoor": 5
+  }
+ },
+ "places": {
+  "kept": 2757,
+  "dropped": {
+   "level": 102,
+   "access": 27,
+   "no path in park": 85,
+   "blocked": 15,
+   "no way near": 13,
+   "disused": 2,
+   "indoor": 11
+  }
+ },
+ "waysDropped": {
+  "cars only": 129,
+  "foot not allowed": 787,
+  "access": 2680,
+  "driveway": 1647,
+  "road tunnel": 241,
+  "main road without a pavement": 80,
+  "cycle path": 60,
+  "moving walkway": 20,
+  "area": 34,
+  "indoor": 211
+ }
+}

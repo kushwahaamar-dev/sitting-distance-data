@@ -1,0 +1,150 @@
+{
+ "id": "munster",
+ "name": {
+  "local": "Münster",
+  "en": "Münster"
+ },
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "box": {
+  "west": 7.568,
+  "south": 51.93,
+  "east": 7.684,
+  "north": 51.994
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4268/2706",
+   "bytes": 83388,
+   "gzip": 65580,
+   "brotli": 64831,
+   "seats": 106,
+   "places": 120,
+   "ways": 2419
+  },
+  {
+   "key": "13/4269/2706",
+   "bytes": 125450,
+   "gzip": 98497,
+   "brotli": 97525,
+   "seats": 242,
+   "places": 196,
+   "ways": 3698
+  },
+  {
+   "key": "13/4270/2706",
+   "bytes": 56380,
+   "gzip": 44606,
+   "brotli": 43911,
+   "seats": 84,
+   "places": 72,
+   "ways": 1549
+  },
+  {
+   "key": "13/4268/2707",
+   "bytes": 96810,
+   "gzip": 75660,
+   "brotli": 74840,
+   "seats": 234,
+   "places": 148,
+   "ways": 2766
+  },
+  {
+   "key": "13/4269/2707",
+   "bytes": 211086,
+   "gzip": 162330,
+   "brotli": 160429,
+   "seats": 909,
+   "places": 612,
+   "ways": 5679
+  },
+  {
+   "key": "13/4270/2707",
+   "bytes": 81793,
+   "gzip": 64600,
+   "brotli": 63787,
+   "seats": 169,
+   "places": 139,
+   "ways": 2309
+  },
+  {
+   "key": "13/4268/2708",
+   "bytes": 52496,
+   "gzip": 41580,
+   "brotli": 40847,
+   "seats": 70,
+   "places": 94,
+   "ways": 1417
+  },
+  {
+   "key": "13/4269/2708",
+   "bytes": 86261,
+   "gzip": 67306,
+   "brotli": 66370,
+   "seats": 154,
+   "places": 133,
+   "ways": 2219
+  },
+  {
+   "key": "13/4270/2708",
+   "bytes": 66803,
+   "gzip": 52680,
+   "brotli": 51977,
+   "seats": 93,
+   "places": 77,
+   "ways": 1797
+  }
+ ],
+ "seats": {
+  "kept": 2061,
+  "fromOsm": 2061,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "same stop twice": 17,
+   "no way near": 57,
+   "railway platform": 3,
+   "blocked": 7,
+   "disused": 11,
+   "other level": 5,
+   "level": 4,
+   "access": 4,
+   "next to a bench": 4
+  }
+ },
+ "places": {
+  "kept": 1591,
+  "dropped": {
+   "access": 24,
+   "no path in park": 34,
+   "blocked": 6,
+   "level": 27,
+   "no way near": 1,
+   "indoor": 16,
+   "other level": 1,
+   "disused": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1137,
+  "driveway": 3131,
+  "cars only": 161,
+  "cycle path": 227,
+  "access": 1677,
+  "area": 38,
+  "bridleway": 27,
+  "main road without a pavement": 15,
+  "indoor": 136,
+  "road tunnel": 84,
+  "moving walkway": 8
+ }
+}

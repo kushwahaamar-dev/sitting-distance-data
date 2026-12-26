@@ -1,0 +1,244 @@
+{
+ "id": "tampere",
+ "name": {
+  "local": "Tampere",
+  "en": "Tampere"
+ },
+ "country": "FI",
+ "tz": "Europe/Helsinki",
+ "box": {
+  "west": 23.685,
+  "south": 61.471,
+  "east": 23.835,
+  "north": 61.525
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4634/2307",
+   "bytes": 38296,
+   "gzip": 29193,
+   "brotli": 28616,
+   "seats": 17,
+   "places": 58,
+   "ways": 791
+  },
+  {
+   "key": "13/4635/2307",
+   "bytes": 33640,
+   "gzip": 25700,
+   "brotli": 25222,
+   "seats": 16,
+   "places": 30,
+   "ways": 804
+  },
+  {
+   "key": "13/4636/2307",
+   "bytes": 439,
+   "gzip": 379,
+   "brotli": 343,
+   "seats": 0,
+   "places": 0,
+   "ways": 3
+  },
+  {
+   "key": "13/4637/2307",
+   "bytes": 904,
+   "gzip": 748,
+   "brotli": 710,
+   "seats": 0,
+   "places": 0,
+   "ways": 7
+  },
+  {
+   "key": "13/4638/2307",
+   "bytes": 7790,
+   "gzip": 5882,
+   "brotli": 5825,
+   "seats": 0,
+   "places": 3,
+   "ways": 95
+  },
+  {
+   "key": "13/4634/2308",
+   "bytes": 79719,
+   "gzip": 61383,
+   "brotli": 60234,
+   "seats": 72,
+   "places": 92,
+   "ways": 1798
+  },
+  {
+   "key": "13/4635/2308",
+   "bytes": 45752,
+   "gzip": 35026,
+   "brotli": 34302,
+   "seats": 61,
+   "places": 52,
+   "ways": 1134
+  },
+  {
+   "key": "13/4636/2308",
+   "bytes": 65186,
+   "gzip": 49675,
+   "brotli": 49017,
+   "seats": 208,
+   "places": 75,
+   "ways": 2019
+  },
+  {
+   "key": "13/4637/2308",
+   "bytes": 103725,
+   "gzip": 81080,
+   "brotli": 80220,
+   "seats": 97,
+   "places": 116,
+   "ways": 2909
+  },
+  {
+   "key": "13/4638/2308",
+   "bytes": 54279,
+   "gzip": 42033,
+   "brotli": 41418,
+   "seats": 17,
+   "places": 31,
+   "ways": 1183
+  },
+  {
+   "key": "13/4634/2309",
+   "bytes": 16256,
+   "gzip": 12750,
+   "brotli": 12405,
+   "seats": 17,
+   "places": 20,
+   "ways": 314
+  },
+  {
+   "key": "13/4635/2309",
+   "bytes": 31995,
+   "gzip": 24809,
+   "brotli": 24385,
+   "seats": 47,
+   "places": 33,
+   "ways": 736
+  },
+  {
+   "key": "13/4636/2309",
+   "bytes": 149848,
+   "gzip": 112426,
+   "brotli": 111356,
+   "seats": 449,
+   "places": 306,
+   "ways": 4802
+  },
+  {
+   "key": "13/4637/2309",
+   "bytes": 127533,
+   "gzip": 97974,
+   "brotli": 96971,
+   "seats": 170,
+   "places": 224,
+   "ways": 3517
+  },
+  {
+   "key": "13/4638/2309",
+   "bytes": 84101,
+   "gzip": 64363,
+   "brotli": 63325,
+   "seats": 85,
+   "places": 126,
+   "ways": 1905
+  },
+  {
+   "key": "13/4634/2310",
+   "bytes": 41559,
+   "gzip": 32199,
+   "brotli": 31589,
+   "seats": 74,
+   "places": 33,
+   "ways": 970
+  },
+  {
+   "key": "13/4635/2310",
+   "bytes": 59668,
+   "gzip": 45672,
+   "brotli": 45153,
+   "seats": 48,
+   "places": 54,
+   "ways": 1465
+  },
+  {
+   "key": "13/4636/2310",
+   "bytes": 61063,
+   "gzip": 47396,
+   "brotli": 47212,
+   "seats": 65,
+   "places": 65,
+   "ways": 1523
+  },
+  {
+   "key": "13/4637/2310",
+   "bytes": 76970,
+   "gzip": 59404,
+   "brotli": 58446,
+   "seats": 56,
+   "places": 93,
+   "ways": 1704
+  },
+  {
+   "key": "13/4638/2310",
+   "bytes": 96085,
+   "gzip": 73486,
+   "brotli": 72586,
+   "seats": 59,
+   "places": 85,
+   "ways": 2195
+  }
+ ],
+ "seats": {
+  "kept": 1558,
+  "fromOsm": 1558,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "disused": 7,
+   "railway platform": 54,
+   "next to a bench": 3,
+   "no way near": 9,
+   "blocked": 16,
+   "same stop twice": 30,
+   "level": 20,
+   "indoor": 6
+  }
+ },
+ "places": {
+  "kept": 1496,
+  "dropped": {
+   "disused": 8,
+   "no path in park": 111,
+   "access": 12,
+   "level": 36,
+   "no way near": 3,
+   "indoor": 6,
+   "blocked": 3
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 2353,
+  "access": 804,
+  "driveway": 7886,
+  "main road without a pavement": 14,
+  "indoor": 189,
+  "road tunnel": 42,
+  "area": 18,
+  "moving walkway": 7
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "gdansk",
+ "name": {
+  "local": "Gdańsk",
+  "en": "Gdańsk"
+ },
+ "country": "PL",
+ "tz": "Europe/Warsaw",
+ "box": {
+  "west": 18.571,
+  "south": 54.329,
+  "east": 18.709,
+  "north": 54.411
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4518/2614",
+   "bytes": 220599,
+   "gzip": 166408,
+   "brotli": 164825,
+   "seats": 821,
+   "places": 255,
+   "ways": 6283
+  },
+  {
+   "key": "13/4519/2614",
+   "bytes": 248785,
+   "gzip": 184994,
+   "brotli": 183498,
+   "seats": 1133,
+   "places": 263,
+   "ways": 6905
+  },
+  {
+   "key": "13/4520/2614",
+   "bytes": 90740,
+   "gzip": 68685,
+   "brotli": 67871,
+   "seats": 379,
+   "places": 143,
+   "ways": 2637
+  },
+  {
+   "key": "13/4521/2614",
+   "bytes": 12373,
+   "gzip": 9758,
+   "brotli": 9539,
+   "seats": 39,
+   "places": 11,
+   "ways": 343
+  },
+  {
+   "key": "13/4518/2615",
+   "bytes": 150658,
+   "gzip": 112979,
+   "brotli": 111818,
+   "seats": 329,
+   "places": 143,
+   "ways": 3966
+  },
+  {
+   "key": "13/4519/2615",
+   "bytes": 264855,
+   "gzip": 200951,
+   "brotli": 199294,
+   "seats": 857,
+   "places": 485,
+   "ways": 8075
+  },
+  {
+   "key": "13/4520/2615",
+   "bytes": 49328,
+   "gzip": 38246,
+   "brotli": 37601,
+   "seats": 73,
+   "places": 52,
+   "ways": 1450
+  },
+  {
+   "key": "13/4521/2615",
+   "bytes": 26867,
+   "gzip": 20601,
+   "brotli": 20335,
+   "seats": 10,
+   "places": 12,
+   "ways": 629
+  },
+  {
+   "key": "13/4518/2616",
+   "bytes": 200336,
+   "gzip": 149082,
+   "brotli": 147732,
+   "seats": 550,
+   "places": 163,
+   "ways": 6094
+  },
+  {
+   "key": "13/4519/2616",
+   "bytes": 231959,
+   "gzip": 173401,
+   "brotli": 172143,
+   "seats": 596,
+   "places": 240,
+   "ways": 7229
+  },
+  {
+   "key": "13/4520/2616",
+   "bytes": 248465,
+   "gzip": 186875,
+   "brotli": 185178,
+   "seats": 929,
+   "places": 457,
+   "ways": 8113
+  },
+  {
+   "key": "13/4521/2616",
+   "bytes": 81965,
+   "gzip": 63477,
+   "brotli": 62873,
+   "seats": 133,
+   "places": 89,
+   "ways": 2126
+  },
+  {
+   "key": "13/4518/2617",
+   "bytes": 226163,
+   "gzip": 165704,
+   "brotli": 164415,
+   "seats": 662,
+   "places": 182,
+   "ways": 7180
+  },
+  {
+   "key": "13/4519/2617",
+   "bytes": 289398,
+   "gzip": 210632,
+   "brotli": 209624,
+   "seats": 806,
+   "places": 244,
+   "ways": 9082
+  },
+  {
+   "key": "13/4520/2617",
+   "bytes": 87202,
+   "gzip": 66889,
+   "brotli": 66113,
+   "seats": 299,
+   "places": 90,
+   "ways": 2498
+  },
+  {
+   "key": "13/4521/2617",
+   "bytes": 10871,
+   "gzip": 8566,
+   "brotli": 8429,
+   "seats": 3,
+   "places": 7,
+   "ways": 212
+  }
+ ],
+ "seats": {
+  "kept": 7619,
+  "fromOsm": 7619,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "access": 4,
+   "level": 41,
+   "railway platform": 190,
+   "next to a bench": 45,
+   "same stop twice": 37,
+   "blocked": 254,
+   "no way near": 293,
+   "other level": 3,
+   "disused": 19
+  }
+ },
+ "places": {
+  "kept": 2836,
+  "dropped": {
+   "blocked": 15,
+   "level": 51,
+   "access": 5,
+   "no path in park": 8,
+   "no way near": 6,
+   "indoor": 31,
+   "disused": 11
+  }
+ },
+ "waysDropped": {
+  "cars only": 176,
+  "foot not allowed": 832,
+  "access": 5127,
+  "driveway": 6076,
+  "main road without a pavement": 84,
+  "road tunnel": 79,
+  "cycle path": 519,
+  "indoor": 143,
+  "area": 7,
+  "moving walkway": 4
+ }
+}

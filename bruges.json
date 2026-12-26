@@ -1,0 +1,118 @@
+{
+ "id": "bruges",
+ "name": {
+  "local": "Brugge",
+  "en": "Bruges"
+ },
+ "country": "BE",
+ "tz": "Europe/Brussels",
+ "box": {
+  "west": 3.182,
+  "south": 51.186,
+  "east": 3.268,
+  "north": 51.232
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4168/2734",
+   "bytes": 59579,
+   "gzip": 46364,
+   "brotli": 45689,
+   "seats": 96,
+   "places": 68,
+   "ways": 1494
+  },
+  {
+   "key": "13/4169/2734",
+   "bytes": 145189,
+   "gzip": 111988,
+   "brotli": 110420,
+   "seats": 434,
+   "places": 275,
+   "ways": 3845
+  },
+  {
+   "key": "13/4170/2734",
+   "bytes": 31518,
+   "gzip": 24928,
+   "brotli": 24506,
+   "seats": 32,
+   "places": 69,
+   "ways": 813
+  },
+  {
+   "key": "13/4168/2735",
+   "bytes": 79457,
+   "gzip": 62489,
+   "brotli": 61433,
+   "seats": 138,
+   "places": 134,
+   "ways": 1986
+  },
+  {
+   "key": "13/4169/2735",
+   "bytes": 147600,
+   "gzip": 111664,
+   "brotli": 110041,
+   "seats": 619,
+   "places": 273,
+   "ways": 4259
+  },
+  {
+   "key": "13/4170/2735",
+   "bytes": 35001,
+   "gzip": 27550,
+   "brotli": 27002,
+   "seats": 76,
+   "places": 40,
+   "ways": 878
+  }
+ ],
+ "seats": {
+  "kept": 1395,
+  "fromOsm": 1395,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 2,
+   "next to a bench": 32,
+   "same stop twice": 12,
+   "no way near": 49,
+   "blocked": 31,
+   "level": 11
+  }
+ },
+ "places": {
+  "kept": 859,
+  "dropped": {
+   "blocked": 4,
+   "no path in park": 28,
+   "indoor": 7,
+   "level": 11,
+   "access": 19,
+   "other level": 1,
+   "no way near": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 428,
+  "indoor": 132,
+  "main road without a pavement": 2,
+  "cars only": 104,
+  "driveway": 1146,
+  "road tunnel": 21,
+  "access": 639,
+  "moving walkway": 14,
+  "bridleway": 8,
+  "area": 2
+ }
+}

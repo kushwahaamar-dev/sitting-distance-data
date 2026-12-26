@@ -1,0 +1,285 @@
+{
+ "id": "newyork",
+ "name": {
+  "local": "New York",
+  "en": "New York"
+ },
+ "country": "US",
+ "tz": "America/New_York",
+ "box": {
+  "west": -74.03,
+  "south": 40.66,
+  "east": -73.89,
+  "north": 40.84
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "NYC Department of Transportation",
+   "licence": "NYC Open Data terms of use",
+   "url": "https://data.cityofnewyork.us/d/esmy-s8q5",
+   "date": "2026-12-14"
+  },
+  {
+   "name": "NYC Department of Transportation, bus stop assets; stop positions from the Metropolitan Transportation Authority",
+   "licence": "NYC Open Data terms of use; OPEN-NY terms of use",
+   "url": "https://data.cityofnewyork.us/d/gkb8-hn5i",
+   "date": "2026-12-21"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/2412/3076",
+   "bytes": 12559,
+   "gzip": 9443,
+   "brotli": 9205,
+   "seats": 62,
+   "places": 6,
+   "ways": 398
+  },
+  {
+   "key": "13/2413/3076",
+   "bytes": 259324,
+   "gzip": 186915,
+   "brotli": 184665,
+   "seats": 499,
+   "places": 624,
+   "ways": 8877
+  },
+  {
+   "key": "13/2414/3076",
+   "bytes": 281492,
+   "gzip": 201956,
+   "brotli": 199876,
+   "seats": 699,
+   "places": 567,
+   "ways": 9284
+  },
+  {
+   "key": "13/2412/3077",
+   "bytes": 156983,
+   "gzip": 115480,
+   "brotli": 113731,
+   "seats": 379,
+   "places": 534,
+   "ways": 4694
+  },
+  {
+   "key": "13/2413/3077",
+   "bytes": 303745,
+   "gzip": 218441,
+   "brotli": 216126,
+   "seats": 766,
+   "places": 897,
+   "ways": 9330
+  },
+  {
+   "key": "13/2414/3077",
+   "bytes": 69275,
+   "gzip": 52046,
+   "brotli": 51328,
+   "seats": 64,
+   "places": 67,
+   "ways": 2077
+  },
+  {
+   "key": "13/2411/3078",
+   "bytes": 17446,
+   "gzip": 13127,
+   "brotli": 12819,
+   "seats": 54,
+   "places": 19,
+   "ways": 653
+  },
+  {
+   "key": "13/2412/3078",
+   "bytes": 373393,
+   "gzip": 267382,
+   "brotli": 264483,
+   "seats": 1233,
+   "places": 1586,
+   "ways": 12629
+  },
+  {
+   "key": "13/2413/3078",
+   "bytes": 280532,
+   "gzip": 204935,
+   "brotli": 202521,
+   "seats": 757,
+   "places": 1012,
+   "ways": 8682
+  },
+  {
+   "key": "13/2414/3078",
+   "bytes": 269477,
+   "gzip": 194853,
+   "brotli": 193401,
+   "seats": 239,
+   "places": 684,
+   "ways": 8807
+  },
+  {
+   "key": "13/2411/3079",
+   "bytes": 140763,
+   "gzip": 102010,
+   "brotli": 100776,
+   "seats": 744,
+   "places": 302,
+   "ways": 5005
+  },
+  {
+   "key": "13/2412/3079",
+   "bytes": 426551,
+   "gzip": 303238,
+   "brotli": 299507,
+   "seats": 2448,
+   "places": 1876,
+   "ways": 13047
+  },
+  {
+   "key": "13/2413/3079",
+   "bytes": 284457,
+   "gzip": 200871,
+   "brotli": 198010,
+   "seats": 1180,
+   "places": 802,
+   "ways": 9424
+  },
+  {
+   "key": "13/2414/3079",
+   "bytes": 300245,
+   "gzip": 217776,
+   "brotli": 216191,
+   "seats": 230,
+   "places": 715,
+   "ways": 10131
+  },
+  {
+   "key": "13/2411/3080",
+   "bytes": 204125,
+   "gzip": 140513,
+   "brotli": 138199,
+   "seats": 1629,
+   "places": 424,
+   "ways": 7145
+  },
+  {
+   "key": "13/2412/3080",
+   "bytes": 393299,
+   "gzip": 274266,
+   "brotli": 270860,
+   "seats": 2161,
+   "places": 1110,
+   "ways": 12955
+  },
+  {
+   "key": "13/2413/3080",
+   "bytes": 331731,
+   "gzip": 224889,
+   "brotli": 222343,
+   "seats": 1157,
+   "places": 1222,
+   "ways": 11189
+  },
+  {
+   "key": "13/2414/3080",
+   "bytes": 288648,
+   "gzip": 200197,
+   "brotli": 197968,
+   "seats": 136,
+   "places": 806,
+   "ways": 10168
+  },
+  {
+   "key": "13/2411/3081",
+   "bytes": 74845,
+   "gzip": 54401,
+   "brotli": 53534,
+   "seats": 274,
+   "places": 181,
+   "ways": 2526
+  },
+  {
+   "key": "13/2412/3081",
+   "bytes": 316939,
+   "gzip": 225262,
+   "brotli": 223004,
+   "seats": 994,
+   "places": 918,
+   "ways": 9934
+  },
+  {
+   "key": "13/2413/3081",
+   "bytes": 281990,
+   "gzip": 193639,
+   "brotli": 191867,
+   "seats": 444,
+   "places": 967,
+   "ways": 9922
+  },
+  {
+   "key": "13/2414/3081",
+   "bytes": 316293,
+   "gzip": 219930,
+   "brotli": 218471,
+   "seats": 276,
+   "places": 497,
+   "ways": 12611
+  }
+ ],
+ "seats": {
+  "kept": 16425,
+  "fromOsm": 13956,
+  "fromLists": {
+   "newyork": 2596,
+   "newyork-bus": 757
+  },
+  "merged": 440,
+  "dropped": {
+   "no way near": 518,
+   "level": 132,
+   "indoor": 130,
+   "next to a bench": 52,
+   "blocked": 638,
+   "other level": 29,
+   "newyork: other level": 1,
+   "newyork: no way near": 3,
+   "same stop twice": 35,
+   "disused": 4,
+   "access": 8,
+   "newyork: blocked": 1,
+   "railway platform": 1
+  }
+ },
+ "places": {
+  "kept": 15816,
+  "dropped": {
+   "level": 532,
+   "blocked": 27,
+   "no way near": 17,
+   "other level": 3,
+   "no path in park": 450,
+   "access": 85,
+   "indoor": 18,
+   "disused": 23
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1443,
+  "access": 5597,
+  "main road without a pavement": 178,
+  "driveway": 2130,
+  "cars only": 4,
+  "road tunnel": 401,
+  "bridleway": 8,
+  "indoor": 736,
+  "area": 9,
+  "moving walkway": 86
+ }
+}

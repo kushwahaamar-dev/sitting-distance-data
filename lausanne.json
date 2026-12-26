@@ -1,0 +1,120 @@
+{
+ "id": "lausanne",
+ "name": {
+  "local": "Lausanne",
+  "en": "Lausanne"
+ },
+ "country": "CH",
+ "tz": "Europe/Zurich",
+ "box": {
+  "west": 6.587,
+  "south": 46.497,
+  "east": 6.679,
+  "north": 46.543
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4245/2896",
+   "bytes": 209012,
+   "gzip": 156919,
+   "brotli": 155183,
+   "seats": 336,
+   "places": 306,
+   "ways": 5713
+  },
+  {
+   "key": "13/4246/2896",
+   "bytes": 203727,
+   "gzip": 153130,
+   "brotli": 151327,
+   "seats": 470,
+   "places": 239,
+   "ways": 5667
+  },
+  {
+   "key": "13/4247/2896",
+   "bytes": 155045,
+   "gzip": 115304,
+   "brotli": 114000,
+   "seats": 266,
+   "places": 163,
+   "ways": 3973
+  },
+  {
+   "key": "13/4245/2897",
+   "bytes": 101358,
+   "gzip": 77155,
+   "brotli": 76298,
+   "seats": 175,
+   "places": 121,
+   "ways": 2778
+  },
+  {
+   "key": "13/4246/2897",
+   "bytes": 250813,
+   "gzip": 185231,
+   "brotli": 182967,
+   "seats": 942,
+   "places": 563,
+   "ways": 7660
+  },
+  {
+   "key": "13/4247/2897",
+   "bytes": 201308,
+   "gzip": 149384,
+   "brotli": 147413,
+   "seats": 584,
+   "places": 373,
+   "ways": 5446
+  }
+ ],
+ "seats": {
+  "kept": 2773,
+  "fromOsm": 2773,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 44,
+   "railway platform": 19,
+   "next to a bench": 28,
+   "same stop twice": 46,
+   "no way near": 120,
+   "other level": 3,
+   "blocked": 54,
+   "access": 1,
+   "indoor": 13
+  }
+ },
+ "places": {
+  "kept": 1765,
+  "dropped": {
+   "no way near": 2,
+   "level": 75,
+   "blocked": 9,
+   "other level": 1,
+   "access": 12,
+   "no path in park": 32,
+   "disused": 1,
+   "indoor": 2
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 316,
+  "driveway": 5682,
+  "main road without a pavement": 63,
+  "moving walkway": 48,
+  "access": 1522,
+  "road tunnel": 92,
+  "indoor": 196,
+  "area": 36
+ }
+}

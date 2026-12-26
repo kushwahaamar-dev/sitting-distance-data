@@ -1,0 +1,173 @@
+{
+ "id": "athens",
+ "name": {
+  "local": "Αθήνα",
+  "en": "Athens"
+ },
+ "country": "GR",
+ "tz": "Europe/Athens",
+ "box": {
+  "west": 23.66,
+  "south": 37.943,
+  "east": 23.796,
+  "north": 38.025
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4634/3159",
+   "bytes": 153696,
+   "gzip": 112868,
+   "brotli": 111383,
+   "seats": 115,
+   "places": 454,
+   "ways": 3696
+  },
+  {
+   "key": "13/4635/3159",
+   "bytes": 227326,
+   "gzip": 166244,
+   "brotli": 164376,
+   "seats": 291,
+   "places": 1225,
+   "ways": 5436
+  },
+  {
+   "key": "13/4636/3159",
+   "bytes": 230978,
+   "gzip": 170583,
+   "brotli": 168677,
+   "seats": 460,
+   "places": 1408,
+   "ways": 4902
+  },
+  {
+   "key": "13/4637/3159",
+   "bytes": 150924,
+   "gzip": 111992,
+   "brotli": 110380,
+   "seats": 222,
+   "places": 908,
+   "ways": 3349
+  },
+  {
+   "key": "13/4634/3160",
+   "bytes": 168266,
+   "gzip": 122143,
+   "brotli": 120733,
+   "seats": 184,
+   "places": 768,
+   "ways": 3825
+  },
+  {
+   "key": "13/4635/3160",
+   "bytes": 274907,
+   "gzip": 201942,
+   "brotli": 199852,
+   "seats": 826,
+   "places": 1604,
+   "ways": 6011
+  },
+  {
+   "key": "13/4636/3160",
+   "bytes": 374298,
+   "gzip": 262906,
+   "brotli": 259929,
+   "seats": 1496,
+   "places": 2357,
+   "ways": 7415
+  },
+  {
+   "key": "13/4637/3160",
+   "bytes": 121875,
+   "gzip": 88945,
+   "brotli": 87683,
+   "seats": 125,
+   "places": 271,
+   "ways": 2298
+  },
+  {
+   "key": "13/4634/3161",
+   "bytes": 199038,
+   "gzip": 144857,
+   "brotli": 143139,
+   "seats": 825,
+   "places": 986,
+   "ways": 4489
+  },
+  {
+   "key": "13/4635/3161",
+   "bytes": 229411,
+   "gzip": 170443,
+   "brotli": 168613,
+   "seats": 509,
+   "places": 1287,
+   "ways": 5295
+  },
+  {
+   "key": "13/4636/3161",
+   "bytes": 291681,
+   "gzip": 209315,
+   "brotli": 207425,
+   "seats": 308,
+   "places": 882,
+   "ways": 8465
+  },
+  {
+   "key": "13/4637/3161",
+   "bytes": 56116,
+   "gzip": 39502,
+   "brotli": 38880,
+   "seats": 20,
+   "places": 9,
+   "ways": 545
+  }
+ ],
+ "seats": {
+  "kept": 5381,
+  "fromOsm": 5381,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "indoor": 18,
+   "same stop twice": 25,
+   "no way near": 208,
+   "disused": 2,
+   "railway platform": 23,
+   "level": 21,
+   "next to a bench": 46,
+   "blocked": 82
+  }
+ },
+ "places": {
+  "kept": 12159,
+  "dropped": {
+   "indoor": 17,
+   "level": 108,
+   "no way near": 22,
+   "no path in park": 1024,
+   "disused": 8,
+   "blocked": 23,
+   "access": 9
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 304,
+  "main road without a pavement": 45,
+  "cars only": 162,
+  "road tunnel": 107,
+  "access": 774,
+  "driveway": 714,
+  "moving walkway": 60,
+  "indoor": 75,
+  "area": 1
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "id": "trieste",
+ "name": {
+  "local": "Trieste",
+  "en": "Trieste"
+ },
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "box": {
+  "west": 13.73,
+  "south": 45.627,
+  "east": 13.82,
+  "north": 45.673
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4408/2925",
+   "bytes": 5934,
+   "gzip": 4819,
+   "brotli": 4743,
+   "seats": 0,
+   "places": 3,
+   "ways": 137
+  },
+  {
+   "key": "13/4409/2925",
+   "bytes": 247726,
+   "gzip": 181184,
+   "brotli": 178908,
+   "seats": 270,
+   "places": 757,
+   "ways": 5638
+  },
+  {
+   "key": "13/4410/2925",
+   "bytes": 89180,
+   "gzip": 65687,
+   "brotli": 64582,
+   "seats": 89,
+   "places": 134,
+   "ways": 1455
+  },
+  {
+   "key": "13/4408/2926",
+   "bytes": 7299,
+   "gzip": 5742,
+   "brotli": 5627,
+   "seats": 8,
+   "places": 9,
+   "ways": 164
+  },
+  {
+   "key": "13/4409/2926",
+   "bytes": 143322,
+   "gzip": 106284,
+   "brotli": 104743,
+   "seats": 92,
+   "places": 351,
+   "ways": 3264
+  },
+  {
+   "key": "13/4410/2926",
+   "bytes": 131448,
+   "gzip": 95371,
+   "brotli": 93972,
+   "seats": 55,
+   "places": 282,
+   "ways": 2431
+  }
+ ],
+ "seats": {
+  "kept": 514,
+  "fromOsm": 514,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "access": 9,
+   "next to a bench": 2,
+   "same stop twice": 7,
+   "blocked": 11,
+   "no way near": 10
+  }
+ },
+ "places": {
+  "kept": 1536,
+  "dropped": {
+   "blocked": 9,
+   "level": 3,
+   "access": 4,
+   "no way near": 11,
+   "no path in park": 1,
+   "disused": 1
+  }
+ },
+ "waysDropped": {
+  "access": 3314,
+  "driveway": 1089,
+  "road tunnel": 71,
+  "foot not allowed": 70,
+  "main road without a pavement": 9,
+  "cars only": 4,
+  "cycle path": 19,
+  "indoor": 28,
+  "bridleway": 3,
+  "moving walkway": 1
+ }
+}

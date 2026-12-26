@@ -1,0 +1,207 @@
+{
+ "id": "bergen",
+ "name": {
+  "local": "Bergen",
+  "en": "Bergen"
+ },
+ "country": "NO",
+ "tz": "Europe/Oslo",
+ "box": {
+  "west": 5.24,
+  "south": 60.36,
+  "east": 5.404,
+  "north": 60.424
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4215/2359",
+   "bytes": 26075,
+   "gzip": 19062,
+   "brotli": 18724,
+   "seats": 0,
+   "places": 27,
+   "ways": 437
+  },
+  {
+   "key": "13/4216/2359",
+   "bytes": 54070,
+   "gzip": 39933,
+   "brotli": 39390,
+   "seats": 46,
+   "places": 28,
+   "ways": 1111
+  },
+  {
+   "key": "13/4217/2359",
+   "bytes": 38699,
+   "gzip": 27884,
+   "brotli": 27503,
+   "seats": 8,
+   "places": 9,
+   "ways": 518
+  },
+  {
+   "key": "13/4218/2359",
+   "bytes": 25028,
+   "gzip": 16998,
+   "brotli": 16797,
+   "seats": 0,
+   "places": 1,
+   "ways": 141
+  },
+  {
+   "key": "13/4215/2360",
+   "bytes": 18800,
+   "gzip": 14033,
+   "brotli": 13773,
+   "seats": 12,
+   "places": 7,
+   "ways": 352
+  },
+  {
+   "key": "13/4216/2360",
+   "bytes": 41530,
+   "gzip": 31764,
+   "brotli": 31142,
+   "seats": 147,
+   "places": 45,
+   "ways": 1347
+  },
+  {
+   "key": "13/4217/2360",
+   "bytes": 148458,
+   "gzip": 109689,
+   "brotli": 108338,
+   "seats": 379,
+   "places": 177,
+   "ways": 3571
+  },
+  {
+   "key": "13/4218/2360",
+   "bytes": 32003,
+   "gzip": 22313,
+   "brotli": 21970,
+   "seats": 14,
+   "places": 0,
+   "ways": 244
+  },
+  {
+   "key": "13/4215/2361",
+   "bytes": 60247,
+   "gzip": 43962,
+   "brotli": 43607,
+   "seats": 14,
+   "places": 37,
+   "ways": 1055
+  },
+  {
+   "key": "13/4216/2361",
+   "bytes": 96074,
+   "gzip": 71778,
+   "brotli": 71022,
+   "seats": 81,
+   "places": 77,
+   "ways": 2424
+  },
+  {
+   "key": "13/4217/2361",
+   "bytes": 240022,
+   "gzip": 177907,
+   "brotli": 176040,
+   "seats": 681,
+   "places": 306,
+   "ways": 6948
+  },
+  {
+   "key": "13/4218/2361",
+   "bytes": 50440,
+   "gzip": 36911,
+   "brotli": 36242,
+   "seats": 27,
+   "places": 7,
+   "ways": 885
+  },
+  {
+   "key": "13/4215/2362",
+   "bytes": 65854,
+   "gzip": 48254,
+   "brotli": 47593,
+   "seats": 10,
+   "places": 37,
+   "ways": 1133
+  },
+  {
+   "key": "13/4216/2362",
+   "bytes": 95851,
+   "gzip": 70842,
+   "brotli": 70091,
+   "seats": 61,
+   "places": 81,
+   "ways": 1895
+  },
+  {
+   "key": "13/4217/2362",
+   "bytes": 124707,
+   "gzip": 92300,
+   "brotli": 91542,
+   "seats": 124,
+   "places": 77,
+   "ways": 2781
+  },
+  {
+   "key": "13/4218/2362",
+   "bytes": 96504,
+   "gzip": 70370,
+   "brotli": 69642,
+   "seats": 60,
+   "places": 64,
+   "ways": 1846
+  }
+ ],
+ "seats": {
+  "kept": 1664,
+  "fromOsm": 1664,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 2,
+   "same stop twice": 26,
+   "blocked": 15,
+   "no way near": 30,
+   "next to a bench": 13,
+   "railway platform": 33,
+   "other level": 8
+  }
+ },
+ "places": {
+  "kept": 980,
+  "dropped": {
+   "access": 3,
+   "level": 40,
+   "blocked": 3,
+   "no path in park": 20,
+   "indoor": 3
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 318,
+  "main road without a pavement": 40,
+  "indoor": 136,
+  "driveway": 1091,
+  "road tunnel": 27,
+  "access": 369,
+  "cars only": 14,
+  "moving walkway": 7,
+  "bridleway": 2,
+  "area": 1
+ }
+}

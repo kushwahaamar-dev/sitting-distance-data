@@ -1,0 +1,143 @@
+{
+ "id": "odense",
+ "name": {
+  "local": "Odense",
+  "en": "Odense"
+ },
+ "country": "DK",
+ "tz": "Europe/Copenhagen",
+ "box": {
+  "west": 10.333,
+  "south": 55.37,
+  "east": 10.443,
+  "north": 55.424
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4331/2574",
+   "bytes": 61973,
+   "gzip": 47589,
+   "brotli": 46964,
+   "seats": 33,
+   "places": 69,
+   "ways": 1682
+  },
+  {
+   "key": "13/4332/2574",
+   "bytes": 65383,
+   "gzip": 50533,
+   "brotli": 49760,
+   "seats": 90,
+   "places": 74,
+   "ways": 1964
+  },
+  {
+   "key": "13/4333/2574",
+   "bytes": 67905,
+   "gzip": 52320,
+   "brotli": 51751,
+   "seats": 30,
+   "places": 60,
+   "ways": 2003
+  },
+  {
+   "key": "13/4331/2575",
+   "bytes": 104699,
+   "gzip": 79925,
+   "brotli": 78965,
+   "seats": 191,
+   "places": 95,
+   "ways": 3309
+  },
+  {
+   "key": "13/4332/2575",
+   "bytes": 135216,
+   "gzip": 105794,
+   "brotli": 104616,
+   "seats": 345,
+   "places": 264,
+   "ways": 4055
+  },
+  {
+   "key": "13/4333/2575",
+   "bytes": 91878,
+   "gzip": 71510,
+   "brotli": 70906,
+   "seats": 85,
+   "places": 97,
+   "ways": 2744
+  },
+  {
+   "key": "13/4331/2576",
+   "bytes": 56644,
+   "gzip": 43795,
+   "brotli": 43218,
+   "seats": 16,
+   "places": 46,
+   "ways": 1664
+  },
+  {
+   "key": "13/4332/2576",
+   "bytes": 80743,
+   "gzip": 62359,
+   "brotli": 61477,
+   "seats": 124,
+   "places": 99,
+   "ways": 2433
+  },
+  {
+   "key": "13/4333/2576",
+   "bytes": 83464,
+   "gzip": 64258,
+   "brotli": 63641,
+   "seats": 104,
+   "places": 77,
+   "ways": 2486
+  }
+ ],
+ "seats": {
+  "kept": 1018,
+  "fromOsm": 1018,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 49,
+   "no way near": 114,
+   "next to a bench": 8,
+   "same stop twice": 4,
+   "other level": 15,
+   "blocked": 10
+  }
+ },
+ "places": {
+  "kept": 881,
+  "dropped": {
+   "access": 14,
+   "no path in park": 41,
+   "level": 18,
+   "no way near": 12,
+   "blocked": 2,
+   "indoor": 8
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1168,
+  "access": 557,
+  "driveway": 1667,
+  "bridleway": 31,
+  "main road without a pavement": 10,
+  "indoor": 101,
+  "moving walkway": 11,
+  "road tunnel": 28,
+  "area": 2
+ }
+}

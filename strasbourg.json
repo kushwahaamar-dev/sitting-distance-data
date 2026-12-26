@@ -1,0 +1,148 @@
+{
+ "id": "strasbourg",
+ "name": {
+  "local": "Strasbourg",
+  "en": "Strasbourg"
+ },
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "box": {
+  "west": 7.696,
+  "south": 48.551,
+  "east": 7.804,
+  "north": 48.615
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4271/2826",
+   "bytes": 90376,
+   "gzip": 68854,
+   "brotli": 67945,
+   "seats": 77,
+   "places": 113,
+   "ways": 2392
+  },
+  {
+   "key": "13/4272/2826",
+   "bytes": 142721,
+   "gzip": 106955,
+   "brotli": 105549,
+   "seats": 348,
+   "places": 219,
+   "ways": 4078
+  },
+  {
+   "key": "13/4273/2826",
+   "bytes": 47156,
+   "gzip": 35870,
+   "brotli": 35076,
+   "seats": 72,
+   "places": 52,
+   "ways": 877
+  },
+  {
+   "key": "13/4271/2827",
+   "bytes": 190981,
+   "gzip": 144614,
+   "brotli": 142806,
+   "seats": 387,
+   "places": 308,
+   "ways": 4962
+  },
+  {
+   "key": "13/4272/2827",
+   "bytes": 274836,
+   "gzip": 202485,
+   "brotli": 199795,
+   "seats": 1259,
+   "places": 713,
+   "ways": 7768
+  },
+  {
+   "key": "13/4273/2827",
+   "bytes": 59115,
+   "gzip": 45641,
+   "brotli": 44847,
+   "seats": 84,
+   "places": 76,
+   "ways": 1401
+  },
+  {
+   "key": "13/4271/2828",
+   "bytes": 101257,
+   "gzip": 76482,
+   "brotli": 75420,
+   "seats": 152,
+   "places": 149,
+   "ways": 2546
+  },
+  {
+   "key": "13/4272/2828",
+   "bytes": 198271,
+   "gzip": 148464,
+   "brotli": 146652,
+   "seats": 489,
+   "places": 316,
+   "ways": 5879
+  },
+  {
+   "key": "13/4273/2828",
+   "bytes": 54958,
+   "gzip": 41992,
+   "brotli": 41094,
+   "seats": 246,
+   "places": 59,
+   "ways": 1490
+  }
+ ],
+ "seats": {
+  "kept": 3114,
+  "fromOsm": 3114,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "same stop twice": 254,
+   "no way near": 105,
+   "railway platform": 112,
+   "level": 24,
+   "blocked": 41,
+   "disused": 3,
+   "indoor": 2,
+   "next to a bench": 6,
+   "other level": 3,
+   "access": 2
+  }
+ },
+ "places": {
+  "kept": 2005,
+  "dropped": {
+   "no way near": 3,
+   "indoor": 67,
+   "no path in park": 225,
+   "blocked": 9,
+   "disused": 11,
+   "level": 28,
+   "access": 8
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 64,
+  "foot not allowed": 601,
+  "road tunnel": 49,
+  "access": 1985,
+  "indoor": 162,
+  "cycle path": 1463,
+  "driveway": 528,
+  "area": 33,
+  "moving walkway": 27
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "id": "seville",
+ "name": {
+  "local": "Sevilla",
+  "en": "Seville"
+ },
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "box": {
+  "west": -6.035,
+  "south": 37.353,
+  "east": -5.933,
+  "north": 37.425
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/3958/3176",
+   "bytes": 45809,
+   "gzip": 33961,
+   "brotli": 33198,
+   "seats": 26,
+   "places": 50,
+   "ways": 1079
+  },
+  {
+   "key": "13/3959/3176",
+   "bytes": 97730,
+   "gzip": 72010,
+   "brotli": 70863,
+   "seats": 109,
+   "places": 237,
+   "ways": 2613
+  },
+  {
+   "key": "13/3960/3176",
+   "bytes": 105086,
+   "gzip": 76960,
+   "brotli": 75915,
+   "seats": 74,
+   "places": 206,
+   "ways": 2822
+  },
+  {
+   "key": "13/3958/3177",
+   "bytes": 142315,
+   "gzip": 102540,
+   "brotli": 100640,
+   "seats": 510,
+   "places": 263,
+   "ways": 3820
+  },
+  {
+   "key": "13/3959/3177",
+   "bytes": 291520,
+   "gzip": 205604,
+   "brotli": 203783,
+   "seats": 777,
+   "places": 1339,
+   "ways": 7344
+  },
+  {
+   "key": "13/3960/3177",
+   "bytes": 205217,
+   "gzip": 146484,
+   "brotli": 144642,
+   "seats": 213,
+   "places": 637,
+   "ways": 5163
+  },
+  {
+   "key": "13/3958/3178",
+   "bytes": 130685,
+   "gzip": 97286,
+   "brotli": 95991,
+   "seats": 219,
+   "places": 196,
+   "ways": 3151
+  },
+  {
+   "key": "13/3959/3178",
+   "bytes": 92548,
+   "gzip": 67667,
+   "brotli": 66465,
+   "seats": 113,
+   "places": 191,
+   "ways": 2637
+  },
+  {
+   "key": "13/3960/3178",
+   "bytes": 108821,
+   "gzip": 79925,
+   "brotli": 78706,
+   "seats": 65,
+   "places": 183,
+   "ways": 2899
+  }
+ ],
+ "seats": {
+  "kept": 2106,
+  "fromOsm": 2106,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "no way near": 165,
+   "blocked": 31,
+   "access": 16,
+   "next to a bench": 7,
+   "same stop twice": 11,
+   "railway platform": 5
+  }
+ },
+ "places": {
+  "kept": 3302,
+  "dropped": {
+   "blocked": 47,
+   "no path in park": 346,
+   "no way near": 25,
+   "access": 31,
+   "disused": 1,
+   "level": 11,
+   "indoor": 2,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "road tunnel": 86,
+  "cars only": 129,
+  "access": 1447,
+  "foot not allowed": 145,
+  "main road without a pavement": 32,
+  "cycle path": 1787,
+  "driveway": 288,
+  "indoor": 111,
+  "area": 15,
+  "moving walkway": 7
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "id": "oxford",
+ "name": {
+  "local": "Oxford",
+  "en": "Oxford"
+ },
+ "country": "GB",
+ "tz": "Europe/London",
+ "box": {
+  "west": -1.3,
+  "south": 51.72,
+  "east": -1.2,
+  "north": 51.79
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4066/2713",
+   "bytes": 45343,
+   "gzip": 35464,
+   "brotli": 34728,
+   "seats": 43,
+   "places": 62,
+   "ways": 1264
+  },
+  {
+   "key": "13/4067/2713",
+   "bytes": 27863,
+   "gzip": 21533,
+   "brotli": 21090,
+   "seats": 22,
+   "places": 31,
+   "ways": 746
+  },
+  {
+   "key": "13/4068/2713",
+   "bytes": 8639,
+   "gzip": 6627,
+   "brotli": 6535,
+   "seats": 2,
+   "places": 3,
+   "ways": 150
+  },
+  {
+   "key": "13/4066/2714",
+   "bytes": 21304,
+   "gzip": 16516,
+   "brotli": 16181,
+   "seats": 24,
+   "places": 10,
+   "ways": 510
+  },
+  {
+   "key": "13/4067/2714",
+   "bytes": 102864,
+   "gzip": 78612,
+   "brotli": 77527,
+   "seats": 281,
+   "places": 250,
+   "ways": 2895
+  },
+  {
+   "key": "13/4068/2714",
+   "bytes": 109017,
+   "gzip": 83639,
+   "brotli": 82676,
+   "seats": 178,
+   "places": 193,
+   "ways": 3053
+  },
+  {
+   "key": "13/4066/2715",
+   "bytes": 49348,
+   "gzip": 38512,
+   "brotli": 37577,
+   "seats": 64,
+   "places": 93,
+   "ways": 1444
+  },
+  {
+   "key": "13/4067/2715",
+   "bytes": 121862,
+   "gzip": 93483,
+   "brotli": 91857,
+   "seats": 308,
+   "places": 420,
+   "ways": 3699
+  },
+  {
+   "key": "13/4068/2715",
+   "bytes": 124162,
+   "gzip": 95056,
+   "brotli": 93790,
+   "seats": 151,
+   "places": 212,
+   "ways": 3488
+  },
+  {
+   "key": "13/4066/2716",
+   "bytes": 20973,
+   "gzip": 16204,
+   "brotli": 15846,
+   "seats": 14,
+   "places": 29,
+   "ways": 442
+  },
+  {
+   "key": "13/4067/2716",
+   "bytes": 41369,
+   "gzip": 32356,
+   "brotli": 31624,
+   "seats": 38,
+   "places": 53,
+   "ways": 952
+  },
+  {
+   "key": "13/4068/2716",
+   "bytes": 68244,
+   "gzip": 52436,
+   "brotli": 51528,
+   "seats": 63,
+   "places": 117,
+   "ways": 1928
+  }
+ ],
+ "seats": {
+  "kept": 1188,
+  "fromOsm": 1188,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 6,
+   "next to a bench": 34,
+   "same stop twice": 17,
+   "blocked": 33,
+   "no way near": 156,
+   "disused": 3,
+   "access": 36,
+   "level": 6
+  }
+ },
+ "places": {
+  "kept": 1473,
+  "dropped": {
+   "access": 37,
+   "no path in park": 31,
+   "level": 21,
+   "no way near": 15,
+   "blocked": 6,
+   "disused": 6,
+   "indoor": 9
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 387,
+  "driveway": 886,
+  "main road without a pavement": 143,
+  "access": 3701,
+  "cars only": 18,
+  "indoor": 70,
+  "area": 10,
+  "bridleway": 7,
+  "road tunnel": 37,
+  "moving walkway": 11
+ }
+}

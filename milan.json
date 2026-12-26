@@ -1,0 +1,297 @@
+{
+ "id": "milan",
+ "name": {
+  "local": "Milano",
+  "en": "Milan"
+ },
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "box": {
+  "west": 9.09,
+  "south": 45.41,
+  "east": 9.28,
+  "north": 45.52
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Comune di Milano",
+   "licence": "CC BY 4.0",
+   "url": "https://dati.comune.milano.it/dataset/a2dae4ad-760e-4ef4-9025-c183f4abfabd",
+   "date": "2026-11-12"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4302/2930",
+   "bytes": 74322,
+   "gzip": 56300,
+   "brotli": 55424,
+   "seats": 127,
+   "places": 126,
+   "ways": 1759
+  },
+  {
+   "key": "13/4303/2930",
+   "bytes": 242770,
+   "gzip": 177857,
+   "brotli": 175769,
+   "seats": 2225,
+   "places": 381,
+   "ways": 6249
+  },
+  {
+   "key": "13/4304/2930",
+   "bytes": 284108,
+   "gzip": 210391,
+   "brotli": 208030,
+   "seats": 2091,
+   "places": 492,
+   "ways": 7946
+  },
+  {
+   "key": "13/4305/2930",
+   "bytes": 357271,
+   "gzip": 263901,
+   "brotli": 261427,
+   "seats": 2432,
+   "places": 894,
+   "ways": 9815
+  },
+  {
+   "key": "13/4306/2930",
+   "bytes": 223789,
+   "gzip": 164192,
+   "brotli": 162279,
+   "seats": 1854,
+   "places": 457,
+   "ways": 5104
+  },
+  {
+   "key": "13/4307/2930",
+   "bytes": 103402,
+   "gzip": 78716,
+   "brotli": 78100,
+   "seats": 186,
+   "places": 150,
+   "ways": 2640
+  },
+  {
+   "key": "13/4302/2931",
+   "bytes": 91699,
+   "gzip": 69420,
+   "brotli": 68295,
+   "seats": 423,
+   "places": 171,
+   "ways": 2277
+  },
+  {
+   "key": "13/4303/2931",
+   "bytes": 227016,
+   "gzip": 168532,
+   "brotli": 166599,
+   "seats": 1650,
+   "places": 391,
+   "ways": 6139
+  },
+  {
+   "key": "13/4304/2931",
+   "bytes": 465761,
+   "gzip": 344771,
+   "brotli": 341836,
+   "seats": 2877,
+   "places": 1264,
+   "ways": 13780
+  },
+  {
+   "key": "13/4305/2931",
+   "bytes": 564608,
+   "gzip": 415164,
+   "brotli": 412477,
+   "seats": 3118,
+   "places": 1826,
+   "ways": 17127
+  },
+  {
+   "key": "13/4306/2931",
+   "bytes": 220652,
+   "gzip": 162984,
+   "brotli": 161218,
+   "seats": 1465,
+   "places": 481,
+   "ways": 5840
+  },
+  {
+   "key": "13/4307/2931",
+   "bytes": 91801,
+   "gzip": 69234,
+   "brotli": 68483,
+   "seats": 83,
+   "places": 116,
+   "ways": 2158
+  },
+  {
+   "key": "13/4302/2932",
+   "bytes": 110433,
+   "gzip": 83003,
+   "brotli": 81940,
+   "seats": 341,
+   "places": 196,
+   "ways": 2882
+  },
+  {
+   "key": "13/4303/2932",
+   "bytes": 229139,
+   "gzip": 169332,
+   "brotli": 167560,
+   "seats": 1700,
+   "places": 481,
+   "ways": 5961
+  },
+  {
+   "key": "13/4304/2932",
+   "bytes": 374254,
+   "gzip": 275646,
+   "brotli": 272940,
+   "seats": 2998,
+   "places": 1090,
+   "ways": 10024
+  },
+  {
+   "key": "13/4305/2932",
+   "bytes": 339863,
+   "gzip": 250152,
+   "brotli": 247708,
+   "seats": 2932,
+   "places": 880,
+   "ways": 8836
+  },
+  {
+   "key": "13/4306/2932",
+   "bytes": 163839,
+   "gzip": 120028,
+   "brotli": 118489,
+   "seats": 1202,
+   "places": 291,
+   "ways": 4144
+  },
+  {
+   "key": "13/4307/2932",
+   "bytes": 54913,
+   "gzip": 40347,
+   "brotli": 39486,
+   "seats": 88,
+   "places": 69,
+   "ways": 1150
+  },
+  {
+   "key": "13/4302/2933",
+   "bytes": 66095,
+   "gzip": 50170,
+   "brotli": 49400,
+   "seats": 40,
+   "places": 113,
+   "ways": 1904
+  },
+  {
+   "key": "13/4303/2933",
+   "bytes": 62411,
+   "gzip": 47284,
+   "brotli": 46425,
+   "seats": 86,
+   "places": 136,
+   "ways": 1502
+  },
+  {
+   "key": "13/4304/2933",
+   "bytes": 133863,
+   "gzip": 100402,
+   "brotli": 99423,
+   "seats": 689,
+   "places": 171,
+   "ways": 3637
+  },
+  {
+   "key": "13/4305/2933",
+   "bytes": 48949,
+   "gzip": 37274,
+   "brotli": 36567,
+   "seats": 205,
+   "places": 59,
+   "ways": 1174
+  },
+  {
+   "key": "13/4306/2933",
+   "bytes": 167315,
+   "gzip": 124618,
+   "brotli": 122890,
+   "seats": 589,
+   "places": 271,
+   "ways": 4592
+  },
+  {
+   "key": "13/4307/2933",
+   "bytes": 92503,
+   "gzip": 69324,
+   "brotli": 68266,
+   "seats": 149,
+   "places": 163,
+   "ways": 2182
+  }
+ ],
+ "seats": {
+  "kept": 29550,
+  "fromOsm": 9488,
+  "fromLists": {
+   "milan": 24094
+  },
+  "merged": 4032,
+  "dropped": {
+   "railway platform": 72,
+   "same stop twice": 49,
+   "no way near": 332,
+   "milan: blocked": 1955,
+   "milan: no way near": 2927,
+   "blocked": 260,
+   "level": 68,
+   "next to a bench": 33,
+   "disused": 1,
+   "access": 4,
+   "milan: other level": 7,
+   "other level": 5,
+   "indoor": 4
+  }
+ },
+ "places": {
+  "kept": 10669,
+  "dropped": {
+   "blocked": 95,
+   "access": 18,
+   "level": 175,
+   "no way near": 50,
+   "indoor": 134,
+   "no path in park": 202,
+   "other level": 5,
+   "disused": 7
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 2005,
+  "main road without a pavement": 155,
+  "access": 9467,
+  "driveway": 1573,
+  "cycle path": 2222,
+  "cars only": 206,
+  "road tunnel": 247,
+  "bridleway": 46,
+  "indoor": 1446,
+  "moving walkway": 226,
+  "area": 1
+ }
+}

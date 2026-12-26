@@ -1,0 +1,218 @@
+{
+ "id": "breda",
+ "name": {
+  "local": "Breda",
+  "en": "Breda"
+ },
+ "country": "NL",
+ "tz": "Europe/Amsterdam",
+ "box": {
+  "west": 4.72,
+  "south": 51.55,
+  "east": 4.84,
+  "north": 51.62
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Gemeente Breda",
+   "licence": "CC0",
+   "url": "https://www.arcgis.com/home/item.html?id=b22f8e22b28047b0ae1a11b73cbd7adb",
+   "date": "2026-06-18"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4203/2719",
+   "bytes": 26969,
+   "gzip": 21150,
+   "brotli": 20704,
+   "seats": 116,
+   "places": 21,
+   "ways": 687
+  },
+  {
+   "key": "13/4204/2719",
+   "bytes": 31732,
+   "gzip": 24896,
+   "brotli": 24473,
+   "seats": 62,
+   "places": 25,
+   "ways": 793
+  },
+  {
+   "key": "13/4205/2719",
+   "bytes": 36110,
+   "gzip": 27968,
+   "brotli": 27468,
+   "seats": 14,
+   "places": 6,
+   "ways": 787
+  },
+  {
+   "key": "13/4206/2719",
+   "bytes": 93105,
+   "gzip": 72334,
+   "brotli": 71426,
+   "seats": 57,
+   "places": 106,
+   "ways": 2523
+  },
+  {
+   "key": "13/4203/2720",
+   "bytes": 76953,
+   "gzip": 60078,
+   "brotli": 59704,
+   "seats": 211,
+   "places": 71,
+   "ways": 2108
+  },
+  {
+   "key": "13/4204/2720",
+   "bytes": 112713,
+   "gzip": 86649,
+   "brotli": 85883,
+   "seats": 343,
+   "places": 106,
+   "ways": 3140
+  },
+  {
+   "key": "13/4205/2720",
+   "bytes": 97174,
+   "gzip": 75208,
+   "brotli": 74793,
+   "seats": 342,
+   "places": 67,
+   "ways": 2735
+  },
+  {
+   "key": "13/4206/2720",
+   "bytes": 50712,
+   "gzip": 39046,
+   "brotli": 38182,
+   "seats": 31,
+   "places": 14,
+   "ways": 1040
+  },
+  {
+   "key": "13/4203/2721",
+   "bytes": 55927,
+   "gzip": 43655,
+   "brotli": 43019,
+   "seats": 132,
+   "places": 42,
+   "ways": 1453
+  },
+  {
+   "key": "13/4204/2721",
+   "bytes": 137385,
+   "gzip": 104255,
+   "brotli": 102972,
+   "seats": 675,
+   "places": 189,
+   "ways": 3698
+  },
+  {
+   "key": "13/4205/2721",
+   "bytes": 115860,
+   "gzip": 88863,
+   "brotli": 88067,
+   "seats": 482,
+   "places": 126,
+   "ways": 3107
+  },
+  {
+   "key": "13/4206/2721",
+   "bytes": 26264,
+   "gzip": 20411,
+   "brotli": 19980,
+   "seats": 25,
+   "places": 10,
+   "ways": 634
+  },
+  {
+   "key": "13/4203/2722",
+   "bytes": 12728,
+   "gzip": 9990,
+   "brotli": 9788,
+   "seats": 22,
+   "places": 5,
+   "ways": 288
+  },
+  {
+   "key": "13/4204/2722",
+   "bytes": 24436,
+   "gzip": 19102,
+   "brotli": 18717,
+   "seats": 120,
+   "places": 8,
+   "ways": 541
+  },
+  {
+   "key": "13/4205/2722",
+   "bytes": 37812,
+   "gzip": 29475,
+   "brotli": 28955,
+   "seats": 201,
+   "places": 23,
+   "ways": 978
+  },
+  {
+   "key": "13/4206/2722",
+   "bytes": 20065,
+   "gzip": 15629,
+   "brotli": 15289,
+   "seats": 18,
+   "places": 0,
+   "ways": 435
+  }
+ ],
+ "seats": {
+  "kept": 2851,
+  "fromOsm": 1045,
+  "fromLists": {
+   "breda": 2343
+  },
+  "merged": 537,
+  "dropped": {
+   "breda: blocked": 25,
+   "breda: no way near": 449,
+   "blocked": 32,
+   "no way near": 73,
+   "next to a bench": 68,
+   "railway platform": 6,
+   "same stop twice": 10,
+   "other level": 10,
+   "breda: other level": 3,
+   "disused": 1
+  }
+ },
+ "places": {
+  "kept": 819,
+  "dropped": {
+   "no way near": 5,
+   "blocked": 9,
+   "no path in park": 21,
+   "level": 8,
+   "access": 3
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1269,
+  "access": 1252,
+  "main road without a pavement": 2,
+  "driveway": 349,
+  "road tunnel": 45,
+  "cars only": 7,
+  "bridleway": 90,
+  "indoor": 64,
+  "area": 5,
+  "moving walkway": 12
+ }
+}

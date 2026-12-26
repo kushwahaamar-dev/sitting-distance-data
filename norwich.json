@@ -1,0 +1,143 @@
+{
+ "id": "norwich",
+ "name": {
+  "local": "Norwich",
+  "en": "Norwich"
+ },
+ "country": "GB",
+ "tz": "Europe/London",
+ "box": {
+  "west": 1.245,
+  "south": 52.603,
+  "east": 1.349,
+  "north": 52.657
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4124/2681",
+   "bytes": 82901,
+   "gzip": 62952,
+   "brotli": 61935,
+   "seats": 70,
+   "places": 109,
+   "ways": 2407
+  },
+  {
+   "key": "13/4125/2681",
+   "bytes": 127200,
+   "gzip": 94150,
+   "brotli": 92826,
+   "seats": 52,
+   "places": 198,
+   "ways": 3850
+  },
+  {
+   "key": "13/4126/2681",
+   "bytes": 62428,
+   "gzip": 46909,
+   "brotli": 46104,
+   "seats": 3,
+   "places": 80,
+   "ways": 1705
+  },
+  {
+   "key": "13/4124/2682",
+   "bytes": 142134,
+   "gzip": 107639,
+   "brotli": 106194,
+   "seats": 155,
+   "places": 222,
+   "ways": 4407
+  },
+  {
+   "key": "13/4125/2682",
+   "bytes": 234341,
+   "gzip": 173512,
+   "brotli": 171320,
+   "seats": 300,
+   "places": 493,
+   "ways": 7956
+  },
+  {
+   "key": "13/4126/2682",
+   "bytes": 68730,
+   "gzip": 51135,
+   "brotli": 50377,
+   "seats": 54,
+   "places": 133,
+   "ways": 1704
+  },
+  {
+   "key": "13/4124/2683",
+   "bytes": 79414,
+   "gzip": 60413,
+   "brotli": 59382,
+   "seats": 61,
+   "places": 101,
+   "ways": 2230
+  },
+  {
+   "key": "13/4125/2683",
+   "bytes": 76453,
+   "gzip": 57511,
+   "brotli": 56615,
+   "seats": 43,
+   "places": 109,
+   "ways": 2619
+  },
+  {
+   "key": "13/4126/2683",
+   "bytes": 11957,
+   "gzip": 9371,
+   "brotli": 9231,
+   "seats": 8,
+   "places": 2,
+   "ways": 263
+  }
+ ],
+ "seats": {
+  "kept": 746,
+  "fromOsm": 746,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "no way near": 18,
+   "blocked": 13,
+   "same stop twice": 2,
+   "railway platform": 8,
+   "next to a bench": 3
+  }
+ },
+ "places": {
+  "kept": 1447,
+  "dropped": {
+   "indoor": 18,
+   "access": 13,
+   "disused": 10,
+   "no path in park": 18,
+   "blocked": 8,
+   "level": 30,
+   "no way near": 3
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 440,
+  "cars only": 131,
+  "foot not allowed": 106,
+  "area": 336,
+  "access": 770,
+  "driveway": 1075,
+  "road tunnel": 132,
+  "indoor": 15,
+  "moving walkway": 21
+ }
+}

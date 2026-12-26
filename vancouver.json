@@ -1,0 +1,241 @@
+{
+ "id": "vancouver",
+ "name": {
+  "local": "Vancouver",
+  "en": "Vancouver"
+ },
+ "country": "CA",
+ "tz": "America/Vancouver",
+ "box": {
+  "west": -123.191,
+  "south": 49.233,
+  "east": -123.039,
+  "north": 49.297
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/1293/2802",
+   "bytes": 37897,
+   "gzip": 28530,
+   "brotli": 28110,
+   "seats": 202,
+   "places": 13,
+   "ways": 791
+  },
+  {
+   "key": "13/1294/2802",
+   "bytes": 82926,
+   "gzip": 62485,
+   "brotli": 61664,
+   "seats": 229,
+   "places": 96,
+   "ways": 2387
+  },
+  {
+   "key": "13/1295/2802",
+   "bytes": 136024,
+   "gzip": 97906,
+   "brotli": 96707,
+   "seats": 555,
+   "places": 234,
+   "ways": 3997
+  },
+  {
+   "key": "13/1296/2802",
+   "bytes": 85979,
+   "gzip": 63769,
+   "brotli": 62832,
+   "seats": 87,
+   "places": 132,
+   "ways": 2402
+  },
+  {
+   "key": "13/1292/2803",
+   "bytes": 36546,
+   "gzip": 27704,
+   "brotli": 27216,
+   "seats": 146,
+   "places": 51,
+   "ways": 867
+  },
+  {
+   "key": "13/1293/2803",
+   "bytes": 130753,
+   "gzip": 99667,
+   "brotli": 98574,
+   "seats": 613,
+   "places": 213,
+   "ways": 3321
+  },
+  {
+   "key": "13/1294/2803",
+   "bytes": 288885,
+   "gzip": 214924,
+   "brotli": 212739,
+   "seats": 1222,
+   "places": 823,
+   "ways": 8083
+  },
+  {
+   "key": "13/1295/2803",
+   "bytes": 160426,
+   "gzip": 120247,
+   "brotli": 119171,
+   "seats": 201,
+   "places": 258,
+   "ways": 4994
+  },
+  {
+   "key": "13/1296/2803",
+   "bytes": 158992,
+   "gzip": 116634,
+   "brotli": 115344,
+   "seats": 225,
+   "places": 245,
+   "ways": 5101
+  },
+  {
+   "key": "13/1292/2804",
+   "bytes": 107851,
+   "gzip": 79834,
+   "brotli": 79027,
+   "seats": 86,
+   "places": 128,
+   "ways": 2856
+  },
+  {
+   "key": "13/1293/2804",
+   "bytes": 208120,
+   "gzip": 155597,
+   "brotli": 154352,
+   "seats": 249,
+   "places": 272,
+   "ways": 5798
+  },
+  {
+   "key": "13/1294/2804",
+   "bytes": 289579,
+   "gzip": 215985,
+   "brotli": 214330,
+   "seats": 635,
+   "places": 478,
+   "ways": 8381
+  },
+  {
+   "key": "13/1295/2804",
+   "bytes": 264200,
+   "gzip": 195954,
+   "brotli": 194390,
+   "seats": 322,
+   "places": 401,
+   "ways": 8387
+  },
+  {
+   "key": "13/1296/2804",
+   "bytes": 222638,
+   "gzip": 163656,
+   "brotli": 162264,
+   "seats": 356,
+   "places": 289,
+   "ways": 6934
+  },
+  {
+   "key": "13/1292/2805",
+   "bytes": 36291,
+   "gzip": 26664,
+   "brotli": 26258,
+   "seats": 28,
+   "places": 37,
+   "ways": 906
+  },
+  {
+   "key": "13/1293/2805",
+   "bytes": 127824,
+   "gzip": 94221,
+   "brotli": 93194,
+   "seats": 112,
+   "places": 182,
+   "ways": 3883
+  },
+  {
+   "key": "13/1294/2805",
+   "bytes": 179823,
+   "gzip": 131207,
+   "brotli": 130318,
+   "seats": 203,
+   "places": 253,
+   "ways": 5874
+  },
+  {
+   "key": "13/1295/2805",
+   "bytes": 193205,
+   "gzip": 140713,
+   "brotli": 139667,
+   "seats": 173,
+   "places": 293,
+   "ways": 6004
+  },
+  {
+   "key": "13/1296/2805",
+   "bytes": 206331,
+   "gzip": 151081,
+   "brotli": 149722,
+   "seats": 535,
+   "places": 392,
+   "ways": 5840
+  }
+ ],
+ "seats": {
+  "kept": 6179,
+  "fromOsm": 6179,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "no way near": 246,
+   "next to a bench": 52,
+   "other level": 4,
+   "indoor": 13,
+   "same stop twice": 32,
+   "blocked": 55,
+   "level": 42,
+   "railway platform": 1,
+   "disused": 1,
+   "access": 14
+  }
+ },
+ "places": {
+  "kept": 4790,
+  "dropped": {
+   "indoor": 57,
+   "level": 64,
+   "no path in park": 61,
+   "access": 10,
+   "blocked": 3,
+   "no way near": 27,
+   "disused": 23,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1284,
+  "access": 2681,
+  "driveway": 2844,
+  "road tunnel": 257,
+  "main road without a pavement": 61,
+  "cycle path": 1114,
+  "cars only": 20,
+  "indoor": 567,
+  "moving walkway": 100,
+  "bridleway": 3,
+  "area": 5
+ }
+}

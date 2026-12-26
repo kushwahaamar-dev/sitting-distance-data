@@ -1,0 +1,209 @@
+{
+ "id": "eindhoven",
+ "name": {
+  "local": "Eindhoven",
+  "en": "Eindhoven"
+ },
+ "country": "NL",
+ "tz": "Europe/Amsterdam",
+ "box": {
+  "west": 5.4,
+  "south": 51.4,
+  "east": 5.55,
+  "north": 51.48
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Basisregistratie Grootschalige Topografie, Kadaster",
+   "licence": "CC0 1.0",
+   "url": "https://api.pdok.nl/lv/bgt/ogc/v1",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4218/2725",
+   "bytes": 21976,
+   "gzip": 17208,
+   "brotli": 16791,
+   "seats": 49,
+   "places": 14,
+   "ways": 501
+  },
+  {
+   "key": "13/4219/2725",
+   "bytes": 60534,
+   "gzip": 46702,
+   "brotli": 45926,
+   "seats": 268,
+   "places": 46,
+   "ways": 1442
+  },
+  {
+   "key": "13/4220/2725",
+   "bytes": 156535,
+   "gzip": 119057,
+   "brotli": 117683,
+   "seats": 726,
+   "places": 164,
+   "ways": 4451
+  },
+  {
+   "key": "13/4221/2725",
+   "bytes": 64042,
+   "gzip": 49843,
+   "brotli": 49194,
+   "seats": 214,
+   "places": 23,
+   "ways": 1721
+  },
+  {
+   "key": "13/4222/2725",
+   "bytes": 68637,
+   "gzip": 53635,
+   "brotli": 52730,
+   "seats": 141,
+   "places": 74,
+   "ways": 1839
+  },
+  {
+   "key": "13/4218/2726",
+   "bytes": 65821,
+   "gzip": 51071,
+   "brotli": 50428,
+   "seats": 168,
+   "places": 25,
+   "ways": 1629
+  },
+  {
+   "key": "13/4219/2726",
+   "bytes": 109588,
+   "gzip": 83651,
+   "brotli": 82682,
+   "seats": 333,
+   "places": 68,
+   "ways": 3267
+  },
+  {
+   "key": "13/4220/2726",
+   "bytes": 236328,
+   "gzip": 175887,
+   "brotli": 174041,
+   "seats": 897,
+   "places": 266,
+   "ways": 7965
+  },
+  {
+   "key": "13/4221/2726",
+   "bytes": 103150,
+   "gzip": 79027,
+   "brotli": 78107,
+   "seats": 433,
+   "places": 85,
+   "ways": 2730
+  },
+  {
+   "key": "13/4222/2726",
+   "bytes": 47974,
+   "gzip": 37774,
+   "brotli": 37113,
+   "seats": 58,
+   "places": 18,
+   "ways": 1241
+  },
+  {
+   "key": "13/4218/2727",
+   "bytes": 110798,
+   "gzip": 86329,
+   "brotli": 85412,
+   "seats": 58,
+   "places": 66,
+   "ways": 3028
+  },
+  {
+   "key": "13/4219/2727",
+   "bytes": 108793,
+   "gzip": 84622,
+   "brotli": 83714,
+   "seats": 251,
+   "places": 106,
+   "ways": 3124
+  },
+  {
+   "key": "13/4220/2727",
+   "bytes": 124633,
+   "gzip": 95298,
+   "brotli": 94013,
+   "seats": 480,
+   "places": 93,
+   "ways": 3451
+  },
+  {
+   "key": "13/4221/2727",
+   "bytes": 61226,
+   "gzip": 47629,
+   "brotli": 46900,
+   "seats": 195,
+   "places": 50,
+   "ways": 1563
+  },
+  {
+   "key": "13/4222/2727",
+   "bytes": 80664,
+   "gzip": 63246,
+   "brotli": 62331,
+   "seats": 91,
+   "places": 70,
+   "ways": 2267
+  }
+ ],
+ "seats": {
+  "kept": 4362,
+  "fromOsm": 3778,
+  "fromLists": {
+   "bgt": 3418
+  },
+  "merged": 2834,
+  "dropped": {
+   "same stop twice": 1,
+   "bgt: no way near": 454,
+   "no way near": 343,
+   "next to a bench": 3,
+   "blocked": 52,
+   "bgt: blocked": 51,
+   "bgt: other level": 1,
+   "level": 7,
+   "railway platform": 5
+  }
+ },
+ "places": {
+  "kept": 1168,
+  "dropped": {
+   "no way near": 3,
+   "level": 14,
+   "no path in park": 35,
+   "access": 9,
+   "blocked": 1,
+   "indoor": 61
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 5526,
+  "access": 2489,
+  "driveway": 232,
+  "main road without a pavement": 16,
+  "cars only": 202,
+  "road tunnel": 35,
+  "bridleway": 4,
+  "area": 3,
+  "indoor": 30,
+  "moving walkway": 3
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "id": "augsburg",
+ "name": {
+  "local": "Augsburg",
+  "en": "Augsburg"
+ },
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "box": {
+  "west": 10.844,
+  "south": 48.332,
+  "east": 10.952,
+  "north": 48.404
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4342/2833",
+   "bytes": 44122,
+   "gzip": 33989,
+   "brotli": 33292,
+   "seats": 36,
+   "places": 36,
+   "ways": 1019
+  },
+  {
+   "key": "13/4343/2833",
+   "bytes": 98158,
+   "gzip": 73778,
+   "brotli": 72780,
+   "seats": 132,
+   "places": 94,
+   "ways": 2526
+  },
+  {
+   "key": "13/4344/2833",
+   "bytes": 27411,
+   "gzip": 21337,
+   "brotli": 21017,
+   "seats": 32,
+   "places": 16,
+   "ways": 618
+  },
+  {
+   "key": "13/4345/2833",
+   "bytes": 25841,
+   "gzip": 19943,
+   "brotli": 19523,
+   "seats": 26,
+   "places": 25,
+   "ways": 510
+  },
+  {
+   "key": "13/4342/2834",
+   "bytes": 140395,
+   "gzip": 105296,
+   "brotli": 103908,
+   "seats": 248,
+   "places": 209,
+   "ways": 4016
+  },
+  {
+   "key": "13/4343/2834",
+   "bytes": 200246,
+   "gzip": 150171,
+   "brotli": 148480,
+   "seats": 326,
+   "places": 319,
+   "ways": 5981
+  },
+  {
+   "key": "13/4344/2834",
+   "bytes": 167631,
+   "gzip": 125991,
+   "brotli": 124293,
+   "seats": 203,
+   "places": 216,
+   "ways": 4971
+  },
+  {
+   "key": "13/4345/2834",
+   "bytes": 30562,
+   "gzip": 23393,
+   "brotli": 23067,
+   "seats": 21,
+   "places": 22,
+   "ways": 687
+  },
+  {
+   "key": "13/4342/2835",
+   "bytes": 79411,
+   "gzip": 61222,
+   "brotli": 60263,
+   "seats": 153,
+   "places": 90,
+   "ways": 1945
+  },
+  {
+   "key": "13/4343/2835",
+   "bytes": 297322,
+   "gzip": 220786,
+   "brotli": 218365,
+   "seats": 750,
+   "places": 541,
+   "ways": 9207
+  },
+  {
+   "key": "13/4344/2835",
+   "bytes": 232440,
+   "gzip": 175435,
+   "brotli": 173698,
+   "seats": 663,
+   "places": 296,
+   "ways": 7107
+  },
+  {
+   "key": "13/4345/2835",
+   "bytes": 107095,
+   "gzip": 81790,
+   "brotli": 80777,
+   "seats": 210,
+   "places": 193,
+   "ways": 2993
+  },
+  {
+   "key": "13/4342/2836",
+   "bytes": 33315,
+   "gzip": 25940,
+   "brotli": 25416,
+   "seats": 59,
+   "places": 39,
+   "ways": 663
+  },
+  {
+   "key": "13/4343/2836",
+   "bytes": 124174,
+   "gzip": 94392,
+   "brotli": 93250,
+   "seats": 221,
+   "places": 146,
+   "ways": 3805
+  },
+  {
+   "key": "13/4344/2836",
+   "bytes": 100827,
+   "gzip": 76130,
+   "brotli": 75366,
+   "seats": 267,
+   "places": 111,
+   "ways": 3022
+  },
+  {
+   "key": "13/4345/2836",
+   "bytes": 38112,
+   "gzip": 29278,
+   "brotli": 28783,
+   "seats": 50,
+   "places": 20,
+   "ways": 829
+  }
+ ],
+ "seats": {
+  "kept": 3397,
+  "fromOsm": 3397,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "same stop twice": 43,
+   "railway platform": 82,
+   "level": 37,
+   "next to a bench": 28,
+   "blocked": 87,
+   "no way near": 135,
+   "access": 23,
+   "other level": 4,
+   "disused": 1
+  }
+ },
+ "places": {
+  "kept": 2373,
+  "dropped": {
+   "no path in park": 48,
+   "blocked": 15,
+   "level": 63,
+   "access": 49,
+   "no way near": 3,
+   "disused": 2,
+   "indoor": 13
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1749,
+  "main road without a pavement": 31,
+  "driveway": 8160,
+  "access": 13209,
+  "cars only": 368,
+  "road tunnel": 307,
+  "cycle path": 271,
+  "indoor": 611,
+  "bridleway": 18,
+  "area": 12,
+  "moving walkway": 23
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "id": "salzburg",
+ "name": {
+  "local": "Salzburg",
+  "en": "Salzburg"
+ },
+ "country": "AT",
+ "tz": "Europe/Vienna",
+ "box": {
+  "west": 12.998,
+  "south": 47.768,
+  "east": 13.092,
+  "north": 47.832
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4391/2853",
+   "bytes": 43288,
+   "gzip": 33780,
+   "brotli": 33162,
+   "seats": 20,
+   "places": 50,
+   "ways": 1194
+  },
+  {
+   "key": "13/4392/2853",
+   "bytes": 160688,
+   "gzip": 121482,
+   "brotli": 119952,
+   "seats": 296,
+   "places": 207,
+   "ways": 5283
+  },
+  {
+   "key": "13/4393/2853",
+   "bytes": 74862,
+   "gzip": 57343,
+   "brotli": 56430,
+   "seats": 29,
+   "places": 103,
+   "ways": 2041
+  },
+  {
+   "key": "13/4391/2854",
+   "bytes": 76012,
+   "gzip": 58641,
+   "brotli": 57699,
+   "seats": 71,
+   "places": 99,
+   "ways": 1985
+  },
+  {
+   "key": "13/4392/2854",
+   "bytes": 257228,
+   "gzip": 192397,
+   "brotli": 190450,
+   "seats": 536,
+   "places": 677,
+   "ways": 8479
+  },
+  {
+   "key": "13/4393/2854",
+   "bytes": 158260,
+   "gzip": 120048,
+   "brotli": 118327,
+   "seats": 298,
+   "places": 240,
+   "ways": 4316
+  },
+  {
+   "key": "13/4391/2855",
+   "bytes": 33053,
+   "gzip": 24860,
+   "brotli": 24366,
+   "seats": 47,
+   "places": 34,
+   "ways": 574
+  },
+  {
+   "key": "13/4392/2855",
+   "bytes": 53616,
+   "gzip": 41174,
+   "brotli": 40502,
+   "seats": 43,
+   "places": 73,
+   "ways": 1266
+  },
+  {
+   "key": "13/4393/2855",
+   "bytes": 110073,
+   "gzip": 83674,
+   "brotli": 82870,
+   "seats": 205,
+   "places": 97,
+   "ways": 2715
+  }
+ ],
+ "seats": {
+  "kept": 1545,
+  "fromOsm": 1545,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 5,
+   "access": 1,
+   "railway platform": 16,
+   "no way near": 73,
+   "blocked": 11,
+   "same stop twice": 3,
+   "disused": 1
+  }
+ },
+ "places": {
+  "kept": 1580,
+  "dropped": {
+   "blocked": 14,
+   "level": 74,
+   "other level": 3,
+   "no way near": 7,
+   "no path in park": 26,
+   "disused": 2,
+   "access": 18,
+   "indoor": 2
+  }
+ },
+ "waysDropped": {
+  "road tunnel": 114,
+  "foot not allowed": 254,
+  "main road without a pavement": 72,
+  "driveway": 5318,
+  "access": 1567,
+  "cycle path": 234,
+  "indoor": 193,
+  "area": 35,
+  "moving walkway": 35,
+  "bridleway": 10
+ }
+}

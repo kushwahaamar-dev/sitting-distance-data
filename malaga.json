@@ -1,0 +1,137 @@
+{
+ "id": "malaga",
+ "name": {
+  "local": "Málaga",
+  "en": "Málaga"
+ },
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "box": {
+  "west": -4.47,
+  "south": 36.697,
+  "east": -4.37,
+  "north": 36.743
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/3994/3195",
+   "bytes": 59662,
+   "gzip": 42546,
+   "brotli": 41862,
+   "seats": 14,
+   "places": 14,
+   "ways": 793
+  },
+  {
+   "key": "13/3995/3195",
+   "bytes": 173733,
+   "gzip": 125968,
+   "brotli": 124288,
+   "seats": 323,
+   "places": 180,
+   "ways": 4723
+  },
+  {
+   "key": "13/3996/3195",
+   "bytes": 44292,
+   "gzip": 31658,
+   "brotli": 31025,
+   "seats": 15,
+   "places": 2,
+   "ways": 422
+  },
+  {
+   "key": "13/3994/3196",
+   "bytes": 293588,
+   "gzip": 212532,
+   "brotli": 209921,
+   "seats": 744,
+   "places": 508,
+   "ways": 8180
+  },
+  {
+   "key": "13/3995/3196",
+   "bytes": 361087,
+   "gzip": 257345,
+   "brotli": 254477,
+   "seats": 1401,
+   "places": 1083,
+   "ways": 9951
+  },
+  {
+   "key": "13/3996/3196",
+   "bytes": 116477,
+   "gzip": 84576,
+   "brotli": 83097,
+   "seats": 211,
+   "places": 235,
+   "ways": 2766
+  },
+  {
+   "key": "13/3994/3197",
+   "bytes": 160182,
+   "gzip": 119016,
+   "brotli": 117471,
+   "seats": 560,
+   "places": 322,
+   "ways": 4522
+  },
+  {
+   "key": "13/3995/3197",
+   "bytes": 11186,
+   "gzip": 8801,
+   "brotli": 8584,
+   "seats": 14,
+   "places": 16,
+   "ways": 350
+  }
+ ],
+ "seats": {
+  "kept": 3282,
+  "fromOsm": 3282,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "access": 9,
+   "next to a bench": 13,
+   "no way near": 107,
+   "blocked": 98,
+   "indoor": 3,
+   "level": 4,
+   "same stop twice": 32,
+   "other level": 1,
+   "railway platform": 2
+  }
+ },
+ "places": {
+  "kept": 2360,
+  "dropped": {
+   "no path in park": 56,
+   "access": 17,
+   "no way near": 8,
+   "blocked": 37,
+   "level": 20,
+   "indoor": 4,
+   "disused": 2
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 143,
+  "access": 2255,
+  "foot not allowed": 69,
+  "driveway": 963,
+  "indoor": 131,
+  "road tunnel": 28,
+  "cycle path": 160,
+  "moving walkway": 1
+ }
+}

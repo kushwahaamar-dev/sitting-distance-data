@@ -1,0 +1,348 @@
+{
+ "id": "toronto",
+ "name": {
+  "local": "Toronto",
+  "en": "Toronto"
+ },
+ "country": "CA",
+ "tz": "America/Toronto",
+ "box": {
+  "west": -79.5,
+  "south": 43.62,
+  "east": -79.3,
+  "north": 43.74
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "City of Toronto",
+   "licence": "Open Government Licence – Toronto",
+   "url": "https://open.toronto.ca/dataset/street-furniture-bench/",
+   "date": "2026-11-24"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/2286/2986",
+   "bytes": 141087,
+   "gzip": 104913,
+   "brotli": 103679,
+   "seats": 100,
+   "places": 258,
+   "ways": 3774
+  },
+  {
+   "key": "13/2287/2986",
+   "bytes": 110118,
+   "gzip": 82130,
+   "brotli": 81179,
+   "seats": 115,
+   "places": 297,
+   "ways": 2844
+  },
+  {
+   "key": "13/2288/2986",
+   "bytes": 127282,
+   "gzip": 93842,
+   "brotli": 92509,
+   "seats": 218,
+   "places": 238,
+   "ways": 3326
+  },
+  {
+   "key": "13/2289/2986",
+   "bytes": 137821,
+   "gzip": 102771,
+   "brotli": 101731,
+   "seats": 160,
+   "places": 286,
+   "ways": 3561
+  },
+  {
+   "key": "13/2290/2986",
+   "bytes": 136404,
+   "gzip": 101039,
+   "brotli": 99861,
+   "seats": 117,
+   "places": 222,
+   "ways": 3380
+  },
+  {
+   "key": "13/2291/2986",
+   "bytes": 150172,
+   "gzip": 110750,
+   "brotli": 109349,
+   "seats": 114,
+   "places": 287,
+   "ways": 4227
+  },
+  {
+   "key": "13/2286/2987",
+   "bytes": 95626,
+   "gzip": 72019,
+   "brotli": 70891,
+   "seats": 83,
+   "places": 238,
+   "ways": 2714
+  },
+  {
+   "key": "13/2287/2987",
+   "bytes": 122120,
+   "gzip": 91749,
+   "brotli": 90557,
+   "seats": 182,
+   "places": 285,
+   "ways": 3644
+  },
+  {
+   "key": "13/2288/2987",
+   "bytes": 144102,
+   "gzip": 108734,
+   "brotli": 107437,
+   "seats": 169,
+   "places": 405,
+   "ways": 4325
+  },
+  {
+   "key": "13/2289/2987",
+   "bytes": 164952,
+   "gzip": 123095,
+   "brotli": 121656,
+   "seats": 214,
+   "places": 324,
+   "ways": 4533
+  },
+  {
+   "key": "13/2290/2987",
+   "bytes": 181007,
+   "gzip": 133175,
+   "brotli": 131537,
+   "seats": 273,
+   "places": 297,
+   "ways": 4208
+  },
+  {
+   "key": "13/2291/2987",
+   "bytes": 169760,
+   "gzip": 126189,
+   "brotli": 124681,
+   "seats": 116,
+   "places": 304,
+   "ways": 4590
+  },
+  {
+   "key": "13/2286/2988",
+   "bytes": 161007,
+   "gzip": 119198,
+   "brotli": 117606,
+   "seats": 182,
+   "places": 385,
+   "ways": 4237
+  },
+  {
+   "key": "13/2287/2988",
+   "bytes": 189622,
+   "gzip": 142092,
+   "brotli": 140249,
+   "seats": 146,
+   "places": 417,
+   "ways": 5157
+  },
+  {
+   "key": "13/2288/2988",
+   "bytes": 231593,
+   "gzip": 174360,
+   "brotli": 173071,
+   "seats": 432,
+   "places": 559,
+   "ways": 6290
+  },
+  {
+   "key": "13/2289/2988",
+   "bytes": 224429,
+   "gzip": 167701,
+   "brotli": 166272,
+   "seats": 470,
+   "places": 468,
+   "ways": 6040
+  },
+  {
+   "key": "13/2290/2988",
+   "bytes": 226910,
+   "gzip": 168305,
+   "brotli": 166494,
+   "seats": 315,
+   "places": 564,
+   "ways": 5553
+  },
+  {
+   "key": "13/2291/2988",
+   "bytes": 221642,
+   "gzip": 165102,
+   "brotli": 163642,
+   "seats": 339,
+   "places": 544,
+   "ways": 6017
+  },
+  {
+   "key": "13/2286/2989",
+   "bytes": 140244,
+   "gzip": 104970,
+   "brotli": 103534,
+   "seats": 323,
+   "places": 325,
+   "ways": 3399
+  },
+  {
+   "key": "13/2287/2989",
+   "bytes": 241480,
+   "gzip": 181704,
+   "brotli": 179993,
+   "seats": 508,
+   "places": 563,
+   "ways": 6118
+  },
+  {
+   "key": "13/2288/2989",
+   "bytes": 305724,
+   "gzip": 231203,
+   "brotli": 229278,
+   "seats": 679,
+   "places": 868,
+   "ways": 8193
+  },
+  {
+   "key": "13/2289/2989",
+   "bytes": 427876,
+   "gzip": 320361,
+   "brotli": 317724,
+   "seats": 1273,
+   "places": 1614,
+   "ways": 13022
+  },
+  {
+   "key": "13/2290/2989",
+   "bytes": 236285,
+   "gzip": 178383,
+   "brotli": 176725,
+   "seats": 665,
+   "places": 526,
+   "ways": 6503
+  },
+  {
+   "key": "13/2291/2989",
+   "bytes": 91899,
+   "gzip": 70243,
+   "brotli": 69292,
+   "seats": 263,
+   "places": 182,
+   "ways": 2424
+  },
+  {
+   "key": "13/2286/2990",
+   "bytes": 154416,
+   "gzip": 117064,
+   "brotli": 115549,
+   "seats": 248,
+   "places": 365,
+   "ways": 4577
+  },
+  {
+   "key": "13/2287/2990",
+   "bytes": 125707,
+   "gzip": 94129,
+   "brotli": 92834,
+   "seats": 358,
+   "places": 226,
+   "ways": 3100
+  },
+  {
+   "key": "13/2288/2990",
+   "bytes": 136599,
+   "gzip": 104120,
+   "brotli": 102929,
+   "seats": 450,
+   "places": 334,
+   "ways": 3897
+  },
+  {
+   "key": "13/2289/2990",
+   "bytes": 121401,
+   "gzip": 91986,
+   "brotli": 90728,
+   "seats": 533,
+   "places": 254,
+   "ways": 3720
+  },
+  {
+   "key": "13/2290/2990",
+   "bytes": 28935,
+   "gzip": 22036,
+   "brotli": 21559,
+   "seats": 74,
+   "places": 17,
+   "ways": 560
+  },
+  {
+   "key": "13/2291/2990",
+   "bytes": 2941,
+   "gzip": 2284,
+   "brotli": 2228,
+   "seats": 1,
+   "places": 0,
+   "ways": 26
+  }
+ ],
+ "seats": {
+  "kept": 9120,
+  "fromOsm": 8196,
+  "fromLists": {
+   "toronto": 1344
+  },
+  "merged": 420,
+  "dropped": {
+   "railway platform": 228,
+   "next to a bench": 78,
+   "no way near": 444,
+   "indoor": 20,
+   "same stop twice": 29,
+   "blocked": 139,
+   "other level": 39,
+   "level": 9,
+   "access": 23,
+   "toronto: blocked": 1,
+   "disused": 2
+  }
+ },
+ "places": {
+  "kept": 11652,
+  "dropped": {
+   "no way near": 57,
+   "level": 293,
+   "indoor": 31,
+   "no path in park": 292,
+   "access": 42,
+   "blocked": 35,
+   "other level": 4,
+   "disused": 10
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1077,
+  "access": 10466,
+  "main road without a pavement": 63,
+  "cycle path": 370,
+  "driveway": 4170,
+  "cars only": 17,
+  "indoor": 1101,
+  "road tunnel": 454,
+  "area": 10,
+  "moving walkway": 225
+ }
+}

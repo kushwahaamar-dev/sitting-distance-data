@@ -1,0 +1,141 @@
+{
+ "id": "madison",
+ "name": {
+  "local": "Madison",
+  "en": "Madison"
+ },
+ "country": "US",
+ "tz": "America/Chicago",
+ "box": {
+  "west": -89.455,
+  "south": 43.048,
+  "east": -89.345,
+  "north": 43.102
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/2060/3006",
+   "bytes": 27748,
+   "gzip": 20297,
+   "brotli": 19847,
+   "seats": 15,
+   "places": 9,
+   "ways": 426
+  },
+  {
+   "key": "13/2061/3006",
+   "bytes": 10846,
+   "gzip": 8179,
+   "brotli": 8013,
+   "seats": 0,
+   "places": 2,
+   "ways": 263
+  },
+  {
+   "key": "13/2062/3006",
+   "bytes": 101917,
+   "gzip": 75830,
+   "brotli": 74932,
+   "seats": 23,
+   "places": 118,
+   "ways": 2530
+  },
+  {
+   "key": "13/2060/3007",
+   "bytes": 128585,
+   "gzip": 96294,
+   "brotli": 95273,
+   "seats": 51,
+   "places": 124,
+   "ways": 3155
+  },
+  {
+   "key": "13/2061/3007",
+   "bytes": 242729,
+   "gzip": 151092,
+   "brotli": 149688,
+   "seats": 442,
+   "places": 192,
+   "ways": 14506
+  },
+  {
+   "key": "13/2062/3007",
+   "bytes": 174504,
+   "gzip": 120538,
+   "brotli": 118846,
+   "seats": 255,
+   "places": 189,
+   "ways": 7982
+  },
+  {
+   "key": "13/2060/3008",
+   "bytes": 152554,
+   "gzip": 113099,
+   "brotli": 111711,
+   "seats": 43,
+   "places": 115,
+   "ways": 3483
+  },
+  {
+   "key": "13/2061/3008",
+   "bytes": 188735,
+   "gzip": 137834,
+   "brotli": 136469,
+   "seats": 90,
+   "places": 211,
+   "ways": 6211
+  },
+  {
+   "key": "13/2062/3008",
+   "bytes": 54771,
+   "gzip": 41705,
+   "brotli": 41082,
+   "seats": 11,
+   "places": 53,
+   "ways": 1342
+  }
+ ],
+ "seats": {
+  "kept": 930,
+  "fromOsm": 930,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "same stop twice": 4,
+   "no way near": 46,
+   "blocked": 9,
+   "level": 1,
+   "next to a bench": 10
+  }
+ },
+ "places": {
+  "kept": 1013,
+  "dropped": {
+   "no path in park": 43,
+   "access": 11,
+   "no way near": 2,
+   "indoor": 39,
+   "level": 6,
+   "disused": 1
+  }
+ },
+ "waysDropped": {
+  "driveway": 2129,
+  "foot not allowed": 178,
+  "access": 1074,
+  "main road without a pavement": 41,
+  "cars only": 17,
+  "road tunnel": 127,
+  "indoor": 70,
+  "moving walkway": 1
+ }
+}

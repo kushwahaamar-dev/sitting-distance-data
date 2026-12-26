@@ -1,0 +1,150 @@
+{
+ "id": "basel",
+ "name": {
+  "local": "Basel",
+  "en": "Basel"
+ },
+ "country": "CH",
+ "tz": "Europe/Zurich",
+ "box": {
+  "west": 7.543,
+  "south": 47.531,
+  "east": 7.637,
+  "north": 47.585
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4267/2861",
+   "bytes": 1191,
+   "gzip": 992,
+   "brotli": 934,
+   "seats": 0,
+   "places": 1,
+   "ways": 11
+  },
+  {
+   "key": "13/4268/2861",
+   "bytes": 37601,
+   "gzip": 29352,
+   "brotli": 28774,
+   "seats": 72,
+   "places": 75,
+   "ways": 998
+  },
+  {
+   "key": "13/4269/2861",
+   "bytes": 34456,
+   "gzip": 26939,
+   "brotli": 26493,
+   "seats": 85,
+   "places": 28,
+   "ways": 830
+  },
+  {
+   "key": "13/4267/2862",
+   "bytes": 47961,
+   "gzip": 37513,
+   "brotli": 36632,
+   "seats": 91,
+   "places": 111,
+   "ways": 1119
+  },
+  {
+   "key": "13/4268/2862",
+   "bytes": 230840,
+   "gzip": 175211,
+   "brotli": 173520,
+   "seats": 924,
+   "places": 823,
+   "ways": 6454
+  },
+  {
+   "key": "13/4269/2862",
+   "bytes": 156499,
+   "gzip": 118882,
+   "brotli": 117590,
+   "seats": 605,
+   "places": 289,
+   "ways": 4346
+  },
+  {
+   "key": "13/4267/2863",
+   "bytes": 64509,
+   "gzip": 49766,
+   "brotli": 48994,
+   "seats": 162,
+   "places": 34,
+   "ways": 1510
+  },
+  {
+   "key": "13/4268/2863",
+   "bytes": 160454,
+   "gzip": 122429,
+   "brotli": 120652,
+   "seats": 302,
+   "places": 268,
+   "ways": 4466
+  },
+  {
+   "key": "13/4269/2863",
+   "bytes": 137275,
+   "gzip": 105409,
+   "brotli": 104302,
+   "seats": 155,
+   "places": 160,
+   "ways": 3775
+  }
+ ],
+ "seats": {
+  "kept": 2396,
+  "fromOsm": 2396,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 191,
+   "no way near": 95,
+   "next to a bench": 3,
+   "disused": 1,
+   "access": 4,
+   "indoor": 10,
+   "blocked": 11,
+   "level": 85,
+   "other level": 21
+  }
+ },
+ "places": {
+  "kept": 1789,
+  "dropped": {
+   "no way near": 11,
+   "blocked": 10,
+   "no path in park": 55,
+   "access": 17,
+   "disused": 2,
+   "level": 33,
+   "other level": 1,
+   "indoor": 40
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 415,
+  "main road without a pavement": 40,
+  "access": 927,
+  "indoor": 302,
+  "driveway": 643,
+  "area": 3,
+  "cycle path": 25,
+  "road tunnel": 74,
+  "cars only": 10,
+  "moving walkway": 38,
+  "bridleway": 1
+ }
+}

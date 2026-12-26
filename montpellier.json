@@ -1,0 +1,146 @@
+{
+ "id": "montpellier",
+ "name": {
+  "local": "Montpellier",
+  "en": "Montpellier"
+ },
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "box": {
+  "west": 3.827,
+  "south": 43.578,
+  "east": 3.927,
+  "north": 43.642
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4183/2990",
+   "bytes": 223446,
+   "gzip": 166000,
+   "brotli": 163811,
+   "seats": 504,
+   "places": 343,
+   "ways": 5892
+  },
+  {
+   "key": "13/4184/2990",
+   "bytes": 215689,
+   "gzip": 159872,
+   "brotli": 158014,
+   "seats": 416,
+   "places": 460,
+   "ways": 5712
+  },
+  {
+   "key": "13/4185/2990",
+   "bytes": 85554,
+   "gzip": 65485,
+   "brotli": 64501,
+   "seats": 41,
+   "places": 87,
+   "ways": 2122
+  },
+  {
+   "key": "13/4183/2991",
+   "bytes": 168832,
+   "gzip": 127572,
+   "brotli": 125595,
+   "seats": 215,
+   "places": 300,
+   "ways": 4175
+  },
+  {
+   "key": "13/4184/2991",
+   "bytes": 261758,
+   "gzip": 193338,
+   "brotli": 191124,
+   "seats": 525,
+   "places": 674,
+   "ways": 7671
+  },
+  {
+   "key": "13/4185/2991",
+   "bytes": 101007,
+   "gzip": 77271,
+   "brotli": 76258,
+   "seats": 95,
+   "places": 95,
+   "ways": 2744
+  },
+  {
+   "key": "13/4183/2992",
+   "bytes": 88453,
+   "gzip": 67143,
+   "brotli": 66169,
+   "seats": 43,
+   "places": 95,
+   "ways": 1960
+  },
+  {
+   "key": "13/4184/2992",
+   "bytes": 73986,
+   "gzip": 56000,
+   "brotli": 54868,
+   "seats": 86,
+   "places": 67,
+   "ways": 1892
+  },
+  {
+   "key": "13/4185/2992",
+   "bytes": 84920,
+   "gzip": 64348,
+   "brotli": 63337,
+   "seats": 47,
+   "places": 50,
+   "ways": 2233
+  }
+ ],
+ "seats": {
+  "kept": 1972,
+  "fromOsm": 1972,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 111,
+   "next to a bench": 25,
+   "same stop twice": 71,
+   "blocked": 48,
+   "no way near": 120,
+   "other level": 4,
+   "access": 3,
+   "level": 5
+  }
+ },
+ "places": {
+  "kept": 2171,
+  "dropped": {
+   "access": 17,
+   "disused": 7,
+   "blocked": 20,
+   "no way near": 10,
+   "level": 43,
+   "indoor": 60,
+   "no path in park": 68
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 608,
+  "access": 3056,
+  "cycle path": 723,
+  "driveway": 851,
+  "main road without a pavement": 83,
+  "road tunnel": 117,
+  "area": 22,
+  "indoor": 206,
+  "moving walkway": 19
+ }
+}

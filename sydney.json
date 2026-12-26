@@ -1,0 +1,177 @@
+{
+ "id": "sydney",
+ "name": {
+  "local": "Sydney",
+  "en": "Sydney"
+ },
+ "country": "AU",
+ "tz": "Australia/Sydney",
+ "box": {
+  "west": 151.14,
+  "south": -33.916,
+  "east": 151.27,
+  "north": -33.834
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/7535/4915",
+   "bytes": 142775,
+   "gzip": 105700,
+   "brotli": 104275,
+   "seats": 197,
+   "places": 366,
+   "ways": 3714
+  },
+  {
+   "key": "13/7536/4915",
+   "bytes": 340016,
+   "gzip": 247453,
+   "brotli": 245357,
+   "seats": 1389,
+   "places": 943,
+   "ways": 10053
+  },
+  {
+   "key": "13/7537/4915",
+   "bytes": 139497,
+   "gzip": 103784,
+   "brotli": 102603,
+   "seats": 518,
+   "places": 230,
+   "ways": 3623
+  },
+  {
+   "key": "13/7538/4915",
+   "bytes": 61311,
+   "gzip": 44888,
+   "brotli": 43953,
+   "seats": 181,
+   "places": 178,
+   "ways": 1284
+  },
+  {
+   "key": "13/7535/4916",
+   "bytes": 232233,
+   "gzip": 172161,
+   "brotli": 170235,
+   "seats": 312,
+   "places": 568,
+   "ways": 6572
+  },
+  {
+   "key": "13/7536/4916",
+   "bytes": 464072,
+   "gzip": 340846,
+   "brotli": 337528,
+   "seats": 1596,
+   "places": 1470,
+   "ways": 13508
+  },
+  {
+   "key": "13/7537/4916",
+   "bytes": 300340,
+   "gzip": 221882,
+   "brotli": 218881,
+   "seats": 1164,
+   "places": 833,
+   "ways": 7698
+  },
+  {
+   "key": "13/7538/4916",
+   "bytes": 108454,
+   "gzip": 80278,
+   "brotli": 79062,
+   "seats": 378,
+   "places": 364,
+   "ways": 2730
+  },
+  {
+   "key": "13/7535/4917",
+   "bytes": 170274,
+   "gzip": 126657,
+   "brotli": 124967,
+   "seats": 246,
+   "places": 427,
+   "ways": 4537
+  },
+  {
+   "key": "13/7536/4917",
+   "bytes": 170088,
+   "gzip": 126457,
+   "brotli": 124667,
+   "seats": 407,
+   "places": 417,
+   "ways": 4742
+  },
+  {
+   "key": "13/7537/4917",
+   "bytes": 196587,
+   "gzip": 143901,
+   "brotli": 141863,
+   "seats": 364,
+   "places": 582,
+   "ways": 5611
+  },
+  {
+   "key": "13/7538/4917",
+   "bytes": 22533,
+   "gzip": 16953,
+   "brotli": 16480,
+   "seats": 73,
+   "places": 40,
+   "ways": 630
+  }
+ ],
+ "seats": {
+  "kept": 6825,
+  "fromOsm": 6825,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "next to a bench": 122,
+   "no way near": 337,
+   "blocked": 147,
+   "level": 131,
+   "indoor": 21,
+   "access": 114,
+   "railway platform": 74,
+   "other level": 36,
+   "same stop twice": 11
+  }
+ },
+ "places": {
+  "kept": 6418,
+  "dropped": {
+   "level": 273,
+   "access": 69,
+   "no way near": 33,
+   "indoor": 135,
+   "no path in park": 345,
+   "blocked": 25,
+   "disused": 6,
+   "other level": 14
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1376,
+  "access": 5857,
+  "indoor": 1721,
+  "main road without a pavement": 79,
+  "driveway": 2289,
+  "cars only": 55,
+  "cycle path": 439,
+  "road tunnel": 149,
+  "moving walkway": 336,
+  "area": 9,
+  "bridleway": 6
+ }
+}

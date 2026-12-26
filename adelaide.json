@@ -1,0 +1,219 @@
+{
+ "id": "adelaide",
+ "name": {
+  "local": "Adelaide",
+  "en": "Adelaide"
+ },
+ "country": "AU",
+ "tz": "Australia/Adelaide",
+ "box": {
+  "west": 138.55,
+  "south": -34.97,
+  "east": 138.67,
+  "north": -34.88
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  },
+  {
+   "name": "City of Adelaide",
+   "licence": "CC BY 4.0",
+   "url": "https://data.sa.gov.au/data/dataset/seats",
+   "date": "2025-11-10"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/7248/4943",
+   "bytes": 204185,
+   "gzip": 148659,
+   "brotli": 147481,
+   "seats": 123,
+   "places": 310,
+   "ways": 6160
+  },
+  {
+   "key": "13/7249/4943",
+   "bytes": 139588,
+   "gzip": 101513,
+   "brotli": 100169,
+   "seats": 96,
+   "places": 221,
+   "ways": 4338
+  },
+  {
+   "key": "13/7250/4943",
+   "bytes": 181459,
+   "gzip": 129168,
+   "brotli": 127814,
+   "seats": 157,
+   "places": 245,
+   "ways": 5601
+  },
+  {
+   "key": "13/7251/4943",
+   "bytes": 136909,
+   "gzip": 97801,
+   "brotli": 96294,
+   "seats": 160,
+   "places": 303,
+   "ways": 3323
+  },
+  {
+   "key": "13/7248/4944",
+   "bytes": 167859,
+   "gzip": 121510,
+   "brotli": 120007,
+   "seats": 41,
+   "places": 201,
+   "ways": 5051
+  },
+  {
+   "key": "13/7249/4944",
+   "bytes": 225431,
+   "gzip": 163412,
+   "brotli": 161464,
+   "seats": 726,
+   "places": 411,
+   "ways": 6642
+  },
+  {
+   "key": "13/7250/4944",
+   "bytes": 200119,
+   "gzip": 145596,
+   "brotli": 143688,
+   "seats": 485,
+   "places": 431,
+   "ways": 5660
+  },
+  {
+   "key": "13/7251/4944",
+   "bytes": 110269,
+   "gzip": 79028,
+   "brotli": 77808,
+   "seats": 74,
+   "places": 291,
+   "ways": 2894
+  },
+  {
+   "key": "13/7248/4945",
+   "bytes": 102900,
+   "gzip": 75111,
+   "brotli": 74272,
+   "seats": 50,
+   "places": 154,
+   "ways": 3002
+  },
+  {
+   "key": "13/7249/4945",
+   "bytes": 239788,
+   "gzip": 173615,
+   "brotli": 171404,
+   "seats": 842,
+   "places": 621,
+   "ways": 7002
+  },
+  {
+   "key": "13/7250/4945",
+   "bytes": 228701,
+   "gzip": 163832,
+   "brotli": 161934,
+   "seats": 686,
+   "places": 465,
+   "ways": 7211
+  },
+  {
+   "key": "13/7251/4945",
+   "bytes": 103502,
+   "gzip": 75035,
+   "brotli": 73965,
+   "seats": 89,
+   "places": 172,
+   "ways": 2564
+  },
+  {
+   "key": "13/7248/4946",
+   "bytes": 115319,
+   "gzip": 82147,
+   "brotli": 80819,
+   "seats": 99,
+   "places": 303,
+   "ways": 3073
+  },
+  {
+   "key": "13/7249/4946",
+   "bytes": 126364,
+   "gzip": 91364,
+   "brotli": 90181,
+   "seats": 238,
+   "places": 321,
+   "ways": 3414
+  },
+  {
+   "key": "13/7250/4946",
+   "bytes": 93850,
+   "gzip": 68912,
+   "brotli": 67719,
+   "seats": 66,
+   "places": 166,
+   "ways": 2355
+  },
+  {
+   "key": "13/7251/4946",
+   "bytes": 46437,
+   "gzip": 33559,
+   "brotli": 32895,
+   "seats": 27,
+   "places": 4,
+   "ways": 518
+  }
+ ],
+ "seats": {
+  "kept": 3959,
+  "fromOsm": 3763,
+  "fromLists": {
+   "adelaide": 1431
+  },
+  "merged": 1235,
+  "dropped": {
+   "railway platform": 37,
+   "next to a bench": 117,
+   "blocked": 53,
+   "no way near": 361,
+   "disused": 1,
+   "level": 4,
+   "adelaide: no way near": 215,
+   "same stop twice": 5,
+   "other level": 9,
+   "adelaide: blocked": 10
+  }
+ },
+ "places": {
+  "kept": 4619,
+  "dropped": {
+   "blocked": 26,
+   "access": 17,
+   "no way near": 21,
+   "level": 37,
+   "no path in park": 207,
+   "other level": 3,
+   "indoor": 4
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1716,
+  "driveway": 7336,
+  "main road without a pavement": 39,
+  "road tunnel": 48,
+  "access": 996,
+  "cycle path": 284,
+  "bridleway": 1,
+  "indoor": 155,
+  "moving walkway": 18
+ }
+}

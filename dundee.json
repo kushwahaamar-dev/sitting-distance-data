@@ -1,0 +1,252 @@
+{
+ "id": "dundee",
+ "name": {
+  "local": "Dundee",
+  "en": "Dundee"
+ },
+ "country": "GB",
+ "tz": "Europe/London",
+ "box": {
+  "west": -3.06,
+  "south": 56.43,
+  "east": -2.88,
+  "north": 56.5
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Dundee City Council",
+   "licence": "Open Government Licence v3.0",
+   "url": "https://www.arcgis.com/home/item.html?id=fc4fa476162047d4ab7aa9ac3923899e",
+   "date": "2026-12-24"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4026/2530",
+   "bytes": 17219,
+   "gzip": 13322,
+   "brotli": 13010,
+   "seats": 57,
+   "places": 26,
+   "ways": 308
+  },
+  {
+   "key": "13/4027/2530",
+   "bytes": 52546,
+   "gzip": 40283,
+   "brotli": 39473,
+   "seats": 50,
+   "places": 109,
+   "ways": 1287
+  },
+  {
+   "key": "13/4028/2530",
+   "bytes": 38948,
+   "gzip": 30059,
+   "brotli": 29555,
+   "seats": 30,
+   "places": 55,
+   "ways": 984
+  },
+  {
+   "key": "13/4029/2530",
+   "bytes": 43065,
+   "gzip": 32953,
+   "brotli": 32324,
+   "seats": 42,
+   "places": 72,
+   "ways": 1033
+  },
+  {
+   "key": "13/4030/2530",
+   "bytes": 14192,
+   "gzip": 11180,
+   "brotli": 10911,
+   "seats": 3,
+   "places": 20,
+   "ways": 331
+  },
+  {
+   "key": "13/4026/2531",
+   "bytes": 59913,
+   "gzip": 45670,
+   "brotli": 44881,
+   "seats": 82,
+   "places": 101,
+   "ways": 1580
+  },
+  {
+   "key": "13/4027/2531",
+   "bytes": 111371,
+   "gzip": 84151,
+   "brotli": 83127,
+   "seats": 165,
+   "places": 237,
+   "ways": 3209
+  },
+  {
+   "key": "13/4028/2531",
+   "bytes": 126569,
+   "gzip": 95754,
+   "brotli": 94286,
+   "seats": 344,
+   "places": 347,
+   "ways": 3457
+  },
+  {
+   "key": "13/4029/2531",
+   "bytes": 77718,
+   "gzip": 59518,
+   "brotli": 58572,
+   "seats": 133,
+   "places": 152,
+   "ways": 2022
+  },
+  {
+   "key": "13/4030/2531",
+   "bytes": 62598,
+   "gzip": 47042,
+   "brotli": 46102,
+   "seats": 204,
+   "places": 144,
+   "ways": 1454
+  },
+  {
+   "key": "13/4026/2532",
+   "bytes": 21605,
+   "gzip": 16991,
+   "brotli": 16552,
+   "seats": 14,
+   "places": 38,
+   "ways": 493
+  },
+  {
+   "key": "13/4027/2532",
+   "bytes": 44797,
+   "gzip": 34260,
+   "brotli": 33403,
+   "seats": 96,
+   "places": 118,
+   "ways": 1181
+  },
+  {
+   "key": "13/4028/2532",
+   "bytes": 67907,
+   "gzip": 50560,
+   "brotli": 49498,
+   "seats": 432,
+   "places": 161,
+   "ways": 2056
+  },
+  {
+   "key": "13/4029/2532",
+   "bytes": 16547,
+   "gzip": 12859,
+   "brotli": 12573,
+   "seats": 32,
+   "places": 27,
+   "ways": 451
+  },
+  {
+   "key": "13/4030/2532",
+   "bytes": 17763,
+   "gzip": 13881,
+   "brotli": 13501,
+   "seats": 33,
+   "places": 35,
+   "ways": 371
+  },
+  {
+   "key": "13/4026/2533",
+   "bytes": 1112,
+   "gzip": 1007,
+   "brotli": 941,
+   "seats": 1,
+   "places": 0,
+   "ways": 20
+  },
+  {
+   "key": "13/4027/2533",
+   "bytes": 2736,
+   "gzip": 2233,
+   "brotli": 2167,
+   "seats": 2,
+   "places": 0,
+   "ways": 48
+  },
+  {
+   "key": "13/4028/2533",
+   "bytes": 22866,
+   "gzip": 17751,
+   "brotli": 17281,
+   "seats": 32,
+   "places": 32,
+   "ways": 544
+  },
+  {
+   "key": "13/4029/2533",
+   "bytes": 13811,
+   "gzip": 10864,
+   "brotli": 10616,
+   "seats": 8,
+   "places": 7,
+   "ways": 304
+  },
+  {
+   "key": "13/4030/2533",
+   "bytes": 7072,
+   "gzip": 5441,
+   "brotli": 5370,
+   "seats": 5,
+   "places": 0,
+   "ways": 97
+  }
+ ],
+ "seats": {
+  "kept": 1765,
+  "fromOsm": 821,
+  "fromLists": {
+   "dundee": 1323
+  },
+  "merged": 379,
+  "dropped": {
+   "dundee: no way near": 53,
+   "no way near": 23,
+   "dundee: blocked": 4,
+   "blocked": 3,
+   "railway platform": 6,
+   "next to a bench": 2
+  }
+ },
+ "places": {
+  "kept": 1681,
+  "dropped": {
+   "no path in park": 32,
+   "blocked": 11,
+   "no way near": 2,
+   "level": 16,
+   "access": 6,
+   "indoor": 3,
+   "disused": 2
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 86,
+  "foot not allowed": 50,
+  "cars only": 42,
+  "access": 682,
+  "road tunnel": 30,
+  "driveway": 737,
+  "bridleway": 1,
+  "indoor": 57,
+  "area": 14,
+  "moving walkway": 8
+ }
+}

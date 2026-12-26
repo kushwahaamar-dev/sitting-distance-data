@@ -1,0 +1,121 @@
+{
+ "id": "leuven",
+ "name": {
+  "local": "Leuven",
+  "en": "Leuven"
+ },
+ "country": "BE",
+ "tz": "Europe/Brussels",
+ "box": {
+  "west": 4.658,
+  "south": 50.856,
+  "east": 4.744,
+  "north": 50.902
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4201/2746",
+   "bytes": 37128,
+   "gzip": 28914,
+   "brotli": 28284,
+   "seats": 66,
+   "places": 45,
+   "ways": 798
+  },
+  {
+   "key": "13/4202/2746",
+   "bytes": 148985,
+   "gzip": 114362,
+   "brotli": 112973,
+   "seats": 473,
+   "places": 224,
+   "ways": 4323
+  },
+  {
+   "key": "13/4203/2746",
+   "bytes": 151134,
+   "gzip": 115536,
+   "brotli": 113837,
+   "seats": 582,
+   "places": 283,
+   "ways": 4091
+  },
+  {
+   "key": "13/4201/2747",
+   "bytes": 44379,
+   "gzip": 34836,
+   "brotli": 34166,
+   "seats": 56,
+   "places": 51,
+   "ways": 1102
+  },
+  {
+   "key": "13/4202/2747",
+   "bytes": 131425,
+   "gzip": 101269,
+   "brotli": 100261,
+   "seats": 383,
+   "places": 159,
+   "ways": 3882
+  },
+  {
+   "key": "13/4203/2747",
+   "bytes": 100627,
+   "gzip": 77960,
+   "brotli": 77065,
+   "seats": 316,
+   "places": 129,
+   "ways": 2828
+  }
+ ],
+ "seats": {
+  "kept": 1876,
+  "fromOsm": 1876,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "same stop twice": 51,
+   "next to a bench": 51,
+   "no way near": 102,
+   "level": 4,
+   "blocked": 44,
+   "indoor": 3,
+   "access": 4,
+   "railway platform": 3,
+   "other level": 3
+  }
+ },
+ "places": {
+  "kept": 891,
+  "dropped": {
+   "blocked": 8,
+   "no path in park": 35,
+   "access": 20,
+   "indoor": 67,
+   "level": 9,
+   "other level": 1,
+   "no way near": 3,
+   "disused": 2
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 632,
+  "access": 3592,
+  "cars only": 8,
+  "driveway": 360,
+  "road tunnel": 91,
+  "main road without a pavement": 6,
+  "indoor": 157,
+  "moving walkway": 10,
+  "area": 13
+ }
+}

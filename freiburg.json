@@ -1,0 +1,147 @@
+{
+ "id": "freiburg",
+ "name": {
+  "local": "Freiburg im Breisgau",
+  "en": "Freiburg"
+ },
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "box": {
+  "west": 7.796,
+  "south": 47.963,
+  "east": 7.904,
+  "north": 48.027
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4273/2846",
+   "bytes": 59761,
+   "gzip": 46920,
+   "brotli": 46261,
+   "seats": 63,
+   "places": 83,
+   "ways": 1835
+  },
+  {
+   "key": "13/4274/2846",
+   "bytes": 64454,
+   "gzip": 50518,
+   "brotli": 49752,
+   "seats": 83,
+   "places": 131,
+   "ways": 1861
+  },
+  {
+   "key": "13/4275/2846",
+   "bytes": 59424,
+   "gzip": 45833,
+   "brotli": 45185,
+   "seats": 145,
+   "places": 67,
+   "ways": 1316
+  },
+  {
+   "key": "13/4273/2847",
+   "bytes": 135597,
+   "gzip": 104670,
+   "brotli": 103434,
+   "seats": 296,
+   "places": 210,
+   "ways": 4303
+  },
+  {
+   "key": "13/4274/2847",
+   "bytes": 261646,
+   "gzip": 198926,
+   "brotli": 196853,
+   "seats": 735,
+   "places": 678,
+   "ways": 8744
+  },
+  {
+   "key": "13/4275/2847",
+   "bytes": 65018,
+   "gzip": 48553,
+   "brotli": 47927,
+   "seats": 134,
+   "places": 14,
+   "ways": 1203
+  },
+  {
+   "key": "13/4273/2848",
+   "bytes": 101649,
+   "gzip": 79414,
+   "brotli": 78494,
+   "seats": 150,
+   "places": 125,
+   "ways": 2910
+  },
+  {
+   "key": "13/4274/2848",
+   "bytes": 138787,
+   "gzip": 106376,
+   "brotli": 105065,
+   "seats": 294,
+   "places": 203,
+   "ways": 3815
+  },
+  {
+   "key": "13/4275/2848",
+   "bytes": 83620,
+   "gzip": 63857,
+   "brotli": 62845,
+   "seats": 140,
+   "places": 126,
+   "ways": 1907
+  }
+ ],
+ "seats": {
+  "kept": 2040,
+  "fromOsm": 2040,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 42,
+   "next to a bench": 17,
+   "same stop twice": 17,
+   "no way near": 59,
+   "level": 39,
+   "blocked": 30,
+   "indoor": 5,
+   "disused": 9
+  }
+ },
+ "places": {
+  "kept": 1637,
+  "dropped": {
+   "level": 82,
+   "disused": 4,
+   "no path in park": 80,
+   "blocked": 13,
+   "no way near": 4,
+   "access": 14,
+   "indoor": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 2252,
+  "cars only": 425,
+  "main road without a pavement": 58,
+  "driveway": 3102,
+  "cycle path": 149,
+  "access": 1654,
+  "area": 118,
+  "road tunnel": 179,
+  "indoor": 188,
+  "moving walkway": 10
+ }
+}

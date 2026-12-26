@@ -1,0 +1,120 @@
+{
+ "id": "bern",
+ "name": {
+  "local": "Bern",
+  "en": "Bern"
+ },
+ "country": "CH",
+ "tz": "Europe/Zurich",
+ "box": {
+  "west": 7.401,
+  "south": 46.921,
+  "east": 7.493,
+  "north": 46.975
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4264/2882",
+   "bytes": 99459,
+   "gzip": 75963,
+   "brotli": 75433,
+   "seats": 143,
+   "places": 39,
+   "ways": 2645
+  },
+  {
+   "key": "13/4265/2882",
+   "bytes": 271415,
+   "gzip": 204379,
+   "brotli": 202235,
+   "seats": 688,
+   "places": 345,
+   "ways": 7643
+  },
+  {
+   "key": "13/4266/2882",
+   "bytes": 139761,
+   "gzip": 106870,
+   "brotli": 105767,
+   "seats": 260,
+   "places": 162,
+   "ways": 3744
+  },
+  {
+   "key": "13/4264/2883",
+   "bytes": 242764,
+   "gzip": 183772,
+   "brotli": 182476,
+   "seats": 624,
+   "places": 349,
+   "ways": 6750
+  },
+  {
+   "key": "13/4265/2883",
+   "bytes": 311030,
+   "gzip": 234241,
+   "brotli": 232128,
+   "seats": 786,
+   "places": 553,
+   "ways": 8685
+  },
+  {
+   "key": "13/4266/2883",
+   "bytes": 121465,
+   "gzip": 92216,
+   "brotli": 91297,
+   "seats": 170,
+   "places": 122,
+   "ways": 3004
+  }
+ ],
+ "seats": {
+  "kept": 2671,
+  "fromOsm": 2671,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "disused": 6,
+   "next to a bench": 80,
+   "same stop twice": 4,
+   "blocked": 28,
+   "no way near": 70,
+   "railway platform": 56,
+   "level": 49,
+   "other level": 12,
+   "access": 1
+  }
+ },
+ "places": {
+  "kept": 1570,
+  "dropped": {
+   "access": 17,
+   "no path in park": 29,
+   "blocked": 4,
+   "level": 72,
+   "indoor": 30,
+   "no way near": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 198,
+  "driveway": 1456,
+  "access": 1672,
+  "road tunnel": 161,
+  "cars only": 21,
+  "main road without a pavement": 48,
+  "indoor": 274,
+  "moving walkway": 33,
+  "area": 15,
+  "bridleway": 4
+ }
+}

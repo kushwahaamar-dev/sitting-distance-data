@@ -1,0 +1,293 @@
+{
+ "id": "calgary",
+ "name": {
+  "local": "Calgary",
+  "en": "Calgary"
+ },
+ "country": "CA",
+ "tz": "America/Edmonton",
+ "box": {
+  "west": -114.18,
+  "south": 50.99,
+  "east": -113.98,
+  "north": 51.09
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "The City of Calgary, Parks Seating",
+   "licence": "Open Government Licence - City of Calgary 2.1",
+   "url": "https://data.calgary.ca/d/ikeb-n5bc",
+   "date": "2026-12-24"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/1497/2739",
+   "bytes": 103910,
+   "gzip": 76486,
+   "brotli": 75567,
+   "seats": 184,
+   "places": 135,
+   "ways": 1846
+  },
+  {
+   "key": "13/1498/2739",
+   "bytes": 196647,
+   "gzip": 145343,
+   "brotli": 143803,
+   "seats": 345,
+   "places": 269,
+   "ways": 5131
+  },
+  {
+   "key": "13/1499/2739",
+   "bytes": 144776,
+   "gzip": 107537,
+   "brotli": 106451,
+   "seats": 203,
+   "places": 173,
+   "ways": 3285
+  },
+  {
+   "key": "13/1500/2739",
+   "bytes": 114710,
+   "gzip": 85407,
+   "brotli": 84380,
+   "seats": 176,
+   "places": 157,
+   "ways": 2785
+  },
+  {
+   "key": "13/1501/2739",
+   "bytes": 88526,
+   "gzip": 64706,
+   "brotli": 63924,
+   "seats": 41,
+   "places": 118,
+   "ways": 2709
+  },
+  {
+   "key": "13/1502/2739",
+   "bytes": 115637,
+   "gzip": 84626,
+   "brotli": 83792,
+   "seats": 86,
+   "places": 232,
+   "ways": 3345
+  },
+  {
+   "key": "13/1497/2740",
+   "bytes": 110579,
+   "gzip": 78966,
+   "brotli": 77786,
+   "seats": 123,
+   "places": 161,
+   "ways": 2241
+  },
+  {
+   "key": "13/1498/2740",
+   "bytes": 139144,
+   "gzip": 102627,
+   "brotli": 101775,
+   "seats": 307,
+   "places": 125,
+   "ways": 2786
+  },
+  {
+   "key": "13/1499/2740",
+   "bytes": 214543,
+   "gzip": 158238,
+   "brotli": 157001,
+   "seats": 514,
+   "places": 283,
+   "ways": 5954
+  },
+  {
+   "key": "13/1500/2740",
+   "bytes": 252867,
+   "gzip": 182430,
+   "brotli": 180442,
+   "seats": 1160,
+   "places": 415,
+   "ways": 7732
+  },
+  {
+   "key": "13/1501/2740",
+   "bytes": 119252,
+   "gzip": 87450,
+   "brotli": 86606,
+   "seats": 191,
+   "places": 133,
+   "ways": 3083
+  },
+  {
+   "key": "13/1502/2740",
+   "bytes": 145517,
+   "gzip": 102374,
+   "brotli": 101459,
+   "seats": 147,
+   "places": 210,
+   "ways": 3161
+  },
+  {
+   "key": "13/1497/2741",
+   "bytes": 140513,
+   "gzip": 99547,
+   "brotli": 98575,
+   "seats": 161,
+   "places": 176,
+   "ways": 2915
+  },
+  {
+   "key": "13/1498/2741",
+   "bytes": 172522,
+   "gzip": 124281,
+   "brotli": 123126,
+   "seats": 248,
+   "places": 240,
+   "ways": 4276
+  },
+  {
+   "key": "13/1499/2741",
+   "bytes": 227049,
+   "gzip": 162598,
+   "brotli": 161243,
+   "seats": 456,
+   "places": 230,
+   "ways": 6548
+  },
+  {
+   "key": "13/1500/2741",
+   "bytes": 196328,
+   "gzip": 142617,
+   "brotli": 141101,
+   "seats": 570,
+   "places": 234,
+   "ways": 6055
+  },
+  {
+   "key": "13/1501/2741",
+   "bytes": 83570,
+   "gzip": 61772,
+   "brotli": 60915,
+   "seats": 241,
+   "places": 102,
+   "ways": 2205
+  },
+  {
+   "key": "13/1502/2741",
+   "bytes": 107757,
+   "gzip": 77264,
+   "brotli": 76482,
+   "seats": 138,
+   "places": 190,
+   "ways": 2406
+  },
+  {
+   "key": "13/1497/2742",
+   "bytes": 28163,
+   "gzip": 20430,
+   "brotli": 20083,
+   "seats": 31,
+   "places": 13,
+   "ways": 417
+  },
+  {
+   "key": "13/1498/2742",
+   "bytes": 97179,
+   "gzip": 70967,
+   "brotli": 70299,
+   "seats": 165,
+   "places": 85,
+   "ways": 2382
+  },
+  {
+   "key": "13/1499/2742",
+   "bytes": 154703,
+   "gzip": 111771,
+   "brotli": 110572,
+   "seats": 366,
+   "places": 121,
+   "ways": 3841
+  },
+  {
+   "key": "13/1500/2742",
+   "bytes": 155694,
+   "gzip": 113409,
+   "brotli": 112446,
+   "seats": 131,
+   "places": 184,
+   "ways": 4945
+  },
+  {
+   "key": "13/1501/2742",
+   "bytes": 58569,
+   "gzip": 43146,
+   "brotli": 42524,
+   "seats": 80,
+   "places": 83,
+   "ways": 1468
+  },
+  {
+   "key": "13/1502/2742",
+   "bytes": 44052,
+   "gzip": 32513,
+   "brotli": 31971,
+   "seats": 20,
+   "places": 66,
+   "ways": 1396
+  }
+ ],
+ "seats": {
+  "kept": 6084,
+  "fromOsm": 3345,
+  "fromLists": {
+   "calgary": 4369
+  },
+  "merged": 1630,
+  "dropped": {
+   "next to a bench": 55,
+   "no way near": 554,
+   "calgary: no way near": 1113,
+   "calgary: blocked": 88,
+   "railway platform": 30,
+   "same stop twice": 51,
+   "blocked": 76,
+   "calgary: other level": 2,
+   "other level": 1,
+   "indoor": 2,
+   "level": 6,
+   "access": 8
+  }
+ },
+ "places": {
+  "kept": 4135,
+  "dropped": {
+   "no path in park": 322,
+   "level": 53,
+   "access": 23,
+   "indoor": 8,
+   "no way near": 11,
+   "blocked": 18
+  }
+ },
+ "waysDropped": {
+  "cars only": 801,
+  "foot not allowed": 499,
+  "access": 2575,
+  "driveway": 2898,
+  "main road without a pavement": 71,
+  "cycle path": 293,
+  "indoor": 677,
+  "road tunnel": 419,
+  "moving walkway": 19,
+  "area": 1
+ }
+}

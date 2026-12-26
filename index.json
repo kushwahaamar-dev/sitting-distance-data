@@ -1,0 +1,4057 @@
+{
+ "cities": [
+  {
+   "id": "aarhus",
+   "name": {
+    "local": "Aarhus",
+    "en": "Aarhus"
+   },
+   "country": "DK",
+   "tz": "Europe/Copenhagen",
+   "box": {
+    "west": 10.14,
+    "south": 56.128,
+    "east": 10.27,
+    "north": 56.182
+   },
+   "start": {
+    "name": "Store Torv",
+    "lon": 10.20762,
+    "lat": 56.15761
+   },
+   "file": "aarhus.json",
+   "tiles": 12,
+   "seats": 2418,
+   "bytes": 939093,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "adelaide",
+   "name": {
+    "local": "Adelaide",
+    "en": "Adelaide"
+   },
+   "country": "AU",
+   "tz": "Australia/Adelaide",
+   "box": {
+    "west": 138.55,
+    "south": -34.97,
+    "east": 138.67,
+    "north": -34.88
+   },
+   "start": {
+    "name": "Rundle Mall",
+    "lon": 138.60065,
+    "lat": -34.92293
+   },
+   "file": "adelaide.json",
+   "tiles": 16,
+   "seats": 3959,
+   "bytes": 2422680,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "amsterdam",
+   "name": {
+    "local": "Amsterdam",
+    "en": "Amsterdam"
+   },
+   "country": "NL",
+   "tz": "Europe/Amsterdam",
+   "box": {
+    "west": 4.8,
+    "south": 52.32,
+    "east": 5,
+    "north": 52.41
+   },
+   "start": {
+    "name": "Dam",
+    "lon": 4.89446,
+    "lat": 52.3729
+   },
+   "file": "amsterdam.json",
+   "tiles": 25,
+   "seats": 8423,
+   "bytes": 3130859,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "annecy",
+   "name": {
+    "local": "Annecy",
+    "en": "Annecy"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 6.09,
+    "south": 45.872,
+    "east": 6.168,
+    "north": 45.926
+   },
+   "start": {
+    "name": "Pont des Amours",
+    "lon": 6.13135,
+    "lat": 45.90031
+   },
+   "file": "annecy.json",
+   "tiles": 9,
+   "seats": 2136,
+   "bytes": 1006479,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "antwerp",
+   "name": {
+    "local": "Antwerpen",
+    "en": "Antwerp"
+   },
+   "country": "BE",
+   "tz": "Europe/Brussels",
+   "box": {
+    "west": 4.338,
+    "south": 51.179,
+    "east": 4.482,
+    "north": 51.261
+   },
+   "start": {
+    "name": "Handschoenmarkt",
+    "lon": 4.40035,
+    "lat": 51.22019
+   },
+   "file": "antwerp.json",
+   "tiles": 16,
+   "seats": 3838,
+   "bytes": 1241275,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "athens",
+   "name": {
+    "local": "Αθήνα",
+    "en": "Athens"
+   },
+   "country": "GR",
+   "tz": "Europe/Athens",
+   "box": {
+    "west": 23.66,
+    "south": 37.943,
+    "east": 23.796,
+    "north": 38.025
+   },
+   "start": {
+    "name": "Σύνταγμα",
+    "latin": "Syntagma",
+    "lon": 23.73872,
+    "lat": 37.97598
+   },
+   "file": "athens.json",
+   "tiles": 12,
+   "seats": 5381,
+   "bytes": 2478516,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "auckland",
+   "name": {
+    "local": "Tāmaki Makaurau",
+    "en": "Auckland"
+   },
+   "country": "NZ",
+   "tz": "Pacific/Auckland",
+   "box": {
+    "west": 174.703,
+    "south": -36.906,
+    "east": 174.827,
+    "north": -36.824
+   },
+   "start": {
+    "name": "Queen Street",
+    "lon": 174.7645,
+    "lat": -36.8509
+   },
+   "file": "auckland.json",
+   "tiles": 12,
+   "seats": 2427,
+   "bytes": 1853301,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "augsburg",
+   "name": {
+    "local": "Augsburg",
+    "en": "Augsburg"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 10.844,
+    "south": 48.332,
+    "east": 10.952,
+    "north": 48.404
+   },
+   "start": {
+    "name": "Rathausplatz",
+    "lon": 10.8971,
+    "lat": 48.36866
+   },
+   "file": "augsburg.json",
+   "tiles": 16,
+   "seats": 3397,
+   "bytes": 1747062,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "barcelona",
+   "name": {
+    "local": "Barcelona",
+    "en": "Barcelona"
+   },
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "box": {
+    "west": 2.08,
+    "south": 41.34,
+    "east": 2.24,
+    "north": 41.46
+   },
+   "start": {
+    "name": "Passeig del Born",
+    "lon": 2.18348,
+    "lat": 41.38551
+   },
+   "file": "barcelona.json",
+   "tiles": 18,
+   "seats": 34889,
+   "bytes": 5160082,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "basel",
+   "name": {
+    "local": "Basel",
+    "en": "Basel"
+   },
+   "country": "CH",
+   "tz": "Europe/Zurich",
+   "box": {
+    "west": 7.543,
+    "south": 47.531,
+    "east": 7.637,
+    "north": 47.585
+   },
+   "start": {
+    "name": "Spalentor",
+    "lon": 7.58165,
+    "lat": 47.55801
+   },
+   "file": "basel.json",
+   "tiles": 9,
+   "seats": 2396,
+   "bytes": 870786,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "bath",
+   "name": {
+    "local": "Bath",
+    "en": "Bath"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -2.396,
+    "south": 51.358,
+    "east": -2.324,
+    "north": 51.404
+   },
+   "start": {
+    "name": "Abbey Churchyard",
+    "lon": -2.35976,
+    "lat": 51.38132
+   },
+   "file": "bath.json",
+   "tiles": 9,
+   "seats": 1188,
+   "bytes": 531988,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "bergen",
+   "name": {
+    "local": "Bergen",
+    "en": "Bergen"
+   },
+   "country": "NO",
+   "tz": "Europe/Oslo",
+   "box": {
+    "west": 5.24,
+    "south": 60.36,
+    "east": 5.404,
+    "north": 60.424
+   },
+   "start": {
+    "name": "Torgallmenningen",
+    "lon": 5.32403,
+    "lat": 60.39291
+   },
+   "file": "bergen.json",
+   "tiles": 16,
+   "seats": 1664,
+   "bytes": 1214362,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "berlin",
+   "name": {
+    "local": "Berlin",
+    "en": "Berlin"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 13.28,
+    "south": 52.45,
+    "east": 13.52,
+    "north": 52.58
+   },
+   "start": {
+    "name": "Hackescher Markt",
+    "lon": 13.4029,
+    "lat": 52.52341
+   },
+   "file": "berlin.json",
+   "tiles": 36,
+   "seats": 23435,
+   "bytes": 5760135,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "bern",
+   "name": {
+    "local": "Bern",
+    "en": "Bern"
+   },
+   "country": "CH",
+   "tz": "Europe/Zurich",
+   "box": {
+    "west": 7.401,
+    "south": 46.921,
+    "east": 7.493,
+    "north": 46.975
+   },
+   "start": {
+    "name": "Kramgasse",
+    "lon": 7.44814,
+    "lat": 46.948
+   },
+   "file": "bern.json",
+   "tiles": 6,
+   "seats": 2671,
+   "bytes": 1185894,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "bilbao",
+   "name": {
+    "local": "Bilbao",
+    "en": "Bilbao"
+   },
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "box": {
+    "west": -2.984,
+    "south": 43.236,
+    "east": -2.886,
+    "north": 43.29
+   },
+   "start": {
+    "name": "Plaza Biribila",
+    "lon": -2.92736,
+    "lat": 43.26126
+   },
+   "file": "bilbao.json",
+   "tiles": 6,
+   "seats": 1759,
+   "bytes": 931724,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "birmingham",
+   "name": {
+    "local": "Birmingham",
+    "en": "Birmingham"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -1.979,
+    "south": 52.435,
+    "east": -1.817,
+    "north": 52.525
+   },
+   "start": {
+    "name": "New Street",
+    "lon": -1.89945,
+    "lat": 52.47921
+   },
+   "file": "birmingham.json",
+   "tiles": 20,
+   "seats": 1786,
+   "bytes": 2007156,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "bologna",
+   "name": {
+    "local": "Bologna",
+    "en": "Bologna"
+   },
+   "country": "IT",
+   "tz": "Europe/Rome",
+   "box": {
+    "west": 11.286,
+    "south": 44.463,
+    "east": 11.4,
+    "north": 44.527
+   },
+   "start": {
+    "name": "Piazza Cavour",
+    "lon": 11.34414,
+    "lat": 44.49139
+   },
+   "file": "bologna.json",
+   "tiles": 12,
+   "seats": 1924,
+   "bytes": 1310766,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "bonn",
+   "name": {
+    "local": "Bonn",
+    "en": "Bonn"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 7.036,
+    "south": 50.699,
+    "east": 7.164,
+    "north": 50.771
+   },
+   "start": {
+    "name": "Kaiserplatz",
+    "lon": 7.10142,
+    "lat": 50.73271
+   },
+   "file": "bonn.json",
+   "tiles": 16,
+   "seats": 3680,
+   "bytes": 1439628,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "bordeaux",
+   "name": {
+    "local": "Bordeaux",
+    "en": "Bordeaux"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": -0.64,
+    "south": 44.8,
+    "east": -0.52,
+    "north": 44.88
+   },
+   "start": {
+    "name": "Place du Parlement",
+    "lon": -0.57186,
+    "lat": 44.84044
+   },
+   "file": "bordeaux.json",
+   "tiles": 16,
+   "seats": 6841,
+   "bytes": 2196431,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "boston",
+   "name": {
+    "local": "Boston",
+    "en": "Boston"
+   },
+   "country": "US",
+   "tz": "America/New_York",
+   "box": {
+    "west": -71.16,
+    "south": 42.3,
+    "east": -71.03,
+    "north": 42.4
+   },
+   "start": {
+    "name": "Newbury Street",
+    "lon": -71.0711,
+    "lat": 42.35269
+   },
+   "file": "boston.json",
+   "tiles": 16,
+   "seats": 6630,
+   "bytes": 4008211,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "bratislava",
+   "name": {
+    "local": "Bratislava",
+    "en": "Bratislava"
+   },
+   "country": "SK",
+   "tz": "Europe/Bratislava",
+   "box": {
+    "west": 17.04,
+    "south": 48.112,
+    "east": 17.174,
+    "north": 48.184
+   },
+   "start": {
+    "name": "Michalská",
+    "lon": 17.10721,
+    "lat": 48.14566
+   },
+   "file": "bratislava.json",
+   "tiles": 12,
+   "seats": 5756,
+   "bytes": 1729321,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "breda",
+   "name": {
+    "local": "Breda",
+    "en": "Breda"
+   },
+   "country": "NL",
+   "tz": "Europe/Amsterdam",
+   "box": {
+    "west": 4.72,
+    "south": 51.55,
+    "east": 4.84,
+    "north": 51.62
+   },
+   "start": {
+    "name": "Ginnekenstraat",
+    "lon": 4.77631,
+    "lat": 51.58613
+   },
+   "file": "breda.json",
+   "tiles": 16,
+   "seats": 2851,
+   "bytes": 955945,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "bremen",
+   "name": {
+    "local": "Bremen",
+    "en": "Bremen"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 8.725,
+    "south": 53.036,
+    "east": 8.889,
+    "north": 53.118
+   },
+   "start": {
+    "name": "Domsheide",
+    "lon": 8.8085,
+    "lat": 53.0751
+   },
+   "file": "bremen.json",
+   "tiles": 20,
+   "seats": 3260,
+   "bytes": 1396511,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "brighton",
+   "name": {
+    "local": "Brighton",
+    "en": "Brighton"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -0.204,
+    "south": 50.812,
+    "east": -0.076,
+    "north": 50.858
+   },
+   "start": {
+    "name": "Churchill Square",
+    "lon": -0.14484,
+    "lat": 50.8237
+   },
+   "file": "brighton.json",
+   "tiles": 11,
+   "seats": 1201,
+   "bytes": 855755,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "brisbane",
+   "name": {
+    "local": "Brisbane",
+    "en": "Brisbane"
+   },
+   "country": "AU",
+   "tz": "Australia/Brisbane",
+   "box": {
+    "west": 152.969,
+    "south": -27.511,
+    "east": 153.081,
+    "north": -27.429
+   },
+   "start": {
+    "name": "Queen Street Mall",
+    "lon": 153.02362,
+    "lat": -27.47091
+   },
+   "file": "brisbane.json",
+   "tiles": 12,
+   "seats": 4107,
+   "bytes": 2636956,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "bristol",
+   "name": {
+    "local": "Bristol",
+    "en": "Bristol"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -2.669,
+    "south": 51.418,
+    "east": -2.525,
+    "north": 51.49
+   },
+   "start": {
+    "name": "College Green",
+    "lon": -2.59823,
+    "lat": 51.45249
+   },
+   "file": "bristol.json",
+   "tiles": 16,
+   "seats": 2732,
+   "bytes": 1734803,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "brno",
+   "name": {
+    "local": "Brno",
+    "en": "Brno"
+   },
+   "country": "CZ",
+   "tz": "Europe/Prague",
+   "box": {
+    "west": 16.546,
+    "south": 49.163,
+    "east": 16.67,
+    "north": 49.227
+   },
+   "start": {
+    "name": "náměstí Svobody",
+    "lon": 16.60905,
+    "lat": 49.19396
+   },
+   "file": "brno.json",
+   "tiles": 12,
+   "seats": 6902,
+   "bytes": 1686373,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "bruges",
+   "name": {
+    "local": "Brugge",
+    "en": "Bruges"
+   },
+   "country": "BE",
+   "tz": "Europe/Brussels",
+   "box": {
+    "west": 3.182,
+    "south": 51.186,
+    "east": 3.268,
+    "north": 51.232
+   },
+   "start": {
+    "name": "Burg",
+    "lon": 3.22614,
+    "lat": 51.20859
+   },
+   "file": "bruges.json",
+   "tiles": 6,
+   "seats": 1395,
+   "bytes": 498344,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "brussels",
+   "name": {
+    "local": "Bruxelles / Brussel",
+    "en": "Brussels"
+   },
+   "country": "BE",
+   "tz": "Europe/Brussels",
+   "box": {
+    "west": 4.272,
+    "south": 50.806,
+    "east": 4.442,
+    "north": 50.888
+   },
+   "start": {
+    "name": "Place Sainte-Catherine",
+    "lon": 4.35045,
+    "lat": 50.85099
+   },
+   "file": "brussels.json",
+   "tiles": 20,
+   "seats": 8778,
+   "bytes": 3910734,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "budapest",
+   "name": {
+    "local": "Budapest",
+    "en": "Budapest"
+   },
+   "country": "HU",
+   "tz": "Europe/Budapest",
+   "box": {
+    "west": 18.964,
+    "south": 47.453,
+    "east": 19.136,
+    "north": 47.543
+   },
+   "start": {
+    "name": "Váci utca",
+    "lon": 19.05413,
+    "lat": 47.49138
+   },
+   "file": "budapest.json",
+   "tiles": 20,
+   "seats": 11359,
+   "bytes": 2671256,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "calgary",
+   "name": {
+    "local": "Calgary",
+    "en": "Calgary"
+   },
+   "country": "CA",
+   "tz": "America/Edmonton",
+   "box": {
+    "west": -114.18,
+    "south": 50.99,
+    "east": -113.98,
+    "north": 51.09
+   },
+   "start": {
+    "name": "8 Avenue SW",
+    "lon": -114.06779,
+    "lat": 51.0457
+   },
+   "file": "calgary.json",
+   "tiles": 24,
+   "seats": 6084,
+   "bytes": 3212207,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "cambridge",
+   "name": {
+    "local": "Cambridge",
+    "en": "Cambridge"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": 0.069,
+    "south": 52.178,
+    "east": 0.171,
+    "north": 52.232
+   },
+   "start": {
+    "name": "Market Square",
+    "lon": 0.08737,
+    "lat": 52.2183
+   },
+   "file": "cambridge.json",
+   "tiles": 9,
+   "seats": 1495,
+   "bytes": 696243,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "canberra",
+   "name": {
+    "local": "Canberra",
+    "en": "Canberra"
+   },
+   "country": "AU",
+   "tz": "Australia/Sydney",
+   "box": {
+    "west": 149.05,
+    "south": -35.35,
+    "east": 149.2,
+    "north": -35.22
+   },
+   "start": {
+    "name": "City Walk",
+    "lon": 149.13111,
+    "lat": -35.27863
+   },
+   "file": "canberra.json",
+   "tiles": 20,
+   "seats": 4732,
+   "bytes": 2361568,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "cardiff",
+   "name": {
+    "local": "Caerdydd",
+    "en": "Cardiff"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -3.245,
+    "south": 51.448,
+    "east": -3.115,
+    "north": 51.512
+   },
+   "start": {
+    "name": "Queen Street",
+    "lon": -3.17909,
+    "lat": 51.48152
+   },
+   "file": "cardiff.json",
+   "tiles": 14,
+   "seats": 1235,
+   "bytes": 1636653,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "christchurch",
+   "name": {
+    "local": "Ōtautahi",
+    "en": "Christchurch"
+   },
+   "country": "NZ",
+   "tz": "Pacific/Auckland",
+   "box": {
+    "west": 172.579,
+    "south": -43.566,
+    "east": 172.691,
+    "north": -43.494
+   },
+   "start": {
+    "name": "New Regent Street",
+    "lon": 172.63872,
+    "lat": -43.52986
+   },
+   "file": "christchurch.json",
+   "tiles": 9,
+   "seats": 1759,
+   "bytes": 1640045,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "cologne",
+   "name": {
+    "local": "Köln",
+    "en": "Cologne"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 6.86,
+    "south": 50.884,
+    "east": 7.06,
+    "north": 50.992
+   },
+   "start": {
+    "name": "Heumarkt",
+    "lon": 6.96028,
+    "lat": 50.93742
+   },
+   "file": "cologne.json",
+   "tiles": 25,
+   "seats": 6763,
+   "bytes": 2475302,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "copenhagen",
+   "name": {
+    "local": "København",
+    "en": "Copenhagen"
+   },
+   "country": "DK",
+   "tz": "Europe/Copenhagen",
+   "box": {
+    "west": 12.5,
+    "south": 55.63,
+    "east": 12.65,
+    "north": 55.72
+   },
+   "start": {
+    "name": "Nytorv",
+    "lon": 12.57285,
+    "lat": 55.67802
+   },
+   "file": "copenhagen.json",
+   "tiles": 16,
+   "seats": 6764,
+   "bytes": 1703752,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "dijon",
+   "name": {
+    "local": "Dijon",
+    "en": "Dijon"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 4.995,
+    "south": 47.295,
+    "east": 5.087,
+    "north": 47.349
+   },
+   "start": {
+    "name": "Place de la Libération",
+    "lon": 5.04087,
+    "lat": 47.32154
+   },
+   "file": "dijon.json",
+   "tiles": 9,
+   "seats": 1815,
+   "bytes": 997974,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "dortmund",
+   "name": {
+    "local": "Dortmund",
+    "en": "Dortmund"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 7.386,
+    "south": 51.473,
+    "east": 7.544,
+    "north": 51.555
+   },
+   "start": {
+    "name": "Hansaplatz",
+    "lon": 7.46388,
+    "lat": 51.51329
+   },
+   "file": "dortmund.json",
+   "tiles": 16,
+   "seats": 3461,
+   "bytes": 2175847,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "dresden",
+   "name": {
+    "local": "Dresden",
+    "en": "Dresden"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 13.654,
+    "south": 51.009,
+    "east": 13.826,
+    "north": 51.091
+   },
+   "start": {
+    "name": "Altmarkt",
+    "lon": 13.73828,
+    "lat": 51.0503
+   },
+   "file": "dresden.json",
+   "tiles": 20,
+   "seats": 6567,
+   "bytes": 2432337,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "dublin",
+   "name": {
+    "local": "Baile Átha Cliath",
+    "en": "Dublin"
+   },
+   "country": "IE",
+   "tz": "Europe/Dublin",
+   "box": {
+    "west": -6.33,
+    "south": 53.31,
+    "east": -6.2,
+    "north": 53.37
+   },
+   "start": {
+    "name": "Saint Stephen's Green",
+    "lon": -6.26075,
+    "lat": 53.33988
+   },
+   "file": "dublin.json",
+   "tiles": 12,
+   "seats": 1827,
+   "bytes": 1592966,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "dundee",
+   "name": {
+    "local": "Dundee",
+    "en": "Dundee"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -3.06,
+    "south": 56.43,
+    "east": -2.88,
+    "north": 56.5
+   },
+   "start": {
+    "name": "City Square",
+    "lon": -2.96884,
+    "lat": 56.46025
+   },
+   "file": "dundee.json",
+   "tiles": 20,
+   "seats": 1765,
+   "bytes": 820355,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "dusseldorf",
+   "name": {
+    "local": "Düsseldorf",
+    "en": "Düsseldorf"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 6.696,
+    "south": 51.18,
+    "east": 6.854,
+    "north": 51.27
+   },
+   "start": {
+    "name": "Schadowstraße",
+    "lon": 6.7834,
+    "lat": 51.22658
+   },
+   "file": "dusseldorf.json",
+   "tiles": 16,
+   "seats": 4716,
+   "bytes": 1817290,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "edinburgh",
+   "name": {
+    "local": "Edinburgh",
+    "en": "Edinburgh"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -3.3,
+    "south": 55.92,
+    "east": -3.1,
+    "north": 55.99
+   },
+   "start": {
+    "name": "Princes Street",
+    "lon": -3.20583,
+    "lat": 55.95046
+   },
+   "file": "edinburgh.json",
+   "tiles": 23,
+   "seats": 3139,
+   "bytes": 1934297,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "edmonton",
+   "name": {
+    "local": "Edmonton",
+    "en": "Edmonton"
+   },
+   "country": "CA",
+   "tz": "America/Edmonton",
+   "box": {
+    "west": -113.6,
+    "south": 53.5,
+    "east": -113.4,
+    "north": 53.6
+   },
+   "start": {
+    "name": "Whyte Avenue",
+    "lon": -113.49484,
+    "lat": 53.51841
+   },
+   "file": "edmonton.json",
+   "tiles": 30,
+   "seats": 6192,
+   "bytes": 2787166,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "eindhoven",
+   "name": {
+    "local": "Eindhoven",
+    "en": "Eindhoven"
+   },
+   "country": "NL",
+   "tz": "Europe/Amsterdam",
+   "box": {
+    "west": 5.4,
+    "south": 51.4,
+    "east": 5.55,
+    "north": 51.48
+   },
+   "start": {
+    "name": "Markt",
+    "lon": 5.47895,
+    "lat": 51.43895
+   },
+   "file": "eindhoven.json",
+   "tiles": 15,
+   "seats": 4362,
+   "bytes": 1420699,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "essen",
+   "name": {
+    "local": "Essen",
+    "en": "Essen"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 6.94,
+    "south": 51.414,
+    "east": 7.084,
+    "north": 51.496
+   },
+   "start": {
+    "name": "Markt",
+    "lon": 7.01152,
+    "lat": 51.45693
+   },
+   "file": "essen.json",
+   "tiles": 20,
+   "seats": 4451,
+   "bytes": 2376371,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "florence",
+   "name": {
+    "local": "Firenze",
+    "en": "Florence"
+   },
+   "country": "IT",
+   "tz": "Europe/Rome",
+   "box": {
+    "west": 11.199,
+    "south": 43.738,
+    "east": 11.311,
+    "north": 43.802
+   },
+   "start": {
+    "name": "Piazza del Duomo",
+    "lon": 11.25534,
+    "lat": 43.77289
+   },
+   "file": "florence.json",
+   "tiles": 12,
+   "seats": 1465,
+   "bytes": 1517818,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "frankfurt",
+   "name": {
+    "local": "Frankfurt am Main",
+    "en": "Frankfurt"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 8.596,
+    "south": 50.07,
+    "east": 8.764,
+    "north": 50.16
+   },
+   "start": {
+    "name": "Berger Straße",
+    "lon": 8.69144,
+    "lat": 50.11832
+   },
+   "file": "frankfurt.json",
+   "tiles": 20,
+   "seats": 6140,
+   "bytes": 2149736,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "freiburg",
+   "name": {
+    "local": "Freiburg im Breisgau",
+    "en": "Freiburg"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 7.796,
+    "south": 47.963,
+    "east": 7.904,
+    "north": 48.027
+   },
+   "start": {
+    "name": "Münsterplatz",
+    "lon": 7.85167,
+    "lat": 47.99565
+   },
+   "file": "freiburg.json",
+   "tiles": 9,
+   "seats": 2040,
+   "bytes": 969956,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "galway",
+   "name": {
+    "local": "Gaillimh",
+    "en": "Galway"
+   },
+   "country": "IE",
+   "tz": "Europe/Dublin",
+   "box": {
+    "west": -9.1,
+    "south": 53.249,
+    "east": -9.01,
+    "north": 53.295
+   },
+   "start": {
+    "name": "Eglinton Street",
+    "lon": -9.05131,
+    "lat": 53.274
+   },
+   "file": "galway.json",
+   "tiles": 7,
+   "seats": 347,
+   "bytes": 466889,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "gdansk",
+   "name": {
+    "local": "Gdańsk",
+    "en": "Gdańsk"
+   },
+   "country": "PL",
+   "tz": "Europe/Warsaw",
+   "box": {
+    "west": 18.571,
+    "south": 54.329,
+    "east": 18.709,
+    "north": 54.411
+   },
+   "start": {
+    "name": "Długie Pobrzeże",
+    "lon": 18.65701,
+    "lat": 54.34988
+   },
+   "file": "gdansk.json",
+   "tiles": 16,
+   "seats": 7619,
+   "bytes": 2440564,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "geneva",
+   "name": {
+    "local": "Genève",
+    "en": "Geneva"
+   },
+   "country": "CH",
+   "tz": "Europe/Zurich",
+   "box": {
+    "west": 6.093,
+    "south": 46.178,
+    "east": 6.197,
+    "north": 46.232
+   },
+   "start": {
+    "name": "Rue du Rhône",
+    "lon": 6.14997,
+    "lat": 46.20363
+   },
+   "file": "geneva.json",
+   "tiles": 12,
+   "seats": 3697,
+   "bytes": 1728501,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "genoa",
+   "name": {
+    "local": "Genova",
+    "en": "Genoa"
+   },
+   "country": "IT",
+   "tz": "Europe/Rome",
+   "box": {
+    "west": 8.873,
+    "south": 44.387,
+    "east": 8.987,
+    "north": 44.433
+   },
+   "start": {
+    "name": "Porto Antico",
+    "lon": 8.92763,
+    "lat": 44.40935
+   },
+   "file": "genoa.json",
+   "tiles": 7,
+   "seats": 1717,
+   "bytes": 1036936,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "ghent",
+   "name": {
+    "local": "Gent",
+    "en": "Ghent"
+   },
+   "country": "BE",
+   "tz": "Europe/Brussels",
+   "box": {
+    "west": 3.665,
+    "south": 51.022,
+    "east": 3.779,
+    "north": 51.086
+   },
+   "start": {
+    "name": "Sint-Baafsplein",
+    "lon": 3.72452,
+    "lat": 51.05355
+   },
+   "file": "ghent.json",
+   "tiles": 9,
+   "seats": 2488,
+   "bytes": 925329,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "glasgow",
+   "name": {
+    "local": "Glasgow",
+    "en": "Glasgow"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -4.346,
+    "south": 55.826,
+    "east": -4.17,
+    "north": 55.898
+   },
+   "start": {
+    "name": "Sauchiehall Street",
+    "lon": -4.25414,
+    "lat": 55.86433
+   },
+   "file": "glasgow.json",
+   "tiles": 15,
+   "seats": 1861,
+   "bytes": 1493641,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "gothenburg",
+   "name": {
+    "local": "Göteborg",
+    "en": "Gothenburg"
+   },
+   "country": "SE",
+   "tz": "Europe/Stockholm",
+   "box": {
+    "west": 11.886,
+    "south": 57.676,
+    "east": 12.054,
+    "north": 57.74
+   },
+   "start": {
+    "name": "Kungsportsavenyen",
+    "lon": 11.97077,
+    "lat": 57.70338
+   },
+   "file": "gothenburg.json",
+   "tiles": 20,
+   "seats": 4933,
+   "bytes": 2671293,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "granada",
+   "name": {
+    "local": "Granada",
+    "en": "Granada"
+   },
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "box": {
+    "west": -3.638,
+    "south": 37.15,
+    "east": -3.56,
+    "north": 37.204
+   },
+   "start": {
+    "name": "Plaza de Bib-Rambla",
+    "lon": -3.59978,
+    "lat": 37.17469
+   },
+   "file": "granada.json",
+   "tiles": 6,
+   "seats": 1995,
+   "bytes": 1377638,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "graz",
+   "name": {
+    "local": "Graz",
+    "en": "Graz"
+   },
+   "country": "AT",
+   "tz": "Europe/Vienna",
+   "box": {
+    "west": 15.387,
+    "south": 47.034,
+    "east": 15.493,
+    "north": 47.106
+   },
+   "start": {
+    "name": "Stadtpark",
+    "lon": 15.44413,
+    "lat": 47.07392
+   },
+   "file": "graz.json",
+   "tiles": 12,
+   "seats": 3879,
+   "bytes": 1648878,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "grenoble",
+   "name": {
+    "local": "Grenoble",
+    "en": "Grenoble"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 5.68,
+    "south": 45.161,
+    "east": 5.77,
+    "north": 45.215
+   },
+   "start": {
+    "name": "Place Grenette",
+    "lon": 5.72809,
+    "lat": 45.1914
+   },
+   "file": "grenoble.json",
+   "tiles": 9,
+   "seats": 6093,
+   "bytes": 1729777,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "groningen",
+   "name": {
+    "local": "Groningen",
+    "en": "Groningen"
+   },
+   "country": "NL",
+   "tz": "Europe/Amsterdam",
+   "box": {
+    "west": 6.5,
+    "south": 53.18,
+    "east": 6.64,
+    "north": 53.26
+   },
+   "start": {
+    "name": "Grote Markt",
+    "lon": 6.56669,
+    "lat": 53.21791
+   },
+   "file": "groningen.json",
+   "tiles": 20,
+   "seats": 2390,
+   "bytes": 882932,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "hamburg",
+   "name": {
+    "local": "Hamburg",
+    "en": "Hamburg"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 9.9,
+    "south": 53.52,
+    "east": 10.1,
+    "north": 53.62
+   },
+   "start": {
+    "name": "Rathausmarkt",
+    "lon": 9.99363,
+    "lat": 53.55108
+   },
+   "file": "hamburg.json",
+   "tiles": 25,
+   "seats": 9381,
+   "bytes": 3200735,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "hanover",
+   "name": {
+    "local": "Hannover",
+    "en": "Hanover"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 9.654,
+    "south": 52.334,
+    "east": 9.816,
+    "north": 52.416
+   },
+   "start": {
+    "name": "Limmerstraße",
+    "lon": 9.71403,
+    "lat": 52.37137
+   },
+   "file": "hanover.json",
+   "tiles": 20,
+   "seats": 5110,
+   "bytes": 1978366,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "heidelberg",
+   "name": {
+    "local": "Heidelberg",
+    "en": "Heidelberg"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 8.642,
+    "south": 49.378,
+    "east": 8.738,
+    "north": 49.432
+   },
+   "start": {
+    "name": "Marktplatz",
+    "lon": 8.70965,
+    "lat": 49.41228
+   },
+   "file": "heidelberg.json",
+   "tiles": 9,
+   "seats": 3068,
+   "bytes": 873030,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "helsinki",
+   "name": {
+    "local": "Helsinki",
+    "en": "Helsinki"
+   },
+   "country": "FI",
+   "tz": "Europe/Helsinki",
+   "box": {
+    "west": 24.82,
+    "south": 60.13,
+    "east": 25.08,
+    "north": 60.27
+   },
+   "start": {
+    "name": "Kauppatori",
+    "lon": 24.9516,
+    "lat": 60.16721
+   },
+   "file": "helsinki.json",
+   "tiles": 49,
+   "seats": 12603,
+   "bytes": 5569169,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "innsbruck",
+   "name": {
+    "local": "Innsbruck",
+    "en": "Innsbruck"
+   },
+   "country": "AT",
+   "tz": "Europe/Vienna",
+   "box": {
+    "west": 11.349,
+    "south": 47.242,
+    "east": 11.441,
+    "north": 47.288
+   },
+   "start": {
+    "name": "Maria-Theresien-Straße",
+    "lon": 11.39411,
+    "lat": 47.26582
+   },
+   "file": "innsbruck.json",
+   "tiles": 9,
+   "seats": 3315,
+   "bytes": 933025,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "karlsruhe",
+   "name": {
+    "local": "Karlsruhe",
+    "en": "Karlsruhe"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 8.342,
+    "south": 48.975,
+    "east": 8.466,
+    "north": 49.039
+   },
+   "start": {
+    "name": "Kaiserstraße",
+    "lon": 8.40122,
+    "lat": 49.00972
+   },
+   "file": "karlsruhe.json",
+   "tiles": 16,
+   "seats": 3763,
+   "bytes": 1522728,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "krakow",
+   "name": {
+    "local": "Kraków",
+    "en": "Kraków"
+   },
+   "country": "PL",
+   "tz": "Europe/Warsaw",
+   "box": {
+    "west": 19.863,
+    "south": 50.021,
+    "east": 20.017,
+    "north": 50.103
+   },
+   "start": {
+    "name": "Rynek Główny",
+    "lon": 19.93798,
+    "lat": 50.06232
+   },
+   "file": "krakow.json",
+   "tiles": 20,
+   "seats": 12059,
+   "bytes": 3867932,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "kyoto",
+   "name": {
+    "local": "京都",
+    "en": "Kyoto"
+   },
+   "country": "JP",
+   "tz": "Asia/Tokyo",
+   "box": {
+    "west": 135.711,
+    "south": 34.969,
+    "east": 135.809,
+    "north": 35.051
+   },
+   "start": {
+    "name": "円山公園",
+    "latin": "Maruyama Park",
+    "lon": 135.7808,
+    "lat": 35.00384
+   },
+   "file": "kyoto.json",
+   "tiles": 9,
+   "seats": 2544,
+   "bytes": 1835002,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "lausanne",
+   "name": {
+    "local": "Lausanne",
+    "en": "Lausanne"
+   },
+   "country": "CH",
+   "tz": "Europe/Zurich",
+   "box": {
+    "west": 6.587,
+    "south": 46.497,
+    "east": 6.679,
+    "north": 46.543
+   },
+   "start": {
+    "name": "Avenue du Théâtre",
+    "lon": 6.63443,
+    "lat": 46.51932
+   },
+   "file": "lausanne.json",
+   "tiles": 6,
+   "seats": 2773,
+   "bytes": 1121263,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "leeds",
+   "name": {
+    "local": "Leeds",
+    "en": "Leeds"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -1.595,
+    "south": 53.777,
+    "east": -1.503,
+    "north": 53.823
+   },
+   "start": {
+    "name": "Briggate",
+    "lon": -1.5421,
+    "lat": 53.79847
+   },
+   "file": "leeds.json",
+   "tiles": 6,
+   "seats": 752,
+   "bytes": 974867,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "leipzig",
+   "name": {
+    "local": "Leipzig",
+    "en": "Leipzig"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 12.296,
+    "south": 51.299,
+    "east": 12.454,
+    "north": 51.381
+   },
+   "start": {
+    "name": "Thomaskirchhof",
+    "lon": 12.37333,
+    "lat": 51.33973
+   },
+   "file": "leipzig.json",
+   "tiles": 20,
+   "seats": 5134,
+   "bytes": 2004052,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "leuven",
+   "name": {
+    "local": "Leuven",
+    "en": "Leuven"
+   },
+   "country": "BE",
+   "tz": "Europe/Brussels",
+   "box": {
+    "west": 4.658,
+    "south": 50.856,
+    "east": 4.744,
+    "north": 50.902
+   },
+   "start": {
+    "name": "Grote Markt",
+    "lon": 4.70214,
+    "lat": 50.87927
+   },
+   "file": "leuven.json",
+   "tiles": 6,
+   "seats": 1876,
+   "bytes": 613678,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "lille",
+   "name": {
+    "local": "Lille",
+    "en": "Lille"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 2.999,
+    "south": 50.597,
+    "east": 3.127,
+    "north": 50.669
+   },
+   "start": {
+    "name": "Place Simon Vollant",
+    "lon": 3.06869,
+    "lat": 50.63012
+   },
+   "file": "lille.json",
+   "tiles": 16,
+   "seats": 5063,
+   "bytes": 1956097,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "linz",
+   "name": {
+    "local": "Linz",
+    "en": "Linz"
+   },
+   "country": "AT",
+   "tz": "Europe/Vienna",
+   "box": {
+    "west": 14.236,
+    "south": 48.273,
+    "east": 14.344,
+    "north": 48.337
+   },
+   "start": {
+    "name": "Landstraße",
+    "lon": 14.29061,
+    "lat": 48.3009
+   },
+   "file": "linz.json",
+   "tiles": 12,
+   "seats": 2032,
+   "bytes": 1381240,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "lisbon",
+   "name": {
+    "local": "Lisboa",
+    "en": "Lisbon"
+   },
+   "country": "PT",
+   "tz": "Europe/Lisbon",
+   "box": {
+    "west": -9.208,
+    "south": 38.689,
+    "east": -9.092,
+    "north": 38.761
+   },
+   "start": {
+    "name": "Avenida da Liberdade",
+    "lon": -9.14671,
+    "lat": 38.72208
+   },
+   "file": "lisbon.json",
+   "tiles": 11,
+   "seats": 4323,
+   "bytes": 2231715,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "liverpool",
+   "name": {
+    "local": "Liverpool",
+    "en": "Liverpool"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -3.055,
+    "south": 53.364,
+    "east": -2.905,
+    "north": 53.446
+   },
+   "start": {
+    "name": "Bold Street",
+    "lon": -2.97583,
+    "lat": 53.4019
+   },
+   "file": "liverpool.json",
+   "tiles": 16,
+   "seats": 1203,
+   "bytes": 1414013,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "ljubljana",
+   "name": {
+    "local": "Ljubljana",
+    "en": "Ljubljana"
+   },
+   "country": "SI",
+   "tz": "Europe/Ljubljana",
+   "box": {
+    "west": 14.454,
+    "south": 46.019,
+    "east": 14.558,
+    "north": 46.083
+   },
+   "start": {
+    "name": "Prešernov trg",
+    "lon": 14.50634,
+    "lat": 46.05158
+   },
+   "file": "ljubljana.json",
+   "tiles": 12,
+   "seats": 3135,
+   "bytes": 1495028,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "lodz",
+   "name": {
+    "local": "Łódź",
+    "en": "Łódź"
+   },
+   "country": "PL",
+   "tz": "Europe/Warsaw",
+   "box": {
+    "west": 19.383,
+    "south": 51.719,
+    "east": 19.529,
+    "north": 51.801
+   },
+   "start": {
+    "name": "Plac Wolności",
+    "lon": 19.45449,
+    "lat": 51.77677
+   },
+   "file": "lodz.json",
+   "tiles": 16,
+   "seats": 6712,
+   "bytes": 2705964,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "london",
+   "name": {
+    "local": "London",
+    "en": "London"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -0.25,
+    "south": 51.44,
+    "east": 0,
+    "north": 51.57
+   },
+   "start": {
+    "name": "Russell Square",
+    "lon": -0.12634,
+    "lat": 51.52057
+   },
+   "file": "london.json",
+   "tiles": 42,
+   "seats": 18473,
+   "bytes": 9167931,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "lubeck",
+   "name": {
+    "local": "Lübeck",
+    "en": "Lübeck"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 10.634,
+    "south": 53.834,
+    "east": 10.74,
+    "north": 53.898
+   },
+   "start": {
+    "name": "Mühlenstraße",
+    "lon": 10.68535,
+    "lat": 53.86455
+   },
+   "file": "lubeck.json",
+   "tiles": 12,
+   "seats": 1428,
+   "bytes": 710721,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "lucerne",
+   "name": {
+    "local": "Luzern",
+    "en": "Lucerne"
+   },
+   "country": "CH",
+   "tz": "Europe/Zurich",
+   "box": {
+    "west": 8.268,
+    "south": 47.027,
+    "east": 8.348,
+    "north": 47.073
+   },
+   "start": {
+    "name": "Kapellbrücke",
+    "lon": 8.30665,
+    "lat": 47.05092
+   },
+   "file": "lucerne.json",
+   "tiles": 6,
+   "seats": 1917,
+   "bytes": 1038926,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "luxembourg",
+   "name": {
+    "local": "Lëtzebuerg",
+    "en": "Luxembourg"
+   },
+   "country": "LU",
+   "tz": "Europe/Luxembourg",
+   "box": {
+    "west": 6.081,
+    "south": 49.584,
+    "east": 6.179,
+    "north": 49.638
+   },
+   "start": {
+    "name": "Place d'Armes",
+    "lon": 6.12966,
+    "lat": 49.61109
+   },
+   "file": "luxembourg.json",
+   "tiles": 6,
+   "seats": 2005,
+   "bytes": 627825,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "lyon",
+   "name": {
+    "local": "Lyon",
+    "en": "Lyon"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 4.77,
+    "south": 45.72,
+    "east": 4.92,
+    "north": 45.8
+   },
+   "start": {
+    "name": "Place des Terreaux",
+    "lon": 4.83284,
+    "lat": 45.76715
+   },
+   "file": "lyon.json",
+   "tiles": 16,
+   "seats": 10801,
+   "bytes": 3200331,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "madison",
+   "name": {
+    "local": "Madison",
+    "en": "Madison"
+   },
+   "country": "US",
+   "tz": "America/Chicago",
+   "box": {
+    "west": -89.455,
+    "south": 43.048,
+    "east": -89.345,
+    "north": 43.102
+   },
+   "start": {
+    "name": "Capitol Square",
+    "lon": -89.38384,
+    "lat": 43.07493
+   },
+   "file": "madison.json",
+   "tiles": 9,
+   "seats": 930,
+   "bytes": 1082389,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "madrid",
+   "name": {
+    "local": "Madrid",
+    "en": "Madrid"
+   },
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "box": {
+    "west": -3.8,
+    "south": 40.35,
+    "east": -3.6,
+    "north": 40.5
+   },
+   "start": {
+    "name": "Plaza de España",
+    "lon": -3.71439,
+    "lat": 40.42268
+   },
+   "file": "madrid.json",
+   "tiles": 30,
+   "seats": 75638,
+   "bytes": 7492068,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "malaga",
+   "name": {
+    "local": "Málaga",
+    "en": "Málaga"
+   },
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "box": {
+    "west": -4.47,
+    "south": 36.697,
+    "east": -4.37,
+    "north": 36.743
+   },
+   "start": {
+    "name": "Plaza de la Marina",
+    "lon": -4.42,
+    "lat": 36.71861
+   },
+   "file": "malaga.json",
+   "tiles": 8,
+   "seats": 3282,
+   "bytes": 1220207,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "malmo",
+   "name": {
+    "local": "Malmö",
+    "en": "Malmö"
+   },
+   "country": "SE",
+   "tz": "Europe/Stockholm",
+   "box": {
+    "west": 12.928,
+    "south": 55.568,
+    "east": 13.072,
+    "north": 55.622
+   },
+   "start": {
+    "name": "Gustav Adolfs torg",
+    "lon": 12.99979,
+    "lat": 55.6021
+   },
+   "file": "malmo.json",
+   "tiles": 12,
+   "seats": 2046,
+   "bytes": 1069508,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "manchester",
+   "name": {
+    "local": "Manchester",
+    "en": "Manchester"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -2.298,
+    "south": 53.453,
+    "east": -2.192,
+    "north": 53.507
+   },
+   "start": {
+    "name": "Albert Square",
+    "lon": -2.24517,
+    "lat": 53.48017
+   },
+   "file": "manchester.json",
+   "tiles": 12,
+   "seats": 1581,
+   "bytes": 2275208,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "marseille",
+   "name": {
+    "local": "Marseille",
+    "en": "Marseille"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 5.312,
+    "south": 43.255,
+    "east": 5.448,
+    "north": 43.337
+   },
+   "start": {
+    "name": "Rue Paradis",
+    "lon": 5.37667,
+    "lat": 43.29369
+   },
+   "file": "marseille.json",
+   "tiles": 15,
+   "seats": 3144,
+   "bytes": 1517665,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "melbourne",
+   "name": {
+    "local": "Melbourne",
+    "en": "Melbourne"
+   },
+   "country": "AU",
+   "tz": "Australia/Melbourne",
+   "box": {
+    "west": 144.88,
+    "south": -37.88,
+    "east": 145.05,
+    "north": -37.77
+   },
+   "start": {
+    "name": "Queen Victoria Market",
+    "lon": 144.95789,
+    "lat": -37.80779
+   },
+   "file": "melbourne.json",
+   "tiles": 20,
+   "seats": 8083,
+   "bytes": 4180705,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "milan",
+   "name": {
+    "local": "Milano",
+    "en": "Milan"
+   },
+   "country": "IT",
+   "tz": "Europe/Rome",
+   "box": {
+    "west": 9.09,
+    "south": 45.41,
+    "east": 9.28,
+    "north": 45.52
+   },
+   "start": {
+    "name": "Piazza della Scala",
+    "lon": 9.19012,
+    "lat": 45.46654
+   },
+   "file": "milan.json",
+   "tiles": 24,
+   "seats": 29550,
+   "bytes": 4790776,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "minneapolis",
+   "name": {
+    "local": "Minneapolis",
+    "en": "Minneapolis"
+   },
+   "country": "US",
+   "tz": "America/Chicago",
+   "box": {
+    "west": -93.316,
+    "south": 44.938,
+    "east": -93.214,
+    "north": 45.002
+   },
+   "start": {
+    "name": "Loring Park",
+    "lon": -93.28478,
+    "lat": 44.97023
+   },
+   "file": "minneapolis.json",
+   "tiles": 9,
+   "seats": 2165,
+   "bytes": 1795292,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "montpellier",
+   "name": {
+    "local": "Montpellier",
+    "en": "Montpellier"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 3.827,
+    "south": 43.578,
+    "east": 3.927,
+    "north": 43.642
+   },
+   "start": {
+    "name": "Esplanade Charles de Gaulle",
+    "lon": 3.88057,
+    "lat": 43.60953
+   },
+   "file": "montpellier.json",
+   "tiles": 9,
+   "seats": 1972,
+   "bytes": 1303645,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "montreal",
+   "name": {
+    "local": "Montréal",
+    "en": "Montreal"
+   },
+   "country": "CA",
+   "tz": "America/Toronto",
+   "box": {
+    "west": -73.68,
+    "south": 45.45,
+    "east": -73.5,
+    "north": 45.58
+   },
+   "start": {
+    "name": "Parc La Fontaine",
+    "lon": -73.56914,
+    "lat": 45.52624
+   },
+   "file": "montreal.json",
+   "tiles": 25,
+   "seats": 14481,
+   "bytes": 5439863,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "munich",
+   "name": {
+    "local": "München",
+    "en": "Munich"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 11.48,
+    "south": 48.1,
+    "east": 11.65,
+    "north": 48.19
+   },
+   "start": {
+    "name": "Marienplatz",
+    "lon": 11.57709,
+    "lat": 48.1365
+   },
+   "file": "munich.json",
+   "tiles": 20,
+   "seats": 14823,
+   "bytes": 3814275,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "munster",
+   "name": {
+    "local": "Münster",
+    "en": "Münster"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 7.568,
+    "south": 51.93,
+    "east": 7.684,
+    "north": 51.994
+   },
+   "start": {
+    "name": "Ludgeriplatz",
+    "lon": 7.62648,
+    "lat": 51.95654
+   },
+   "file": "munster.json",
+   "tiles": 9,
+   "seats": 2061,
+   "bytes": 860467,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "nantes",
+   "name": {
+    "local": "Nantes",
+    "en": "Nantes"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": -1.613,
+    "south": 47.182,
+    "east": -1.493,
+    "north": 47.254
+   },
+   "start": {
+    "name": "Place du Commerce",
+    "lon": -1.55737,
+    "lat": 47.21339
+   },
+   "file": "nantes.json",
+   "tiles": 16,
+   "seats": 5909,
+   "bytes": 2600464,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "newyork",
+   "name": {
+    "local": "New York",
+    "en": "New York"
+   },
+   "country": "US",
+   "tz": "America/New_York",
+   "box": {
+    "west": -74.03,
+    "south": 40.66,
+    "east": -73.89,
+    "north": 40.84
+   },
+   "start": {
+    "name": "Union Square",
+    "lon": -73.99035,
+    "lat": 40.73462
+   },
+   "file": "newyork.json",
+   "tiles": 22,
+   "seats": 16425,
+   "bytes": 5384112,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "newcastle",
+   "name": {
+    "local": "Newcastle upon Tyne",
+    "en": "Newcastle"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -1.69,
+    "south": 54.939,
+    "east": -1.534,
+    "north": 55.011
+   },
+   "start": {
+    "name": "Grainger Street",
+    "lon": -1.61455,
+    "lat": 54.97204
+   },
+   "file": "newcastle.json",
+   "tiles": 20,
+   "seats": 1733,
+   "bytes": 1721855,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "nice",
+   "name": {
+    "local": "Nice",
+    "en": "Nice"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 7.215,
+    "south": 43.677,
+    "east": 7.315,
+    "north": 43.723
+   },
+   "start": {
+    "name": "Avenue Jean Médecin",
+    "lon": 7.26811,
+    "lat": 43.70065
+   },
+   "file": "nice.json",
+   "tiles": 6,
+   "seats": 1426,
+   "bytes": 673264,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "norwich",
+   "name": {
+    "local": "Norwich",
+    "en": "Norwich"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": 1.245,
+    "south": 52.603,
+    "east": 1.349,
+    "north": 52.657
+   },
+   "start": {
+    "name": "Elm Hill",
+    "lon": 1.29671,
+    "lat": 52.63091
+   },
+   "file": "norwich.json",
+   "tiles": 9,
+   "seats": 746,
+   "bytes": 885558,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "nottingham",
+   "name": {
+    "local": "Nottingham",
+    "en": "Nottingham"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -1.217,
+    "south": 52.919,
+    "east": -1.083,
+    "north": 52.991
+   },
+   "start": {
+    "name": "Old Market Square",
+    "lon": -1.14986,
+    "lat": 52.9531
+   },
+   "file": "nottingham.json",
+   "tiles": 16,
+   "seats": 1759,
+   "bytes": 1742162,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "nuremberg",
+   "name": {
+    "local": "Nürnberg",
+    "en": "Nuremberg"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 11.001,
+    "south": 49.411,
+    "east": 11.153,
+    "north": 49.493
+   },
+   "start": {
+    "name": "Königstraße",
+    "lon": 11.07937,
+    "lat": 49.44933
+   },
+   "file": "nuremberg.json",
+   "tiles": 12,
+   "seats": 3789,
+   "bytes": 1271813,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "odense",
+   "name": {
+    "local": "Odense",
+    "en": "Odense"
+   },
+   "country": "DK",
+   "tz": "Europe/Copenhagen",
+   "box": {
+    "west": 10.333,
+    "south": 55.37,
+    "east": 10.443,
+    "north": 55.424
+   },
+   "start": {
+    "name": "Flakhaven",
+    "lon": 10.3878,
+    "lat": 55.39618
+   },
+   "file": "odense.json",
+   "tiles": 9,
+   "seats": 1018,
+   "bytes": 747905,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "oslo",
+   "name": {
+    "local": "Oslo",
+    "en": "Oslo"
+   },
+   "country": "NO",
+   "tz": "Europe/Oslo",
+   "box": {
+    "west": 10.68,
+    "south": 59.89,
+    "east": 10.82,
+    "north": 59.95
+   },
+   "start": {
+    "name": "Karl Johans gate",
+    "lon": 10.73882,
+    "lat": 59.91381
+   },
+   "file": "oslo.json",
+   "tiles": 12,
+   "seats": 4972,
+   "bytes": 2043032,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "ottawa",
+   "name": {
+    "local": "Ottawa",
+    "en": "Ottawa"
+   },
+   "country": "CA",
+   "tz": "America/Toronto",
+   "box": {
+    "west": -75.759,
+    "south": 45.379,
+    "east": -75.631,
+    "north": 45.451
+   },
+   "start": {
+    "name": "Sparks Street",
+    "lon": -75.69859,
+    "lat": 45.42233
+   },
+   "file": "ottawa.json",
+   "tiles": 8,
+   "seats": 4660,
+   "bytes": 1459119,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "oxford",
+   "name": {
+    "local": "Oxford",
+    "en": "Oxford"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -1.3,
+    "south": 51.72,
+    "east": -1.2,
+    "north": 51.79
+   },
+   "start": {
+    "name": "Covered Market",
+    "lon": -1.25693,
+    "lat": 51.75306
+   },
+   "file": "oxford.json",
+   "tiles": 12,
+   "seats": 1188,
+   "bytes": 740988,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "palma",
+   "name": {
+    "local": "Palma",
+    "en": "Palma"
+   },
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "box": {
+    "west": 2.603,
+    "south": 39.543,
+    "east": 2.697,
+    "north": 39.597
+   },
+   "start": {
+    "name": "Plaça de Cort",
+    "lon": 2.65041,
+    "lat": 39.56967
+   },
+   "file": "palma.json",
+   "tiles": 6,
+   "seats": 772,
+   "bytes": 582719,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "paris",
+   "name": {
+    "local": "Paris",
+    "en": "Paris"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 2.22,
+    "south": 48.81,
+    "east": 2.47,
+    "north": 48.91
+   },
+   "start": {
+    "name": "Place de la République",
+    "lon": 2.36236,
+    "lat": 48.86795
+   },
+   "file": "paris.json",
+   "tiles": 28,
+   "seats": 24778,
+   "bytes": 8150680,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "perth",
+   "name": {
+    "local": "Perth",
+    "en": "Perth"
+   },
+   "country": "AU",
+   "tz": "Australia/Perth",
+   "box": {
+    "west": 115.802,
+    "south": -31.982,
+    "east": 115.918,
+    "north": -31.918
+   },
+   "start": {
+    "name": "Murray Street Mall",
+    "lon": 115.85751,
+    "lat": -31.95246
+   },
+   "file": "perth.json",
+   "tiles": 6,
+   "seats": 1670,
+   "bytes": 1089982,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "portland",
+   "name": {
+    "local": "Portland",
+    "en": "Portland"
+   },
+   "country": "US",
+   "tz": "America/Los_Angeles",
+   "box": {
+    "west": -122.721,
+    "south": 45.479,
+    "east": -122.579,
+    "north": 45.561
+   },
+   "start": {
+    "name": "Jamison Square",
+    "lon": -122.68201,
+    "lat": 45.52906
+   },
+   "file": "portland.json",
+   "tiles": 16,
+   "seats": 2210,
+   "bytes": 1863757,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "porto",
+   "name": {
+    "local": "Porto",
+    "en": "Porto"
+   },
+   "country": "PT",
+   "tz": "Europe/Lisbon",
+   "box": {
+    "west": -8.674,
+    "south": 41.118,
+    "east": -8.566,
+    "north": 41.182
+   },
+   "start": {
+    "name": "Praça de Gomes Teixeira",
+    "lon": -8.61515,
+    "lat": 41.1472
+   },
+   "file": "porto.json",
+   "tiles": 12,
+   "seats": 1952,
+   "bytes": 1890960,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "potsdam",
+   "name": {
+    "local": "Potsdam",
+    "en": "Potsdam"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 13.001,
+    "south": 52.363,
+    "east": 13.119,
+    "north": 52.427
+   },
+   "start": {
+    "name": "Brandenburger Straße",
+    "lon": 13.05368,
+    "lat": 52.4003
+   },
+   "file": "potsdam.json",
+   "tiles": 12,
+   "seats": 2599,
+   "bytes": 879039,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "poznan",
+   "name": {
+    "local": "Poznań",
+    "en": "Poznań"
+   },
+   "country": "PL",
+   "tz": "Europe/Warsaw",
+   "box": {
+    "west": 16.851,
+    "south": 52.372,
+    "east": 16.999,
+    "north": 52.444
+   },
+   "start": {
+    "name": "Plac Adama Mickiewicza",
+    "lon": 16.91698,
+    "lat": 52.40786
+   },
+   "file": "poznan.json",
+   "tiles": 16,
+   "seats": 7734,
+   "bytes": 2463155,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "prague",
+   "name": {
+    "local": "Praha",
+    "en": "Prague"
+   },
+   "country": "CZ",
+   "tz": "Europe/Prague",
+   "box": {
+    "west": 14.36,
+    "south": 50.03,
+    "east": 14.51,
+    "north": 50.12
+   },
+   "start": {
+    "name": "Václavské náměstí",
+    "lon": 14.42336,
+    "lat": 50.08424
+   },
+   "file": "prague.json",
+   "tiles": 20,
+   "seats": 13656,
+   "bytes": 4043379,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "quebec",
+   "name": {
+    "local": "Québec",
+    "en": "Quebec City"
+   },
+   "country": "CA",
+   "tz": "America/Toronto",
+   "box": {
+    "west": -71.286,
+    "south": 46.783,
+    "east": -71.154,
+    "north": 46.847
+   },
+   "start": {
+    "name": "Rue Saint-Jean",
+    "lon": -71.21441,
+    "lat": 46.81254
+   },
+   "file": "quebec.json",
+   "tiles": 12,
+   "seats": 1765,
+   "bytes": 1015719,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "regensburg",
+   "name": {
+    "local": "Regensburg",
+    "en": "Regensburg"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 12.059,
+    "south": 48.988,
+    "east": 12.141,
+    "north": 49.042
+   },
+   "start": {
+    "name": "Neupfarrplatz",
+    "lon": 12.09488,
+    "lat": 49.01835
+   },
+   "file": "regensburg.json",
+   "tiles": 9,
+   "seats": 1686,
+   "bytes": 774937,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "rennes",
+   "name": {
+    "local": "Rennes",
+    "en": "Rennes"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": -1.734,
+    "south": 48.081,
+    "east": -1.626,
+    "north": 48.145
+   },
+   "start": {
+    "name": "Place du Calvaire",
+    "lon": -1.68096,
+    "lat": 48.11092
+   },
+   "file": "rennes.json",
+   "tiles": 9,
+   "seats": 3728,
+   "bytes": 1354797,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "reykjavik",
+   "name": {
+    "local": "Reykjavík",
+    "en": "Reykjavík"
+   },
+   "country": "IS",
+   "tz": "Atlantic/Reykjavik",
+   "box": {
+    "west": -22.013,
+    "south": 64.113,
+    "east": -21.787,
+    "north": 64.167
+   },
+   "start": {
+    "name": "Austurvöllur",
+    "lon": -21.93978,
+    "lat": 64.1472
+   },
+   "file": "reykjavik.json",
+   "tiles": 18,
+   "seats": 1384,
+   "bytes": 952135,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "riga",
+   "name": {
+    "local": "Rīga",
+    "en": "Riga"
+   },
+   "country": "LV",
+   "tz": "Europe/Riga",
+   "box": {
+    "west": 24.014,
+    "south": 56.908,
+    "east": 24.196,
+    "north": 56.99
+   },
+   "start": {
+    "name": "Brīvības piemineklis",
+    "lon": 24.11434,
+    "lat": 56.95245
+   },
+   "file": "riga.json",
+   "tiles": 20,
+   "seats": 5181,
+   "bytes": 2486211,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "rome",
+   "name": {
+    "local": "Roma",
+    "en": "Rome"
+   },
+   "country": "IT",
+   "tz": "Europe/Rome",
+   "box": {
+    "west": 12.406,
+    "south": 41.855,
+    "east": 12.574,
+    "north": 41.945
+   },
+   "start": {
+    "name": "Piazza Navona",
+    "lon": 12.47339,
+    "lat": 41.89912
+   },
+   "file": "rome.json",
+   "tiles": 20,
+   "seats": 3625,
+   "bytes": 4097806,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "rostock",
+   "name": {
+    "local": "Rostock",
+    "en": "Rostock"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 12.03,
+    "south": 54.06,
+    "east": 12.2,
+    "north": 54.17
+   },
+   "start": {
+    "name": "Kröpeliner Straße",
+    "lon": 12.13181,
+    "lat": 54.08843
+   },
+   "file": "rostock.json",
+   "tiles": 25,
+   "seats": 4971,
+   "bytes": 1326013,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "rotterdam",
+   "name": {
+    "local": "Rotterdam",
+    "en": "Rotterdam"
+   },
+   "country": "NL",
+   "tz": "Europe/Amsterdam",
+   "box": {
+    "west": 4.37,
+    "south": 51.87,
+    "east": 4.6,
+    "north": 51.96
+   },
+   "start": {
+    "name": "Binnenrotte",
+    "lon": 4.48485,
+    "lat": 51.92329
+   },
+   "file": "rotterdam.json",
+   "tiles": 24,
+   "seats": 5765,
+   "bytes": 2522147,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "salzburg",
+   "name": {
+    "local": "Salzburg",
+    "en": "Salzburg"
+   },
+   "country": "AT",
+   "tz": "Europe/Vienna",
+   "box": {
+    "west": 12.998,
+    "south": 47.768,
+    "east": 13.092,
+    "north": 47.832
+   },
+   "start": {
+    "name": "Residenzplatz",
+    "lon": 13.04543,
+    "lat": 47.79895
+   },
+   "file": "salzburg.json",
+   "tiles": 9,
+   "seats": 1545,
+   "bytes": 967080,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "sanfrancisco",
+   "name": {
+    "local": "San Francisco",
+    "en": "San Francisco"
+   },
+   "country": "US",
+   "tz": "America/Los_Angeles",
+   "box": {
+    "west": -122.52,
+    "south": 37.71,
+    "east": -122.37,
+    "north": 37.81
+   },
+   "start": {
+    "name": "Ferry Building",
+    "lon": -122.39425,
+    "lat": 37.79551
+   },
+   "file": "sanfrancisco.json",
+   "tiles": 17,
+   "seats": 6274,
+   "bytes": 3009143,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "sansebastian",
+   "name": {
+    "local": "Donostia / San Sebastián",
+    "en": "San Sebastián"
+   },
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "box": {
+    "west": -2.018,
+    "south": 43.3,
+    "east": -1.944,
+    "north": 43.336
+   },
+   "start": {
+    "name": "Boulevard",
+    "lon": -1.9835,
+    "lat": 43.32222
+   },
+   "file": "sansebastian.json",
+   "tiles": 4,
+   "seats": 892,
+   "bytes": 454821,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "seattle",
+   "name": {
+    "local": "Seattle",
+    "en": "Seattle"
+   },
+   "country": "US",
+   "tz": "America/Los_Angeles",
+   "box": {
+    "west": -122.402,
+    "south": 47.565,
+    "east": -122.268,
+    "north": 47.665
+   },
+   "start": {
+    "name": "Pioneer Square",
+    "lon": -122.33136,
+    "lat": 47.60272
+   },
+   "file": "seattle.json",
+   "tiles": 16,
+   "seats": 2877,
+   "bytes": 2908618,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "seville",
+   "name": {
+    "local": "Sevilla",
+    "en": "Seville"
+   },
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "box": {
+    "west": -6.035,
+    "south": 37.353,
+    "east": -5.933,
+    "north": 37.425
+   },
+   "start": {
+    "name": "Plaza del Salvador",
+    "lon": -5.99328,
+    "lat": 37.39038
+   },
+   "file": "seville.json",
+   "tiles": 9,
+   "seats": 2106,
+   "bytes": 1219731,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "sheffield",
+   "name": {
+    "local": "Sheffield",
+    "en": "Sheffield"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -1.545,
+    "south": 53.34,
+    "east": -1.395,
+    "north": 53.422
+   },
+   "start": {
+    "name": "Barker's Pool",
+    "lon": -1.47049,
+    "lat": 53.38081
+   },
+   "file": "sheffield.json",
+   "tiles": 20,
+   "seats": 1947,
+   "bytes": 2206833,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "singapore",
+   "name": {
+    "local": "Singapore",
+    "en": "Singapore"
+   },
+   "country": "SG",
+   "tz": "Asia/Singapore",
+   "box": {
+    "west": 103.786,
+    "south": 1.264,
+    "east": 103.894,
+    "north": 1.336
+   },
+   "start": {
+    "name": "Smith Street",
+    "lon": 103.84506,
+    "lat": 1.2818
+   },
+   "file": "singapore.json",
+   "tiles": 11,
+   "seats": 2343,
+   "bytes": 2843019,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "stockholm",
+   "name": {
+    "local": "Stockholm",
+    "en": "Stockholm"
+   },
+   "country": "SE",
+   "tz": "Europe/Stockholm",
+   "box": {
+    "west": 17.95,
+    "south": 59.29,
+    "east": 18.15,
+    "north": 59.37
+   },
+   "start": {
+    "name": "Drottninggatan",
+    "lon": 18.06167,
+    "lat": 59.33361
+   },
+   "file": "stockholm.json",
+   "tiles": 24,
+   "seats": 6397,
+   "bytes": 2351361,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "strasbourg",
+   "name": {
+    "local": "Strasbourg",
+    "en": "Strasbourg"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 7.696,
+    "south": 48.551,
+    "east": 7.804,
+    "north": 48.615
+   },
+   "start": {
+    "name": "Place Gutenberg",
+    "lon": 7.74854,
+    "lat": 48.58152
+   },
+   "file": "strasbourg.json",
+   "tiles": 9,
+   "seats": 3114,
+   "bytes": 1159671,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "stuttgart",
+   "name": {
+    "local": "Stuttgart",
+    "en": "Stuttgart"
+   },
+   "country": "DE",
+   "tz": "Europe/Berlin",
+   "box": {
+    "west": 9.112,
+    "south": 48.742,
+    "east": 9.248,
+    "north": 48.814
+   },
+   "start": {
+    "name": "Schlossplatz",
+    "lon": 9.17878,
+    "lat": 48.77781
+   },
+   "file": "stuttgart.json",
+   "tiles": 16,
+   "seats": 5854,
+   "bytes": 2102677,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "sydney",
+   "name": {
+    "local": "Sydney",
+    "en": "Sydney"
+   },
+   "country": "AU",
+   "tz": "Australia/Sydney",
+   "box": {
+    "west": 151.14,
+    "south": -33.916,
+    "east": 151.27,
+    "north": -33.834
+   },
+   "start": {
+    "name": "Martin Place",
+    "lon": 151.20884,
+    "lat": -33.86751
+   },
+   "file": "sydney.json",
+   "tiles": 12,
+   "seats": 6825,
+   "bytes": 2348180,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "tallinn",
+   "name": {
+    "local": "Tallinn",
+    "en": "Tallinn"
+   },
+   "country": "EE",
+   "tz": "Europe/Tallinn",
+   "box": {
+    "west": 24.657,
+    "south": 59.405,
+    "east": 24.833,
+    "north": 59.469
+   },
+   "start": {
+    "name": "Raekoja plats",
+    "lon": 24.74604,
+    "lat": 59.43769
+   },
+   "file": "tallinn.json",
+   "tiles": 19,
+   "seats": 6449,
+   "bytes": 1557123,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "tampere",
+   "name": {
+    "local": "Tampere",
+    "en": "Tampere"
+   },
+   "country": "FI",
+   "tz": "Europe/Helsinki",
+   "box": {
+    "west": 23.685,
+    "south": 61.471,
+    "east": 23.835,
+    "north": 61.525
+   },
+   "start": {
+    "name": "Keskustori",
+    "lon": 23.76175,
+    "lat": 61.49732
+   },
+   "file": "tampere.json",
+   "tiles": 20,
+   "seats": 1558,
+   "bytes": 1174808,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "thehague",
+   "name": {
+    "local": "Den Haag",
+    "en": "The Hague"
+   },
+   "country": "NL",
+   "tz": "Europe/Amsterdam",
+   "box": {
+    "west": 4.2,
+    "south": 52.03,
+    "east": 4.37,
+    "north": 52.12
+   },
+   "start": {
+    "name": "Lange Voorhout",
+    "lon": 4.30961,
+    "lat": 52.08145
+   },
+   "file": "thehague.json",
+   "tiles": 17,
+   "seats": 9538,
+   "bytes": 1925581,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "tokyo",
+   "name": {
+    "local": "東京",
+    "en": "Tokyo"
+   },
+   "country": "JP",
+   "tz": "Asia/Tokyo",
+   "box": {
+    "west": 139.707,
+    "south": 35.662,
+    "east": 139.773,
+    "north": 35.708
+   },
+   "start": {
+    "name": "日比谷公園",
+    "latin": "Hibiya Park",
+    "lon": 139.75597,
+    "lat": 35.67364
+   },
+   "file": "tokyo.json",
+   "tiles": 4,
+   "seats": 1424,
+   "bytes": 1568400,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "toronto",
+   "name": {
+    "local": "Toronto",
+    "en": "Toronto"
+   },
+   "country": "CA",
+   "tz": "America/Toronto",
+   "box": {
+    "west": -79.5,
+    "south": 43.62,
+    "east": -79.3,
+    "north": 43.74
+   },
+   "start": {
+    "name": "Queen's Park",
+    "lon": -79.39249,
+    "lat": 43.66607
+   },
+   "file": "toronto.json",
+   "tiles": 30,
+   "seats": 9120,
+   "bytes": 4949161,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "toulouse",
+   "name": {
+    "local": "Toulouse",
+    "en": "Toulouse"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 1.382,
+    "south": 43.568,
+    "east": 1.506,
+    "north": 43.64
+   },
+   "start": {
+    "name": "Place du Capitole",
+    "lon": 1.44405,
+    "lat": 43.60393
+   },
+   "file": "toulouse.json",
+   "tiles": 12,
+   "seats": 5065,
+   "bytes": 2104518,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "tours",
+   "name": {
+    "local": "Tours",
+    "en": "Tours"
+   },
+   "country": "FR",
+   "tz": "Europe/Paris",
+   "box": {
+    "west": 0.63,
+    "south": 47.35,
+    "east": 0.75,
+    "north": 47.43
+   },
+   "start": {
+    "name": "Place Jean Jaurès",
+    "lon": 0.68801,
+    "lat": 47.39011
+   },
+   "file": "tours.json",
+   "tiles": 16,
+   "seats": 4045,
+   "bytes": 1786600,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "trieste",
+   "name": {
+    "local": "Trieste",
+    "en": "Trieste"
+   },
+   "country": "IT",
+   "tz": "Europe/Rome",
+   "box": {
+    "west": 13.73,
+    "south": 45.627,
+    "east": 13.82,
+    "north": 45.673
+   },
+   "start": {
+    "name": "Molo Audace",
+    "lon": 13.7678,
+    "lat": 45.65131
+   },
+   "file": "trieste.json",
+   "tiles": 6,
+   "seats": 514,
+   "bytes": 624909,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "trondheim",
+   "name": {
+    "local": "Trondheim",
+    "en": "Trondheim"
+   },
+   "country": "NO",
+   "tz": "Europe/Oslo",
+   "box": {
+    "west": 10.315,
+    "south": 63.403,
+    "east": 10.475,
+    "north": 63.457
+   },
+   "start": {
+    "name": "Munkegata",
+    "lon": 10.39487,
+    "lat": 63.43089
+   },
+   "file": "trondheim.json",
+   "tiles": 19,
+   "seats": 1833,
+   "bytes": 1096217,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "turin",
+   "name": {
+    "local": "Torino",
+    "en": "Turin"
+   },
+   "country": "IT",
+   "tz": "Europe/Rome",
+   "box": {
+    "west": 7.616,
+    "south": 45.029,
+    "east": 7.744,
+    "north": 45.111
+   },
+   "start": {
+    "name": "Piazza Solferino",
+    "lon": 7.67809,
+    "lat": 45.07011
+   },
+   "file": "turin.json",
+   "tiles": 12,
+   "seats": 3077,
+   "bytes": 1411729,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "turku",
+   "name": {
+    "local": "Turku",
+    "en": "Turku"
+   },
+   "country": "FI",
+   "tz": "Europe/Helsinki",
+   "box": {
+    "west": 22.194,
+    "south": 60.425,
+    "east": 22.34,
+    "north": 60.479
+   },
+   "start": {
+    "name": "Tuomiokirkkotori",
+    "lon": 22.27574,
+    "lat": 60.45148
+   },
+   "file": "turku.json",
+   "tiles": 16,
+   "seats": 1759,
+   "bytes": 1471029,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "utrecht",
+   "name": {
+    "local": "Utrecht",
+    "en": "Utrecht"
+   },
+   "country": "NL",
+   "tz": "Europe/Amsterdam",
+   "box": {
+    "west": 5.05,
+    "south": 52.04,
+    "east": 5.18,
+    "north": 52.13
+   },
+   "start": {
+    "name": "Oudegracht",
+    "lon": 5.11628,
+    "lat": 52.09622
+   },
+   "file": "utrecht.json",
+   "tiles": 16,
+   "seats": 8832,
+   "bytes": 1866198,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "valencia",
+   "name": {
+    "local": "València",
+    "en": "Valencia"
+   },
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "box": {
+    "west": -0.43,
+    "south": 39.43,
+    "east": -0.31,
+    "north": 39.52
+   },
+   "start": {
+    "name": "Plaça de l'Ajuntament",
+    "lon": -0.37704,
+    "lat": 39.47203
+   },
+   "file": "valencia.json",
+   "tiles": 12,
+   "seats": 9166,
+   "bytes": 2296949,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "vancouver",
+   "name": {
+    "local": "Vancouver",
+    "en": "Vancouver"
+   },
+   "country": "CA",
+   "tz": "America/Vancouver",
+   "box": {
+    "west": -123.191,
+    "south": 49.233,
+    "east": -123.039,
+    "north": 49.297
+   },
+   "start": {
+    "name": "Granville Street",
+    "lon": -123.11814,
+    "lat": 49.28249
+   },
+   "file": "vancouver.json",
+   "tiles": 19,
+   "seats": 6179,
+   "bytes": 2954290,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "venice",
+   "name": {
+    "local": "Venezia",
+    "en": "Venice"
+   },
+   "country": "IT",
+   "tz": "Europe/Rome",
+   "box": {
+    "west": 12.213,
+    "south": 45.423,
+    "east": 12.367,
+    "north": 45.487
+   },
+   "start": {
+    "name": "Giardini della Biennale",
+    "lon": 12.35597,
+    "lat": 45.42903
+   },
+   "file": "venice.json",
+   "tiles": 14,
+   "seats": 1280,
+   "bytes": 769866,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "verona",
+   "name": {
+    "local": "Verona",
+    "en": "Verona"
+   },
+   "country": "IT",
+   "tz": "Europe/Rome",
+   "box": {
+    "west": 10.941,
+    "south": 45.408,
+    "east": 11.043,
+    "north": 45.472
+   },
+   "start": {
+    "name": "Piazza dei Signori",
+    "lon": 10.99813,
+    "lat": 45.44332
+   },
+   "file": "verona.json",
+   "tiles": 12,
+   "seats": 1511,
+   "bytes": 820083,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "victoria",
+   "name": {
+    "local": "Victoria",
+    "en": "Victoria"
+   },
+   "country": "CA",
+   "tz": "America/Vancouver",
+   "box": {
+    "west": -123.412,
+    "south": 48.401,
+    "east": -123.318,
+    "north": 48.455
+   },
+   "start": {
+    "name": "Government Street",
+    "lon": -123.36802,
+    "lat": 48.42421
+   },
+   "file": "victoria.json",
+   "tiles": 6,
+   "seats": 2582,
+   "bytes": 646131,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "vienna",
+   "name": {
+    "local": "Wien",
+    "en": "Vienna"
+   },
+   "country": "AT",
+   "tz": "Europe/Vienna",
+   "box": {
+    "west": 16.28,
+    "south": 48.15,
+    "east": 16.46,
+    "north": 48.27
+   },
+   "start": {
+    "name": "Kärntner Straße",
+    "lon": 16.37181,
+    "lat": 48.20771
+   },
+   "file": "vienna.json",
+   "tiles": 25,
+   "seats": 21617,
+   "bytes": 4708813,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "vilnius",
+   "name": {
+    "local": "Vilnius",
+    "en": "Vilnius"
+   },
+   "country": "LT",
+   "tz": "Europe/Vilnius",
+   "box": {
+    "west": 25.202,
+    "south": 54.651,
+    "east": 25.358,
+    "north": 54.723
+   },
+   "start": {
+    "name": "Gedimino prospektas",
+    "lon": 25.28095,
+    "lat": 54.6869
+   },
+   "file": "vilnius.json",
+   "tiles": 15,
+   "seats": 2454,
+   "bytes": 1298402,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "warsaw",
+   "name": {
+    "local": "Warszawa",
+    "en": "Warsaw"
+   },
+   "country": "PL",
+   "tz": "Europe/Warsaw",
+   "box": {
+    "west": 20.93,
+    "south": 52.18,
+    "east": 21.08,
+    "north": 52.28
+   },
+   "start": {
+    "name": "Plac Zamkowy",
+    "lon": 21.01352,
+    "lat": 52.24695
+   },
+   "file": "warsaw.json",
+   "tiles": 20,
+   "seats": 15794,
+   "bytes": 4941972,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "washington",
+   "name": {
+    "local": "Washington",
+    "en": "Washington"
+   },
+   "country": "US",
+   "tz": "America/New_York",
+   "box": {
+    "west": -77.08,
+    "south": 38.86,
+    "east": -76.97,
+    "north": 38.94
+   },
+   "start": {
+    "name": "Farragut Square",
+    "lon": -77.03899,
+    "lat": 38.90185
+   },
+   "file": "washington.json",
+   "tiles": 9,
+   "seats": 2426,
+   "bytes": 2332107,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "wellington",
+   "name": {
+    "local": "Te Whanganui-a-Tara",
+    "en": "Wellington"
+   },
+   "country": "NZ",
+   "tz": "Pacific/Auckland",
+   "box": {
+    "west": 174.74,
+    "south": -41.34,
+    "east": 174.84,
+    "north": -41.26
+   },
+   "start": {
+    "name": "Cuba Street",
+    "lon": 174.77759,
+    "lat": -41.28997
+   },
+   "file": "wellington.json",
+   "tiles": 9,
+   "seats": 3316,
+   "bytes": 1033557,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "wroclaw",
+   "name": {
+    "local": "Wrocław",
+    "en": "Wrocław"
+   },
+   "country": "PL",
+   "tz": "Europe/Warsaw",
+   "box": {
+    "west": 16.963,
+    "south": 51.072,
+    "east": 17.107,
+    "north": 51.144
+   },
+   "start": {
+    "name": "Plac Nowy Targ",
+    "lon": 17.03833,
+    "lat": 51.11077
+   },
+   "file": "wroclaw.json",
+   "tiles": 12,
+   "seats": 8273,
+   "bytes": 2770844,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "york",
+   "name": {
+    "local": "York",
+    "en": "York"
+   },
+   "country": "GB",
+   "tz": "Europe/London",
+   "box": {
+    "west": -1.15,
+    "south": 53.93,
+    "east": -1.03,
+    "north": 53.99
+   },
+   "start": {
+    "name": "Shambles",
+    "lon": -1.08032,
+    "lat": 53.95982
+   },
+   "file": "york.json",
+   "tiles": 16,
+   "seats": 2096,
+   "bytes": 896748,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "zagreb",
+   "name": {
+    "local": "Zagreb",
+    "en": "Zagreb"
+   },
+   "country": "HR",
+   "tz": "Europe/Zagreb",
+   "box": {
+    "west": 15.907,
+    "south": 45.777,
+    "east": 16.049,
+    "north": 45.849
+   },
+   "start": {
+    "name": "Zrinjevac",
+    "lon": 15.97807,
+    "lat": 45.81144
+   },
+   "file": "zagreb.json",
+   "tiles": 15,
+   "seats": 5644,
+   "bytes": 2369947,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "zaragoza",
+   "name": {
+    "local": "Zaragoza",
+    "en": "Zaragoza"
+   },
+   "country": "ES",
+   "tz": "Europe/Madrid",
+   "box": {
+    "west": -0.943,
+    "south": 41.614,
+    "east": -0.835,
+    "north": 41.686
+   },
+   "start": {
+    "name": "Paseo de la Independencia",
+    "lon": -0.88341,
+    "lat": 41.64932
+   },
+   "file": "zaragoza.json",
+   "tiles": 9,
+   "seats": 1170,
+   "bytes": 1393300,
+   "made": "2026-12-26"
+  },
+  {
+   "id": "zurich",
+   "name": {
+    "local": "Zürich",
+    "en": "Zurich"
+   },
+   "country": "CH",
+   "tz": "Europe/Zurich",
+   "box": {
+    "west": 8.47,
+    "south": 47.33,
+    "east": 8.59,
+    "north": 47.42
+   },
+   "start": {
+    "name": "Bahnhofstrasse",
+    "lon": 8.53878,
+    "lat": 47.37448
+   },
+   "file": "zurich.json",
+   "tiles": 16,
+   "seats": 12189,
+   "bytes": 3139088,
+   "made": "2026-12-26"
+  }
+ ]
+}

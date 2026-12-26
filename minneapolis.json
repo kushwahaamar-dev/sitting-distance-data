@@ -1,0 +1,146 @@
+{
+ "id": "minneapolis",
+ "name": {
+  "local": "Minneapolis",
+  "en": "Minneapolis"
+ },
+ "country": "US",
+ "tz": "America/Chicago",
+ "box": {
+  "west": -93.316,
+  "south": 44.938,
+  "east": -93.214,
+  "north": 45.002
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/1972/2946",
+   "bytes": 150869,
+   "gzip": 111079,
+   "brotli": 109993,
+   "seats": 65,
+   "places": 260,
+   "ways": 4186
+  },
+  {
+   "key": "13/1973/2946",
+   "bytes": 162003,
+   "gzip": 119658,
+   "brotli": 118603,
+   "seats": 66,
+   "places": 264,
+   "ways": 4985
+  },
+  {
+   "key": "13/1974/2946",
+   "bytes": 140538,
+   "gzip": 105101,
+   "brotli": 104243,
+   "seats": 79,
+   "places": 207,
+   "ways": 4311
+  },
+  {
+   "key": "13/1972/2947",
+   "bytes": 176034,
+   "gzip": 129358,
+   "brotli": 127948,
+   "seats": 129,
+   "places": 132,
+   "ways": 4540
+  },
+  {
+   "key": "13/1973/2947",
+   "bytes": 300639,
+   "gzip": 223316,
+   "brotli": 221597,
+   "seats": 564,
+   "places": 514,
+   "ways": 8947
+  },
+  {
+   "key": "13/1974/2947",
+   "bytes": 227122,
+   "gzip": 171099,
+   "brotli": 169730,
+   "seats": 282,
+   "places": 319,
+   "ways": 6750
+  },
+  {
+   "key": "13/1972/2948",
+   "bytes": 149959,
+   "gzip": 113100,
+   "brotli": 112058,
+   "seats": 252,
+   "places": 213,
+   "ways": 3671
+  },
+  {
+   "key": "13/1973/2948",
+   "bytes": 270055,
+   "gzip": 197892,
+   "brotli": 196298,
+   "seats": 402,
+   "places": 538,
+   "ways": 8841
+  },
+  {
+   "key": "13/1974/2948",
+   "bytes": 218073,
+   "gzip": 159532,
+   "brotli": 158043,
+   "seats": 326,
+   "places": 350,
+   "ways": 6817
+  }
+ ],
+ "seats": {
+  "kept": 2165,
+  "fromOsm": 2165,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "blocked": 36,
+   "no way near": 72,
+   "next to a bench": 92,
+   "other level": 3,
+   "railway platform": 17,
+   "same stop twice": 12,
+   "level": 28,
+   "disused": 1
+  }
+ },
+ "places": {
+  "kept": 2797,
+  "dropped": {
+   "no path in park": 38,
+   "blocked": 6,
+   "disused": 6,
+   "level": 49,
+   "indoor": 18,
+   "access": 1
+  }
+ },
+ "waysDropped": {
+  "access": 2612,
+  "foot not allowed": 975,
+  "indoor": 563,
+  "main road without a pavement": 113,
+  "cars only": 148,
+  "driveway": 2352,
+  "road tunnel": 267,
+  "bridleway": 8,
+  "moving walkway": 42,
+  "area": 1
+ }
+}

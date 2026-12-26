@@ -1,0 +1,250 @@
+{
+ "id": "essen",
+ "name": {
+  "local": "Essen",
+  "en": "Essen"
+ },
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "box": {
+  "west": 6.94,
+  "south": 51.414,
+  "east": 7.084,
+  "north": 51.496
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4253/2724",
+   "bytes": 79958,
+   "gzip": 61922,
+   "brotli": 60996,
+   "seats": 104,
+   "places": 109,
+   "ways": 1996
+  },
+  {
+   "key": "13/4254/2724",
+   "bytes": 59754,
+   "gzip": 46182,
+   "brotli": 45695,
+   "seats": 39,
+   "places": 81,
+   "ways": 1406
+  },
+  {
+   "key": "13/4255/2724",
+   "bytes": 97846,
+   "gzip": 75885,
+   "brotli": 75200,
+   "seats": 135,
+   "places": 169,
+   "ways": 2834
+  },
+  {
+   "key": "13/4256/2724",
+   "bytes": 110904,
+   "gzip": 84826,
+   "brotli": 83916,
+   "seats": 191,
+   "places": 181,
+   "ways": 3153
+  },
+  {
+   "key": "13/4257/2724",
+   "bytes": 92614,
+   "gzip": 71674,
+   "brotli": 70697,
+   "seats": 137,
+   "places": 215,
+   "ways": 2576
+  },
+  {
+   "key": "13/4253/2725",
+   "bytes": 98764,
+   "gzip": 75792,
+   "brotli": 75011,
+   "seats": 188,
+   "places": 137,
+   "ways": 2335
+  },
+  {
+   "key": "13/4254/2725",
+   "bytes": 211993,
+   "gzip": 160219,
+   "brotli": 158684,
+   "seats": 441,
+   "places": 279,
+   "ways": 5564
+  },
+  {
+   "key": "13/4255/2725",
+   "bytes": 213165,
+   "gzip": 162850,
+   "brotli": 161338,
+   "seats": 335,
+   "places": 248,
+   "ways": 6976
+  },
+  {
+   "key": "13/4256/2725",
+   "bytes": 108036,
+   "gzip": 83536,
+   "brotli": 82537,
+   "seats": 217,
+   "places": 139,
+   "ways": 3182
+  },
+  {
+   "key": "13/4257/2725",
+   "bytes": 74500,
+   "gzip": 58009,
+   "brotli": 57114,
+   "seats": 122,
+   "places": 143,
+   "ways": 2154
+  },
+  {
+   "key": "13/4253/2726",
+   "bytes": 87218,
+   "gzip": 68364,
+   "brotli": 67538,
+   "seats": 114,
+   "places": 157,
+   "ways": 2445
+  },
+  {
+   "key": "13/4254/2726",
+   "bytes": 190123,
+   "gzip": 145348,
+   "brotli": 143830,
+   "seats": 423,
+   "places": 249,
+   "ways": 5407
+  },
+  {
+   "key": "13/4255/2726",
+   "bytes": 284162,
+   "gzip": 218696,
+   "brotli": 217078,
+   "seats": 567,
+   "places": 426,
+   "ways": 8722
+  },
+  {
+   "key": "13/4256/2726",
+   "bytes": 151882,
+   "gzip": 115452,
+   "brotli": 114214,
+   "seats": 459,
+   "places": 182,
+   "ways": 4319
+  },
+  {
+   "key": "13/4257/2726",
+   "bytes": 115405,
+   "gzip": 88054,
+   "brotli": 87030,
+   "seats": 200,
+   "places": 185,
+   "ways": 3597
+  },
+  {
+   "key": "13/4253/2727",
+   "bytes": 53157,
+   "gzip": 41177,
+   "brotli": 40591,
+   "seats": 115,
+   "places": 41,
+   "ways": 1476
+  },
+  {
+   "key": "13/4254/2727",
+   "bytes": 82042,
+   "gzip": 63461,
+   "brotli": 62629,
+   "seats": 98,
+   "places": 92,
+   "ways": 2560
+  },
+  {
+   "key": "13/4255/2727",
+   "bytes": 120803,
+   "gzip": 93476,
+   "brotli": 92498,
+   "seats": 228,
+   "places": 117,
+   "ways": 3079
+  },
+  {
+   "key": "13/4256/2727",
+   "bytes": 80471,
+   "gzip": 61690,
+   "brotli": 60658,
+   "seats": 269,
+   "places": 104,
+   "ways": 1939
+  },
+  {
+   "key": "13/4257/2727",
+   "bytes": 63574,
+   "gzip": 48716,
+   "brotli": 48147,
+   "seats": 69,
+   "places": 76,
+   "ways": 1747
+  }
+ ],
+ "seats": {
+  "kept": 4451,
+  "fromOsm": 4451,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 336,
+   "railway platform": 140,
+   "same stop twice": 183,
+   "no way near": 147,
+   "disused": 16,
+   "indoor": 136,
+   "next to a bench": 33,
+   "blocked": 63,
+   "access": 7,
+   "other level": 8
+  }
+ },
+ "places": {
+  "kept": 3330,
+  "dropped": {
+   "access": 63,
+   "blocked": 34,
+   "level": 106,
+   "no path in park": 53,
+   "indoor": 49,
+   "other level": 5,
+   "no way near": 3,
+   "disused": 9
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 414,
+  "foot not allowed": 3254,
+  "indoor": 1632,
+  "cars only": 35,
+  "driveway": 3403,
+  "cycle path": 171,
+  "access": 6148,
+  "road tunnel": 143,
+  "bridleway": 99,
+  "moving walkway": 231,
+  "area": 32
+ }
+}

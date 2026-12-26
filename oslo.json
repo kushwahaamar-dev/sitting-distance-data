@@ -1,0 +1,175 @@
+{
+ "id": "oslo",
+ "name": {
+  "local": "Oslo",
+  "en": "Oslo"
+ },
+ "country": "NO",
+ "tz": "Europe/Oslo",
+ "box": {
+  "west": 10.68,
+  "south": 59.89,
+  "east": 10.82,
+  "north": 59.95
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4339/2381",
+   "bytes": 130978,
+   "gzip": 98853,
+   "brotli": 97935,
+   "seats": 162,
+   "places": 109,
+   "ways": 3101
+  },
+  {
+   "key": "13/4340/2381",
+   "bytes": 191932,
+   "gzip": 146134,
+   "brotli": 144707,
+   "seats": 407,
+   "places": 208,
+   "ways": 4761
+  },
+  {
+   "key": "13/4341/2381",
+   "bytes": 176692,
+   "gzip": 133527,
+   "brotli": 132196,
+   "seats": 425,
+   "places": 196,
+   "ways": 4294
+  },
+  {
+   "key": "13/4342/2381",
+   "bytes": 115170,
+   "gzip": 86766,
+   "brotli": 85847,
+   "seats": 186,
+   "places": 98,
+   "ways": 2530
+  },
+  {
+   "key": "13/4339/2382",
+   "bytes": 188353,
+   "gzip": 142868,
+   "brotli": 141372,
+   "seats": 511,
+   "places": 295,
+   "ways": 4898
+  },
+  {
+   "key": "13/4340/2382",
+   "bytes": 329734,
+   "gzip": 246650,
+   "brotli": 244537,
+   "seats": 1044,
+   "places": 725,
+   "ways": 8958
+  },
+  {
+   "key": "13/4341/2382",
+   "bytes": 254884,
+   "gzip": 191828,
+   "brotli": 190031,
+   "seats": 898,
+   "places": 295,
+   "ways": 6484
+  },
+  {
+   "key": "13/4342/2382",
+   "bytes": 147273,
+   "gzip": 109291,
+   "brotli": 108271,
+   "seats": 253,
+   "places": 112,
+   "ways": 3348
+  },
+  {
+   "key": "13/4339/2383",
+   "bytes": 48663,
+   "gzip": 37037,
+   "brotli": 36296,
+   "seats": 103,
+   "places": 61,
+   "ways": 1247
+  },
+  {
+   "key": "13/4340/2383",
+   "bytes": 124848,
+   "gzip": 93574,
+   "brotli": 92450,
+   "seats": 467,
+   "places": 128,
+   "ways": 3860
+  },
+  {
+   "key": "13/4341/2383",
+   "bytes": 180071,
+   "gzip": 134579,
+   "brotli": 133091,
+   "seats": 351,
+   "places": 177,
+   "ways": 4035
+  },
+  {
+   "key": "13/4342/2383",
+   "bytes": 154434,
+   "gzip": 114923,
+   "brotli": 113729,
+   "seats": 165,
+   "places": 136,
+   "ways": 3155
+  }
+ ],
+ "seats": {
+  "kept": 4972,
+  "fromOsm": 4972,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 49,
+   "railway platform": 155,
+   "next to a bench": 11,
+   "same stop twice": 222,
+   "blocked": 70,
+   "no way near": 166,
+   "disused": 3,
+   "other level": 6,
+   "access": 1
+  }
+ },
+ "places": {
+  "kept": 2540,
+  "dropped": {
+   "blocked": 30,
+   "level": 57,
+   "access": 20,
+   "no path in park": 44,
+   "indoor": 16,
+   "other level": 1,
+   "no way near": 3
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 853,
+  "main road without a pavement": 41,
+  "cars only": 130,
+  "driveway": 6462,
+  "access": 894,
+  "road tunnel": 82,
+  "indoor": 402,
+  "area": 23,
+  "bridleway": 2,
+  "moving walkway": 50
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "id": "lucerne",
+ "name": {
+  "local": "Luzern",
+  "en": "Lucerne"
+ },
+ "country": "CH",
+ "tz": "Europe/Zurich",
+ "box": {
+  "west": 8.268,
+  "south": 47.027,
+  "east": 8.348,
+  "north": 47.073
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4284/2878",
+   "bytes": 176267,
+   "gzip": 132024,
+   "brotli": 130892,
+   "seats": 150,
+   "places": 193,
+   "ways": 5294
+  },
+  {
+   "key": "13/4285/2878",
+   "bytes": 95439,
+   "gzip": 71668,
+   "brotli": 71105,
+   "seats": 82,
+   "places": 94,
+   "ways": 2721
+  },
+  {
+   "key": "13/4284/2879",
+   "bytes": 227022,
+   "gzip": 168792,
+   "brotli": 167315,
+   "seats": 568,
+   "places": 278,
+   "ways": 6772
+  },
+  {
+   "key": "13/4285/2879",
+   "bytes": 200300,
+   "gzip": 147777,
+   "brotli": 145925,
+   "seats": 763,
+   "places": 435,
+   "ways": 5500
+  },
+  {
+   "key": "13/4284/2880",
+   "bytes": 195395,
+   "gzip": 145762,
+   "brotli": 144390,
+   "seats": 153,
+   "places": 191,
+   "ways": 5611
+  },
+  {
+   "key": "13/4285/2880",
+   "bytes": 144503,
+   "gzip": 107326,
+   "brotli": 106276,
+   "seats": 201,
+   "places": 119,
+   "ways": 4144
+  }
+ ],
+ "seats": {
+  "kept": 1917,
+  "fromOsm": 1917,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 8,
+   "level": 3,
+   "next to a bench": 3,
+   "same stop twice": 1,
+   "no way near": 59,
+   "blocked": 24,
+   "other level": 1
+  }
+ },
+ "places": {
+  "kept": 1310,
+  "dropped": {
+   "no way near": 2,
+   "level": 25,
+   "blocked": 8,
+   "no path in park": 19,
+   "access": 4,
+   "disused": 3,
+   "indoor": 12
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 108,
+  "foot not allowed": 335,
+  "road tunnel": 68,
+  "indoor": 107,
+  "access": 571,
+  "driveway": 2732,
+  "moving walkway": 20,
+  "bridleway": 1
+ }
+}

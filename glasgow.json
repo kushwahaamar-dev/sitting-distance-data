@@ -1,0 +1,202 @@
+{
+ "id": "glasgow",
+ "name": {
+  "local": "Glasgow",
+  "en": "Glasgow"
+ },
+ "country": "GB",
+ "tz": "Europe/London",
+ "box": {
+  "west": -4.346,
+  "south": 55.826,
+  "east": -4.17,
+  "north": 55.898
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/3997/2555",
+   "bytes": 110316,
+   "gzip": 80364,
+   "brotli": 79229,
+   "seats": 177,
+   "places": 266,
+   "ways": 2682
+  },
+  {
+   "key": "13/3998/2555",
+   "bytes": 145065,
+   "gzip": 103060,
+   "brotli": 101497,
+   "seats": 138,
+   "places": 288,
+   "ways": 3889
+  },
+  {
+   "key": "13/3999/2555",
+   "bytes": 82315,
+   "gzip": 59623,
+   "brotli": 58527,
+   "seats": 55,
+   "places": 263,
+   "ways": 1888
+  },
+  {
+   "key": "13/4000/2555",
+   "bytes": 64791,
+   "gzip": 47014,
+   "brotli": 46162,
+   "seats": 47,
+   "places": 178,
+   "ways": 1468
+  },
+  {
+   "key": "13/4001/2555",
+   "bytes": 43570,
+   "gzip": 32557,
+   "brotli": 31807,
+   "seats": 59,
+   "places": 60,
+   "ways": 932
+  },
+  {
+   "key": "13/3997/2556",
+   "bytes": 97536,
+   "gzip": 72514,
+   "brotli": 71435,
+   "seats": 104,
+   "places": 243,
+   "ways": 2569
+  },
+  {
+   "key": "13/3998/2556",
+   "bytes": 175249,
+   "gzip": 130036,
+   "brotli": 127997,
+   "seats": 373,
+   "places": 483,
+   "ways": 4938
+  },
+  {
+   "key": "13/3999/2556",
+   "bytes": 176415,
+   "gzip": 129939,
+   "brotli": 128163,
+   "seats": 350,
+   "places": 633,
+   "ways": 4784
+  },
+  {
+   "key": "13/4000/2556",
+   "bytes": 90839,
+   "gzip": 67160,
+   "brotli": 65999,
+   "seats": 108,
+   "places": 240,
+   "ways": 2149
+  },
+  {
+   "key": "13/4001/2556",
+   "bytes": 76775,
+   "gzip": 55857,
+   "brotli": 54892,
+   "seats": 28,
+   "places": 227,
+   "ways": 1757
+  },
+  {
+   "key": "13/3997/2557",
+   "bytes": 81339,
+   "gzip": 60385,
+   "brotli": 59414,
+   "seats": 113,
+   "places": 157,
+   "ways": 1787
+  },
+  {
+   "key": "13/3998/2557",
+   "bytes": 92768,
+   "gzip": 69658,
+   "brotli": 68388,
+   "seats": 168,
+   "places": 286,
+   "ways": 2103
+  },
+  {
+   "key": "13/3999/2557",
+   "bytes": 108220,
+   "gzip": 81373,
+   "brotli": 80130,
+   "seats": 80,
+   "places": 269,
+   "ways": 2800
+  },
+  {
+   "key": "13/4000/2557",
+   "bytes": 87819,
+   "gzip": 65878,
+   "brotli": 64868,
+   "seats": 52,
+   "places": 148,
+   "ways": 2161
+  },
+  {
+   "key": "13/4001/2557",
+   "bytes": 60624,
+   "gzip": 44793,
+   "brotli": 44054,
+   "seats": 9,
+   "places": 114,
+   "ways": 1348
+  }
+ ],
+ "seats": {
+  "kept": 1861,
+  "fromOsm": 1861,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 27,
+   "level": 33,
+   "next to a bench": 4,
+   "no way near": 51,
+   "blocked": 36,
+   "indoor": 3,
+   "same stop twice": 53,
+   "other level": 3
+  }
+ },
+ "places": {
+  "kept": 3855,
+  "dropped": {
+   "blocked": 47,
+   "no path in park": 73,
+   "access": 3,
+   "level": 51,
+   "indoor": 40,
+   "no way near": 6,
+   "disused": 3,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 228,
+  "cars only": 94,
+  "access": 1853,
+  "main road without a pavement": 97,
+  "driveway": 367,
+  "indoor": 331,
+  "road tunnel": 119,
+  "area": 24,
+  "moving walkway": 27,
+  "bridleway": 1
+ }
+}

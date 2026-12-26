@@ -1,0 +1,138 @@
+{
+ "id": "ottawa",
+ "name": {
+  "local": "Ottawa",
+  "en": "Ottawa"
+ },
+ "country": "CA",
+ "tz": "America/Toronto",
+ "box": {
+  "west": -75.759,
+  "south": 45.379,
+  "east": -75.631,
+  "north": 45.451
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/2373/2932",
+   "bytes": 115521,
+   "gzip": 87501,
+   "brotli": 86521,
+   "seats": 355,
+   "places": 184,
+   "ways": 2899
+  },
+  {
+   "key": "13/2374/2932",
+   "bytes": 169631,
+   "gzip": 128390,
+   "brotli": 126858,
+   "seats": 323,
+   "places": 361,
+   "ways": 4186
+  },
+  {
+   "key": "13/2372/2933",
+   "bytes": 105005,
+   "gzip": 80619,
+   "brotli": 79713,
+   "seats": 373,
+   "places": 176,
+   "ways": 2744
+  },
+  {
+   "key": "13/2373/2933",
+   "bytes": 361611,
+   "gzip": 269931,
+   "brotli": 267170,
+   "seats": 1703,
+   "places": 750,
+   "ways": 9263
+  },
+  {
+   "key": "13/2374/2933",
+   "bytes": 199252,
+   "gzip": 150305,
+   "brotli": 148661,
+   "seats": 523,
+   "places": 334,
+   "ways": 5189
+  },
+  {
+   "key": "13/2372/2934",
+   "bytes": 188353,
+   "gzip": 144327,
+   "brotli": 142510,
+   "seats": 387,
+   "places": 411,
+   "ways": 4637
+  },
+  {
+   "key": "13/2373/2934",
+   "bytes": 188093,
+   "gzip": 142110,
+   "brotli": 140494,
+   "seats": 746,
+   "places": 254,
+   "ways": 4698
+  },
+  {
+   "key": "13/2374/2934",
+   "bytes": 131653,
+   "gzip": 100357,
+   "brotli": 98954,
+   "seats": 250,
+   "places": 325,
+   "ways": 3332
+  }
+ ],
+ "seats": {
+  "kept": 4660,
+  "fromOsm": 4660,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "next to a bench": 169,
+   "no way near": 182,
+   "blocked": 44,
+   "level": 13,
+   "not a seat": 1,
+   "railway platform": 13,
+   "same stop twice": 12,
+   "other level": 6
+  }
+ },
+ "places": {
+  "kept": 2795,
+  "dropped": {
+   "no way near": 7,
+   "indoor": 33,
+   "disused": 4,
+   "no path in park": 29,
+   "blocked": 6,
+   "level": 31,
+   "access": 4
+  }
+ },
+ "waysDropped": {
+  "access": 746,
+  "foot not allowed": 490,
+  "driveway": 3052,
+  "main road without a pavement": 248,
+  "cycle path": 506,
+  "road tunnel": 55,
+  "cars only": 297,
+  "indoor": 85,
+  "moving walkway": 47,
+  "area": 1
+ }
+}

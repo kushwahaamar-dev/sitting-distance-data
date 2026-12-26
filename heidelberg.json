@@ -1,0 +1,149 @@
+{
+ "id": "heidelberg",
+ "name": {
+  "local": "Heidelberg",
+  "en": "Heidelberg"
+ },
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "box": {
+  "west": 8.642,
+  "south": 49.378,
+  "east": 8.738,
+  "north": 49.432
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4292/2798",
+   "bytes": 42907,
+   "gzip": 33801,
+   "brotli": 33229,
+   "seats": 123,
+   "places": 75,
+   "ways": 1252
+  },
+  {
+   "key": "13/4293/2798",
+   "bytes": 144289,
+   "gzip": 108803,
+   "brotli": 107542,
+   "seats": 636,
+   "places": 257,
+   "ways": 4244
+  },
+  {
+   "key": "13/4294/2798",
+   "bytes": 113174,
+   "gzip": 82880,
+   "brotli": 81648,
+   "seats": 393,
+   "places": 119,
+   "ways": 2267
+  },
+  {
+   "key": "13/4292/2799",
+   "bytes": 65944,
+   "gzip": 51758,
+   "brotli": 50998,
+   "seats": 171,
+   "places": 132,
+   "ways": 1969
+  },
+  {
+   "key": "13/4293/2799",
+   "bytes": 192627,
+   "gzip": 147480,
+   "brotli": 145687,
+   "seats": 896,
+   "places": 478,
+   "ways": 5550
+  },
+  {
+   "key": "13/4294/2799",
+   "bytes": 109814,
+   "gzip": 80830,
+   "brotli": 79912,
+   "seats": 337,
+   "places": 64,
+   "ways": 2100
+  },
+  {
+   "key": "13/4292/2800",
+   "bytes": 25340,
+   "gzip": 20235,
+   "brotli": 19932,
+   "seats": 27,
+   "places": 10,
+   "ways": 694
+  },
+  {
+   "key": "13/4293/2800",
+   "bytes": 99070,
+   "gzip": 76370,
+   "brotli": 75475,
+   "seats": 330,
+   "places": 167,
+   "ways": 2860
+  },
+  {
+   "key": "13/4294/2800",
+   "bytes": 79865,
+   "gzip": 59608,
+   "brotli": 58693,
+   "seats": 155,
+   "places": 53,
+   "ways": 1629
+  }
+ ],
+ "seats": {
+  "kept": 3068,
+  "fromOsm": 3068,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "level": 108,
+   "railway platform": 84,
+   "next to a bench": 42,
+   "no way near": 98,
+   "blocked": 70,
+   "disused": 47,
+   "access": 29,
+   "same stop twice": 64,
+   "other level": 6
+  }
+ },
+ "places": {
+  "kept": 1355,
+  "dropped": {
+   "level": 66,
+   "blocked": 8,
+   "access": 34,
+   "disused": 6,
+   "no way near": 3,
+   "indoor": 27,
+   "no path in park": 27
+  }
+ },
+ "waysDropped": {
+  "cars only": 24,
+  "foot not allowed": 721,
+  "road tunnel": 110,
+  "access": 3274,
+  "main road without a pavement": 73,
+  "area": 23,
+  "driveway": 908,
+  "cycle path": 119,
+  "indoor": 273,
+  "bridleway": 3,
+  "moving walkway": 4
+ }
+}

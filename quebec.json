@@ -1,0 +1,169 @@
+{
+ "id": "quebec",
+ "name": {
+  "local": "Québec",
+  "en": "Quebec City"
+ },
+ "country": "CA",
+ "tz": "America/Toronto",
+ "box": {
+  "west": -71.286,
+  "south": 46.783,
+  "east": -71.154,
+  "north": 46.847
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/2473/2886",
+   "bytes": 79117,
+   "gzip": 57970,
+   "brotli": 57171,
+   "seats": 86,
+   "places": 120,
+   "ways": 2155
+  },
+  {
+   "key": "13/2474/2886",
+   "bytes": 79630,
+   "gzip": 59574,
+   "brotli": 58711,
+   "seats": 135,
+   "places": 176,
+   "ways": 2248
+  },
+  {
+   "key": "13/2475/2886",
+   "bytes": 73459,
+   "gzip": 54103,
+   "brotli": 53351,
+   "seats": 93,
+   "places": 141,
+   "ways": 1908
+  },
+  {
+   "key": "13/2476/2886",
+   "bytes": 11529,
+   "gzip": 8377,
+   "brotli": 8233,
+   "seats": 13,
+   "places": 4,
+   "ways": 281
+  },
+  {
+   "key": "13/2473/2887",
+   "bytes": 95468,
+   "gzip": 69074,
+   "brotli": 68329,
+   "seats": 148,
+   "places": 134,
+   "ways": 2560
+  },
+  {
+   "key": "13/2474/2887",
+   "bytes": 112434,
+   "gzip": 83376,
+   "brotli": 82434,
+   "seats": 224,
+   "places": 175,
+   "ways": 3198
+  },
+  {
+   "key": "13/2475/2887",
+   "bytes": 170734,
+   "gzip": 124537,
+   "brotli": 122900,
+   "seats": 549,
+   "places": 378,
+   "ways": 4942
+  },
+  {
+   "key": "13/2476/2887",
+   "bytes": 77043,
+   "gzip": 56806,
+   "brotli": 55808,
+   "seats": 30,
+   "places": 284,
+   "ways": 1912
+  },
+  {
+   "key": "13/2473/2888",
+   "bytes": 102453,
+   "gzip": 74949,
+   "brotli": 74095,
+   "seats": 97,
+   "places": 123,
+   "ways": 3245
+  },
+  {
+   "key": "13/2474/2888",
+   "bytes": 117760,
+   "gzip": 87049,
+   "brotli": 85928,
+   "seats": 291,
+   "places": 177,
+   "ways": 3445
+  },
+  {
+   "key": "13/2475/2888",
+   "bytes": 33087,
+   "gzip": 24448,
+   "brotli": 23856,
+   "seats": 98,
+   "places": 83,
+   "ways": 679
+  },
+  {
+   "key": "13/2476/2888",
+   "bytes": 63005,
+   "gzip": 45934,
+   "brotli": 44981,
+   "seats": 1,
+   "places": 201,
+   "ways": 1753
+  }
+ ],
+ "seats": {
+  "kept": 1765,
+  "fromOsm": 1765,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "next to a bench": 35,
+   "same stop twice": 9,
+   "no way near": 108,
+   "blocked": 30,
+   "level": 11,
+   "other level": 1
+  }
+ },
+ "places": {
+  "kept": 1996,
+  "dropped": {
+   "no way near": 7,
+   "no path in park": 48,
+   "disused": 1,
+   "indoor": 9,
+   "access": 1,
+   "level": 6
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1628,
+  "main road without a pavement": 156,
+  "access": 1328,
+  "driveway": 805,
+  "cycle path": 173,
+  "indoor": 65,
+  "road tunnel": 134,
+  "area": 1
+ }
+}

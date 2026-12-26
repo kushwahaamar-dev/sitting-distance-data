@@ -1,0 +1,146 @@
+{
+ "id": "kyoto",
+ "name": {
+  "local": "京都",
+  "en": "Kyoto"
+ },
+ "country": "JP",
+ "tz": "Asia/Tokyo",
+ "box": {
+  "west": 135.711,
+  "south": 34.969,
+  "east": 135.809,
+  "north": 35.051
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/7184/3243",
+   "bytes": 132870,
+   "gzip": 100630,
+   "brotli": 100237,
+   "seats": 171,
+   "places": 340,
+   "ways": 3456
+  },
+  {
+   "key": "13/7185/3243",
+   "bytes": 231450,
+   "gzip": 174026,
+   "brotli": 173529,
+   "seats": 418,
+   "places": 723,
+   "ways": 6577
+  },
+  {
+   "key": "13/7186/3243",
+   "bytes": 86691,
+   "gzip": 64484,
+   "brotli": 63905,
+   "seats": 44,
+   "places": 143,
+   "ways": 2079
+  },
+  {
+   "key": "13/7184/3244",
+   "bytes": 266080,
+   "gzip": 200251,
+   "brotli": 199589,
+   "seats": 217,
+   "places": 868,
+   "ways": 7828
+  },
+  {
+   "key": "13/7185/3244",
+   "bytes": 368025,
+   "gzip": 270830,
+   "brotli": 269252,
+   "seats": 856,
+   "places": 1902,
+   "ways": 10567
+  },
+  {
+   "key": "13/7186/3244",
+   "bytes": 127729,
+   "gzip": 93483,
+   "brotli": 92878,
+   "seats": 171,
+   "places": 150,
+   "ways": 2830
+  },
+  {
+   "key": "13/7184/3245",
+   "bytes": 203104,
+   "gzip": 152905,
+   "brotli": 152854,
+   "seats": 87,
+   "places": 528,
+   "ways": 5936
+  },
+  {
+   "key": "13/7185/3245",
+   "bytes": 259325,
+   "gzip": 194512,
+   "brotli": 193427,
+   "seats": 459,
+   "places": 882,
+   "ways": 7550
+  },
+  {
+   "key": "13/7186/3245",
+   "bytes": 159728,
+   "gzip": 119437,
+   "brotli": 118864,
+   "seats": 121,
+   "places": 381,
+   "ways": 4782
+  }
+ ],
+ "seats": {
+  "kept": 2544,
+  "fromOsm": 2544,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "blocked": 36,
+   "no way near": 140,
+   "railway platform": 19,
+   "other level": 8,
+   "next to a bench": 18,
+   "level": 12,
+   "same stop twice": 4
+  }
+ },
+ "places": {
+  "kept": 5917,
+  "dropped": {
+   "access": 60,
+   "no way near": 23,
+   "blocked": 61,
+   "no path in park": 251,
+   "level": 125,
+   "indoor": 26,
+   "disused": 1,
+   "other level": 6
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 197,
+  "indoor": 203,
+  "main road without a pavement": 19,
+  "access": 383,
+  "driveway": 522,
+  "road tunnel": 53,
+  "cycle path": 91,
+  "area": 87,
+  "moving walkway": 16
+ }
+}

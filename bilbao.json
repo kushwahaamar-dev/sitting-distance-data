@@ -1,0 +1,116 @@
+{
+ "id": "bilbao",
+ "name": {
+  "local": "Bilbao",
+  "en": "Bilbao"
+ },
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "box": {
+  "west": -2.984,
+  "south": 43.236,
+  "east": -2.886,
+  "north": 43.29
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4028/3001",
+   "bytes": 201914,
+   "gzip": 147452,
+   "brotli": 145294,
+   "seats": 414,
+   "places": 503,
+   "ways": 5787
+  },
+  {
+   "key": "13/4029/3001",
+   "bytes": 190280,
+   "gzip": 137603,
+   "brotli": 135364,
+   "seats": 778,
+   "places": 562,
+   "ways": 5079
+  },
+  {
+   "key": "13/4030/3001",
+   "bytes": 89422,
+   "gzip": 66609,
+   "brotli": 65786,
+   "seats": 33,
+   "places": 84,
+   "ways": 2259
+  },
+  {
+   "key": "13/4028/3002",
+   "bytes": 93894,
+   "gzip": 68944,
+   "brotli": 67794,
+   "seats": 125,
+   "places": 182,
+   "ways": 1928
+  },
+  {
+   "key": "13/4029/3002",
+   "bytes": 239688,
+   "gzip": 174001,
+   "brotli": 171859,
+   "seats": 363,
+   "places": 884,
+   "ways": 6533
+  },
+  {
+   "key": "13/4030/3002",
+   "bytes": 116526,
+   "gzip": 86429,
+   "brotli": 85130,
+   "seats": 46,
+   "places": 214,
+   "ways": 3033
+  }
+ ],
+ "seats": {
+  "kept": 1759,
+  "fromOsm": 1759,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 37,
+   "level": 48,
+   "next to a bench": 2,
+   "no way near": 55,
+   "blocked": 10,
+   "same stop twice": 1
+  }
+ },
+ "places": {
+  "kept": 2429,
+  "dropped": {
+   "blocked": 16,
+   "no way near": 1,
+   "level": 16,
+   "no path in park": 78,
+   "disused": 5,
+   "access": 2,
+   "indoor": 3
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 22,
+  "road tunnel": 77,
+  "foot not allowed": 83,
+  "moving walkway": 127,
+  "access": 344,
+  "driveway": 462,
+  "cycle path": 268,
+  "indoor": 24
+ }
+}

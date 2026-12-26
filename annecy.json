@@ -1,0 +1,147 @@
+{
+ "id": "annecy",
+ "name": {
+  "local": "Annecy",
+  "en": "Annecy"
+ },
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "box": {
+  "west": 6.09,
+  "south": 45.872,
+  "east": 6.168,
+  "north": 45.926
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4234/2916",
+   "bytes": 130885,
+   "gzip": 95786,
+   "brotli": 94971,
+   "seats": 127,
+   "places": 86,
+   "ways": 3132
+  },
+  {
+   "key": "13/4235/2916",
+   "bytes": 131556,
+   "gzip": 97522,
+   "brotli": 96807,
+   "seats": 135,
+   "places": 173,
+   "ways": 3354
+  },
+  {
+   "key": "13/4236/2916",
+   "bytes": 65482,
+   "gzip": 48986,
+   "brotli": 48254,
+   "seats": 66,
+   "places": 76,
+   "ways": 1366
+  },
+  {
+   "key": "13/4234/2917",
+   "bytes": 184190,
+   "gzip": 134715,
+   "brotli": 133162,
+   "seats": 222,
+   "places": 180,
+   "ways": 4921
+  },
+  {
+   "key": "13/4235/2917",
+   "bytes": 246410,
+   "gzip": 181246,
+   "brotli": 179157,
+   "seats": 1187,
+   "places": 545,
+   "ways": 6381
+  },
+  {
+   "key": "13/4236/2917",
+   "bytes": 53502,
+   "gzip": 39698,
+   "brotli": 38820,
+   "seats": 78,
+   "places": 29,
+   "ways": 984
+  },
+  {
+   "key": "13/4234/2918",
+   "bytes": 91593,
+   "gzip": 68195,
+   "brotli": 67169,
+   "seats": 138,
+   "places": 121,
+   "ways": 2215
+  },
+  {
+   "key": "13/4235/2918",
+   "bytes": 71378,
+   "gzip": 52975,
+   "brotli": 52122,
+   "seats": 120,
+   "places": 62,
+   "ways": 1386
+  },
+  {
+   "key": "13/4236/2918",
+   "bytes": 31483,
+   "gzip": 23193,
+   "brotli": 22792,
+   "seats": 63,
+   "places": 43,
+   "ways": 544
+  }
+ ],
+ "seats": {
+  "kept": 2136,
+  "fromOsm": 2136,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "next to a bench": 18,
+   "no way near": 93,
+   "blocked": 34,
+   "level": 2,
+   "same stop twice": 24,
+   "access": 5,
+   "railway platform": 3,
+   "other level": 1
+  }
+ },
+ "places": {
+  "kept": 1315,
+  "dropped": {
+   "level": 2,
+   "indoor": 8,
+   "access": 26,
+   "blocked": 2,
+   "no path in park": 27,
+   "disused": 2,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 223,
+  "cars only": 289,
+  "cycle path": 187,
+  "access": 765,
+  "driveway": 1948,
+  "road tunnel": 35,
+  "main road without a pavement": 38,
+  "indoor": 22,
+  "moving walkway": 7,
+  "area": 5
+ }
+}

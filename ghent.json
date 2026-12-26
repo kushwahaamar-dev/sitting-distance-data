@@ -1,0 +1,147 @@
+{
+ "id": "ghent",
+ "name": {
+  "local": "Gent",
+  "en": "Ghent"
+ },
+ "country": "BE",
+ "tz": "Europe/Brussels",
+ "box": {
+  "west": 3.665,
+  "south": 51.022,
+  "east": 3.779,
+  "north": 51.086
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4179/2739",
+   "bytes": 51858,
+   "gzip": 40266,
+   "brotli": 39361,
+   "seats": 66,
+   "places": 90,
+   "ways": 1168
+  },
+  {
+   "key": "13/4180/2739",
+   "bytes": 86705,
+   "gzip": 66275,
+   "brotli": 65090,
+   "seats": 143,
+   "places": 206,
+   "ways": 2141
+  },
+  {
+   "key": "13/4181/2739",
+   "bytes": 54463,
+   "gzip": 42219,
+   "brotli": 41252,
+   "seats": 78,
+   "places": 102,
+   "ways": 1339
+  },
+  {
+   "key": "13/4179/2740",
+   "bytes": 64433,
+   "gzip": 49943,
+   "brotli": 49173,
+   "seats": 127,
+   "places": 89,
+   "ways": 1526
+  },
+  {
+   "key": "13/4180/2740",
+   "bytes": 218356,
+   "gzip": 166262,
+   "brotli": 164321,
+   "seats": 809,
+   "places": 753,
+   "ways": 5910
+  },
+  {
+   "key": "13/4181/2740",
+   "bytes": 121619,
+   "gzip": 93899,
+   "brotli": 92349,
+   "seats": 453,
+   "places": 303,
+   "ways": 3138
+  },
+  {
+   "key": "13/4179/2741",
+   "bytes": 50532,
+   "gzip": 39160,
+   "brotli": 38300,
+   "seats": 51,
+   "places": 78,
+   "ways": 1199
+  },
+  {
+   "key": "13/4180/2741",
+   "bytes": 164578,
+   "gzip": 127445,
+   "brotli": 125765,
+   "seats": 484,
+   "places": 327,
+   "ways": 4450
+  },
+  {
+   "key": "13/4181/2741",
+   "bytes": 112785,
+   "gzip": 87149,
+   "brotli": 85854,
+   "seats": 277,
+   "places": 250,
+   "ways": 2874
+  }
+ ],
+ "seats": {
+  "kept": 2488,
+  "fromOsm": 2488,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "same stop twice": 49,
+   "no way near": 121,
+   "railway platform": 60,
+   "next to a bench": 17,
+   "blocked": 42,
+   "other level": 3,
+   "level": 18,
+   "access": 7
+  }
+ },
+ "places": {
+  "kept": 2198,
+  "dropped": {
+   "no way near": 14,
+   "level": 25,
+   "no path in park": 82,
+   "blocked": 6,
+   "access": 27,
+   "indoor": 23,
+   "disused": 4
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 740,
+  "cars only": 123,
+  "access": 2240,
+  "driveway": 2657,
+  "indoor": 155,
+  "road tunnel": 57,
+  "main road without a pavement": 25,
+  "area": 3,
+  "bridleway": 7,
+  "moving walkway": 17
+ }
+}

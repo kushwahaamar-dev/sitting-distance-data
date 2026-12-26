@@ -1,0 +1,221 @@
+{
+ "id": "tours",
+ "name": {
+  "local": "Tours",
+  "en": "Tours"
+ },
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "box": {
+  "west": 0.63,
+  "south": 47.35,
+  "east": 0.75,
+  "north": 47.43
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Tours Métropole Val de Loire",
+   "licence": "Licence Ouverte v2.0",
+   "url": "https://data.tours-metropole.fr/explore/dataset/bancs-tours-metropole-val-de-loire/",
+   "date": "2026-12-01"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4110/2866",
+   "bytes": 55369,
+   "gzip": 41557,
+   "brotli": 40751,
+   "seats": 47,
+   "places": 59,
+   "ways": 1188
+  },
+  {
+   "key": "13/4111/2866",
+   "bytes": 91992,
+   "gzip": 69626,
+   "brotli": 68833,
+   "seats": 103,
+   "places": 88,
+   "ways": 2637
+  },
+  {
+   "key": "13/4112/2866",
+   "bytes": 54736,
+   "gzip": 41576,
+   "brotli": 40730,
+   "seats": 38,
+   "places": 67,
+   "ways": 1335
+  },
+  {
+   "key": "13/4113/2866",
+   "bytes": 24530,
+   "gzip": 18084,
+   "brotli": 17616,
+   "seats": 13,
+   "places": 14,
+   "ways": 328
+  },
+  {
+   "key": "13/4110/2867",
+   "bytes": 69472,
+   "gzip": 52156,
+   "brotli": 51153,
+   "seats": 56,
+   "places": 72,
+   "ways": 1423
+  },
+  {
+   "key": "13/4111/2867",
+   "bytes": 208133,
+   "gzip": 154698,
+   "brotli": 153326,
+   "seats": 382,
+   "places": 309,
+   "ways": 6038
+  },
+  {
+   "key": "13/4112/2867",
+   "bytes": 71891,
+   "gzip": 54223,
+   "brotli": 53356,
+   "seats": 119,
+   "places": 90,
+   "ways": 1826
+  },
+  {
+   "key": "13/4113/2867",
+   "bytes": 50091,
+   "gzip": 37667,
+   "brotli": 36855,
+   "seats": 50,
+   "places": 41,
+   "ways": 855
+  },
+  {
+   "key": "13/4110/2868",
+   "bytes": 73761,
+   "gzip": 55754,
+   "brotli": 54795,
+   "seats": 131,
+   "places": 66,
+   "ways": 1558
+  },
+  {
+   "key": "13/4111/2868",
+   "bytes": 381975,
+   "gzip": 279216,
+   "brotli": 276801,
+   "seats": 1411,
+   "places": 575,
+   "ways": 11562
+  },
+  {
+   "key": "13/4112/2868",
+   "bytes": 187917,
+   "gzip": 139221,
+   "brotli": 137771,
+   "seats": 562,
+   "places": 240,
+   "ways": 4834
+  },
+  {
+   "key": "13/4113/2868",
+   "bytes": 48316,
+   "gzip": 36776,
+   "brotli": 36002,
+   "seats": 19,
+   "places": 74,
+   "ways": 1019
+  },
+  {
+   "key": "13/4110/2869",
+   "bytes": 96669,
+   "gzip": 72324,
+   "brotli": 71340,
+   "seats": 243,
+   "places": 104,
+   "ways": 2015
+  },
+  {
+   "key": "13/4111/2869",
+   "bytes": 196132,
+   "gzip": 146352,
+   "brotli": 144585,
+   "seats": 661,
+   "places": 273,
+   "ways": 4710
+  },
+  {
+   "key": "13/4112/2869",
+   "bytes": 133468,
+   "gzip": 100756,
+   "brotli": 99402,
+   "seats": 199,
+   "places": 229,
+   "ways": 2947
+  },
+  {
+   "key": "13/4113/2869",
+   "bytes": 42148,
+   "gzip": 31822,
+   "brotli": 31202,
+   "seats": 11,
+   "places": 38,
+   "ways": 755
+  }
+ ],
+ "seats": {
+  "kept": 4045,
+  "fromOsm": 2840,
+  "fromLists": {
+   "tours": 2145
+  },
+  "merged": 940,
+  "dropped": {
+   "no way near": 191,
+   "access": 90,
+   "tours: no way near": 169,
+   "blocked": 76,
+   "level": 18,
+   "tours: blocked": 48,
+   "railway platform": 64,
+   "same stop twice": 22,
+   "next to a bench": 13,
+   "indoor": 4
+  }
+ },
+ "places": {
+  "kept": 2339,
+  "dropped": {
+   "no path in park": 83,
+   "access": 18,
+   "blocked": 9,
+   "no way near": 7,
+   "level": 16,
+   "indoor": 49,
+   "disused": 15
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 123,
+  "cars only": 192,
+  "main road without a pavement": 48,
+  "access": 7558,
+  "cycle path": 680,
+  "driveway": 1507,
+  "road tunnel": 91,
+  "indoor": 315,
+  "area": 13,
+  "moving walkway": 18,
+  "bridleway": 3
+ }
+}

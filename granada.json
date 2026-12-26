@@ -1,0 +1,116 @@
+{
+ "id": "granada",
+ "name": {
+  "local": "Granada",
+  "en": "Granada"
+ },
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "box": {
+  "west": -3.638,
+  "south": 37.15,
+  "east": -3.56,
+  "north": 37.204
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4013/3182",
+   "bytes": 227694,
+   "gzip": 161672,
+   "brotli": 159959,
+   "seats": 199,
+   "places": 395,
+   "ways": 7484
+  },
+  {
+   "key": "13/4014/3182",
+   "bytes": 102133,
+   "gzip": 71527,
+   "brotli": 70449,
+   "seats": 93,
+   "places": 114,
+   "ways": 2502
+  },
+  {
+   "key": "13/4013/3183",
+   "bytes": 277286,
+   "gzip": 198243,
+   "brotli": 196553,
+   "seats": 530,
+   "places": 650,
+   "ways": 8540
+  },
+  {
+   "key": "13/4014/3183",
+   "bytes": 389365,
+   "gzip": 273343,
+   "brotli": 270618,
+   "seats": 667,
+   "places": 815,
+   "ways": 11323
+  },
+  {
+   "key": "13/4013/3184",
+   "bytes": 145220,
+   "gzip": 105855,
+   "brotli": 104603,
+   "seats": 198,
+   "places": 267,
+   "ways": 4360
+  },
+  {
+   "key": "13/4014/3184",
+   "bytes": 235940,
+   "gzip": 168170,
+   "brotli": 166447,
+   "seats": 308,
+   "places": 404,
+   "ways": 6871
+  }
+ ],
+ "seats": {
+  "kept": 1995,
+  "fromOsm": 1995,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 41,
+   "same stop twice": 71,
+   "blocked": 34,
+   "level": 3,
+   "next to a bench": 13,
+   "no way near": 57
+  }
+ },
+ "places": {
+  "kept": 2645,
+  "dropped": {
+   "blocked": 10,
+   "level": 45,
+   "no way near": 10,
+   "no path in park": 115,
+   "access": 14,
+   "indoor": 4,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 175,
+  "main road without a pavement": 66,
+  "access": 1885,
+  "road tunnel": 182,
+  "driveway": 1440,
+  "cycle path": 267,
+  "indoor": 177,
+  "moving walkway": 15
+ }
+}

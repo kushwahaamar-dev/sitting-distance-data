@@ -1,0 +1,212 @@
+{
+ "id": "nantes",
+ "name": {
+  "local": "Nantes",
+  "en": "Nantes"
+ },
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "box": {
+  "west": -1.613,
+  "south": 47.182,
+  "east": -1.493,
+  "north": 47.254
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4059/2872",
+   "bytes": 141271,
+   "gzip": 104405,
+   "brotli": 102953,
+   "seats": 133,
+   "places": 127,
+   "ways": 3579
+  },
+  {
+   "key": "13/4060/2872",
+   "bytes": 148491,
+   "gzip": 110354,
+   "brotli": 108861,
+   "seats": 297,
+   "places": 175,
+   "ways": 3849
+  },
+  {
+   "key": "13/4061/2872",
+   "bytes": 136460,
+   "gzip": 102448,
+   "brotli": 101018,
+   "seats": 243,
+   "places": 193,
+   "ways": 3506
+  },
+  {
+   "key": "13/4062/2872",
+   "bytes": 95516,
+   "gzip": 71376,
+   "brotli": 70193,
+   "seats": 78,
+   "places": 133,
+   "ways": 2208
+  },
+  {
+   "key": "13/4059/2873",
+   "bytes": 258214,
+   "gzip": 188600,
+   "brotli": 186905,
+   "seats": 417,
+   "places": 289,
+   "ways": 7166
+  },
+  {
+   "key": "13/4060/2873",
+   "bytes": 325079,
+   "gzip": 235943,
+   "brotli": 233737,
+   "seats": 861,
+   "places": 449,
+   "ways": 10131
+  },
+  {
+   "key": "13/4061/2873",
+   "bytes": 215592,
+   "gzip": 157539,
+   "brotli": 155830,
+   "seats": 549,
+   "places": 304,
+   "ways": 6228
+  },
+  {
+   "key": "13/4062/2873",
+   "bytes": 44391,
+   "gzip": 33522,
+   "brotli": 32851,
+   "seats": 49,
+   "places": 30,
+   "ways": 935
+  },
+  {
+   "key": "13/4059/2874",
+   "bytes": 154986,
+   "gzip": 115637,
+   "brotli": 114049,
+   "seats": 422,
+   "places": 247,
+   "ways": 3780
+  },
+  {
+   "key": "13/4060/2874",
+   "bytes": 337851,
+   "gzip": 248538,
+   "brotli": 245991,
+   "seats": 1526,
+   "places": 694,
+   "ways": 9729
+  },
+  {
+   "key": "13/4061/2874",
+   "bytes": 182364,
+   "gzip": 137199,
+   "brotli": 135771,
+   "seats": 727,
+   "places": 226,
+   "ways": 4663
+  },
+  {
+   "key": "13/4062/2874",
+   "bytes": 85231,
+   "gzip": 64084,
+   "brotli": 63050,
+   "seats": 38,
+   "places": 120,
+   "ways": 1958
+  },
+  {
+   "key": "13/4059/2875",
+   "bytes": 88632,
+   "gzip": 66882,
+   "brotli": 65970,
+   "seats": 74,
+   "places": 112,
+   "ways": 2055
+  },
+  {
+   "key": "13/4060/2875",
+   "bytes": 170830,
+   "gzip": 126724,
+   "brotli": 125059,
+   "seats": 248,
+   "places": 211,
+   "ways": 4357
+  },
+  {
+   "key": "13/4061/2875",
+   "bytes": 104535,
+   "gzip": 77758,
+   "brotli": 76647,
+   "seats": 134,
+   "places": 145,
+   "ways": 2288
+  },
+  {
+   "key": "13/4062/2875",
+   "bytes": 111021,
+   "gzip": 82804,
+   "brotli": 81705,
+   "seats": 113,
+   "places": 141,
+   "ways": 2976
+  }
+ ],
+ "seats": {
+  "kept": 5909,
+  "fromOsm": 5909,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 164,
+   "same stop twice": 188,
+   "no way near": 230,
+   "access": 21,
+   "next to a bench": 103,
+   "blocked": 63,
+   "other level": 6,
+   "disused": 7,
+   "level": 10
+  }
+ },
+ "places": {
+  "kept": 3596,
+  "dropped": {
+   "disused": 126,
+   "indoor": 45,
+   "blocked": 10,
+   "access": 44,
+   "level": 42,
+   "no path in park": 51,
+   "no way near": 12
+  }
+ },
+ "waysDropped": {
+  "cars only": 113,
+  "foot not allowed": 1194,
+  "main road without a pavement": 144,
+  "driveway": 781,
+  "cycle path": 727,
+  "area": 52,
+  "access": 2678,
+  "indoor": 348,
+  "road tunnel": 97,
+  "bridleway": 14,
+  "moving walkway": 22
+ }
+}

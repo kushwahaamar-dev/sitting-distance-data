@@ -1,0 +1,163 @@
+{
+ "id": "brighton",
+ "name": {
+  "local": "Brighton",
+  "en": "Brighton"
+ },
+ "country": "GB",
+ "tz": "Europe/London",
+ "box": {
+  "west": -0.204,
+  "south": 50.812,
+  "east": -0.076,
+  "north": 50.858
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4091/2747",
+   "bytes": 27882,
+   "gzip": 21211,
+   "brotli": 20739,
+   "seats": 6,
+   "places": 71,
+   "ways": 574
+  },
+  {
+   "key": "13/4092/2747",
+   "bytes": 58547,
+   "gzip": 44325,
+   "brotli": 43499,
+   "seats": 51,
+   "places": 146,
+   "ways": 1247
+  },
+  {
+   "key": "13/4093/2747",
+   "bytes": 117039,
+   "gzip": 86401,
+   "brotli": 85333,
+   "seats": 78,
+   "places": 132,
+   "ways": 2477
+  },
+  {
+   "key": "13/4094/2747",
+   "bytes": 41748,
+   "gzip": 31022,
+   "brotli": 30433,
+   "seats": 55,
+   "places": 29,
+   "ways": 1397
+  },
+  {
+   "key": "13/4091/2748",
+   "bytes": 79381,
+   "gzip": 59705,
+   "brotli": 58610,
+   "seats": 144,
+   "places": 355,
+   "ways": 1989
+  },
+  {
+   "key": "13/4092/2748",
+   "bytes": 171254,
+   "gzip": 126657,
+   "brotli": 124189,
+   "seats": 532,
+   "places": 780,
+   "ways": 4529
+  },
+  {
+   "key": "13/4093/2748",
+   "bytes": 207198,
+   "gzip": 151386,
+   "brotli": 149331,
+   "seats": 145,
+   "places": 294,
+   "ways": 3915
+  },
+  {
+   "key": "13/4094/2748",
+   "bytes": 54567,
+   "gzip": 39448,
+   "brotli": 38826,
+   "seats": 25,
+   "places": 86,
+   "ways": 574
+  },
+  {
+   "key": "13/4092/2749",
+   "bytes": 13639,
+   "gzip": 10449,
+   "brotli": 10178,
+   "seats": 52,
+   "places": 12,
+   "ways": 406
+  },
+  {
+   "key": "13/4093/2749",
+   "bytes": 49498,
+   "gzip": 38008,
+   "brotli": 37183,
+   "seats": 64,
+   "places": 124,
+   "ways": 1034
+  },
+  {
+   "key": "13/4094/2749",
+   "bytes": 35002,
+   "gzip": 26240,
+   "brotli": 25680,
+   "seats": 49,
+   "places": 81,
+   "ways": 587
+  }
+ ],
+ "seats": {
+  "kept": 1201,
+  "fromOsm": 1201,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "no way near": 60,
+   "next to a bench": 16,
+   "same stop twice": 47,
+   "blocked": 77,
+   "railway platform": 14,
+   "level": 3,
+   "access": 2,
+   "other level": 1
+  }
+ },
+ "places": {
+  "kept": 2110,
+  "dropped": {
+   "blocked": 21,
+   "no path in park": 47,
+   "access": 11,
+   "level": 10,
+   "no way near": 1,
+   "disused": 4
+  }
+ },
+ "waysDropped": {
+  "access": 3798,
+  "main road without a pavement": 66,
+  "cars only": 48,
+  "driveway": 947,
+  "bridleway": 26,
+  "foot not allowed": 95,
+  "indoor": 35,
+  "road tunnel": 37,
+  "area": 7
+ }
+}

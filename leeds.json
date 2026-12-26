@@ -1,0 +1,119 @@
+{
+ "id": "leeds",
+ "name": {
+  "local": "Leeds",
+  "en": "Leeds"
+ },
+ "country": "GB",
+ "tz": "Europe/London",
+ "box": {
+  "west": -1.595,
+  "south": 53.777,
+  "east": -1.503,
+  "north": 53.823
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4059/2637",
+   "bytes": 124846,
+   "gzip": 90837,
+   "brotli": 89285,
+   "seats": 103,
+   "places": 221,
+   "ways": 3135
+  },
+  {
+   "key": "13/4060/2637",
+   "bytes": 184613,
+   "gzip": 134286,
+   "brotli": 132414,
+   "seats": 134,
+   "places": 437,
+   "ways": 5240
+  },
+  {
+   "key": "13/4061/2637",
+   "bytes": 171159,
+   "gzip": 124553,
+   "brotli": 123109,
+   "seats": 69,
+   "places": 431,
+   "ways": 4640
+  },
+  {
+   "key": "13/4059/2638",
+   "bytes": 110043,
+   "gzip": 79375,
+   "brotli": 78155,
+   "seats": 42,
+   "places": 299,
+   "ways": 2898
+  },
+  {
+   "key": "13/4060/2638",
+   "bytes": 217342,
+   "gzip": 160749,
+   "brotli": 158772,
+   "seats": 321,
+   "places": 522,
+   "ways": 6460
+  },
+  {
+   "key": "13/4061/2638",
+   "bytes": 166864,
+   "gzip": 124744,
+   "brotli": 123097,
+   "seats": 83,
+   "places": 305,
+   "ways": 5003
+  }
+ ],
+ "seats": {
+  "kept": 752,
+  "fromOsm": 752,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 9,
+   "next to a bench": 6,
+   "no way near": 10,
+   "same stop twice": 29,
+   "level": 30,
+   "disused": 4,
+   "blocked": 3
+  }
+ },
+ "places": {
+  "kept": 2215,
+  "dropped": {
+   "blocked": 4,
+   "no way near": 2,
+   "no path in park": 23,
+   "level": 41,
+   "indoor": 3,
+   "disused": 6,
+   "access": 10
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 179,
+  "access": 2317,
+  "cars only": 36,
+  "foot not allowed": 622,
+  "driveway": 527,
+  "indoor": 108,
+  "road tunnel": 103,
+  "bridleway": 42,
+  "moving walkway": 4,
+  "area": 14
+ }
+}

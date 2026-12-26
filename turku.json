@@ -1,0 +1,209 @@
+{
+ "id": "turku",
+ "name": {
+  "local": "Turku",
+  "en": "Turku"
+ },
+ "country": "FI",
+ "tz": "Europe/Helsinki",
+ "box": {
+  "west": 22.194,
+  "south": 60.425,
+  "east": 22.34,
+  "north": 60.479
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4601/2356",
+   "bytes": 60750,
+   "gzip": 46873,
+   "brotli": 46178,
+   "seats": 25,
+   "places": 49,
+   "ways": 1318
+  },
+  {
+   "key": "13/4602/2356",
+   "bytes": 101069,
+   "gzip": 75546,
+   "brotli": 74568,
+   "seats": 109,
+   "places": 73,
+   "ways": 3053
+  },
+  {
+   "key": "13/4603/2356",
+   "bytes": 49084,
+   "gzip": 37698,
+   "brotli": 37015,
+   "seats": 20,
+   "places": 63,
+   "ways": 1103
+  },
+  {
+   "key": "13/4604/2356",
+   "bytes": 20087,
+   "gzip": 15439,
+   "brotli": 15140,
+   "seats": 0,
+   "places": 31,
+   "ways": 331
+  },
+  {
+   "key": "13/4601/2357",
+   "bytes": 87452,
+   "gzip": 67429,
+   "brotli": 66465,
+   "seats": 85,
+   "places": 118,
+   "ways": 2060
+  },
+  {
+   "key": "13/4602/2357",
+   "bytes": 120617,
+   "gzip": 92218,
+   "brotli": 91141,
+   "seats": 97,
+   "places": 140,
+   "ways": 3174
+  },
+  {
+   "key": "13/4603/2357",
+   "bytes": 134297,
+   "gzip": 102843,
+   "brotli": 101667,
+   "seats": 182,
+   "places": 133,
+   "ways": 3949
+  },
+  {
+   "key": "13/4604/2357",
+   "bytes": 58958,
+   "gzip": 45071,
+   "brotli": 44466,
+   "seats": 51,
+   "places": 58,
+   "ways": 1246
+  },
+  {
+   "key": "13/4601/2358",
+   "bytes": 78268,
+   "gzip": 60504,
+   "brotli": 59561,
+   "seats": 116,
+   "places": 83,
+   "ways": 2377
+  },
+  {
+   "key": "13/4602/2358",
+   "bytes": 246612,
+   "gzip": 184551,
+   "brotli": 182562,
+   "seats": 543,
+   "places": 425,
+   "ways": 8443
+  },
+  {
+   "key": "13/4603/2358",
+   "bytes": 152892,
+   "gzip": 116901,
+   "brotli": 115435,
+   "seats": 314,
+   "places": 205,
+   "ways": 4778
+  },
+  {
+   "key": "13/4604/2358",
+   "bytes": 83033,
+   "gzip": 63662,
+   "brotli": 62829,
+   "seats": 68,
+   "places": 73,
+   "ways": 2079
+  },
+  {
+   "key": "13/4601/2359",
+   "bytes": 52818,
+   "gzip": 40164,
+   "brotli": 39390,
+   "seats": 47,
+   "places": 73,
+   "ways": 1104
+  },
+  {
+   "key": "13/4602/2359",
+   "bytes": 81366,
+   "gzip": 62402,
+   "brotli": 61424,
+   "seats": 46,
+   "places": 125,
+   "ways": 1709
+  },
+  {
+   "key": "13/4603/2359",
+   "bytes": 88286,
+   "gzip": 67507,
+   "brotli": 66771,
+   "seats": 39,
+   "places": 101,
+   "ways": 2034
+  },
+  {
+   "key": "13/4604/2359",
+   "bytes": 55440,
+   "gzip": 42695,
+   "brotli": 41970,
+   "seats": 17,
+   "places": 62,
+   "ways": 1158
+  }
+ ],
+ "seats": {
+  "kept": 1759,
+  "fromOsm": 1759,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "same stop twice": 139,
+   "next to a bench": 7,
+   "blocked": 47,
+   "no way near": 41,
+   "access": 99,
+   "disused": 4,
+   "level": 6,
+   "railway platform": 2
+  }
+ },
+ "places": {
+  "kept": 1812,
+  "dropped": {
+   "level": 28,
+   "no way near": 8,
+   "access": 5,
+   "no path in park": 177,
+   "indoor": 4,
+   "disused": 4,
+   "blocked": 12
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1645,
+  "main road without a pavement": 3,
+  "driveway": 7115,
+  "access": 4770,
+  "road tunnel": 80,
+  "indoor": 193,
+  "moving walkway": 19,
+  "bridleway": 7,
+  "area": 37
+ }
+}

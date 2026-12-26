@@ -1,0 +1,175 @@
+{
+ "id": "turin",
+ "name": {
+  "local": "Torino",
+  "en": "Turin"
+ },
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "box": {
+  "west": 7.616,
+  "south": 45.029,
+  "east": 7.744,
+  "north": 45.111
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4269/2943",
+   "bytes": 77307,
+   "gzip": 59881,
+   "brotli": 59043,
+   "seats": 53,
+   "places": 177,
+   "ways": 2237
+  },
+  {
+   "key": "13/4270/2943",
+   "bytes": 123365,
+   "gzip": 96130,
+   "brotli": 94809,
+   "seats": 155,
+   "places": 449,
+   "ways": 3485
+  },
+  {
+   "key": "13/4271/2943",
+   "bytes": 106774,
+   "gzip": 81640,
+   "brotli": 80623,
+   "seats": 183,
+   "places": 342,
+   "ways": 2908
+  },
+  {
+   "key": "13/4272/2943",
+   "bytes": 58653,
+   "gzip": 44937,
+   "brotli": 44136,
+   "seats": 60,
+   "places": 124,
+   "ways": 1384
+  },
+  {
+   "key": "13/4269/2944",
+   "bytes": 137205,
+   "gzip": 105172,
+   "brotli": 103510,
+   "seats": 478,
+   "places": 689,
+   "ways": 3438
+  },
+  {
+   "key": "13/4270/2944",
+   "bytes": 290349,
+   "gzip": 219232,
+   "brotli": 216979,
+   "seats": 718,
+   "places": 1474,
+   "ways": 8401
+  },
+  {
+   "key": "13/4271/2944",
+   "bytes": 150825,
+   "gzip": 115427,
+   "brotli": 113859,
+   "seats": 289,
+   "places": 632,
+   "ways": 3926
+  },
+  {
+   "key": "13/4272/2944",
+   "bytes": 41563,
+   "gzip": 30400,
+   "brotli": 29744,
+   "seats": 12,
+   "places": 56,
+   "ways": 555
+  },
+  {
+   "key": "13/4269/2945",
+   "bytes": 117870,
+   "gzip": 91721,
+   "brotli": 90137,
+   "seats": 390,
+   "places": 494,
+   "ways": 3000
+  },
+  {
+   "key": "13/4270/2945",
+   "bytes": 191669,
+   "gzip": 146569,
+   "brotli": 144437,
+   "seats": 633,
+   "places": 827,
+   "ways": 4612
+  },
+  {
+   "key": "13/4271/2945",
+   "bytes": 70517,
+   "gzip": 51990,
+   "brotli": 51221,
+   "seats": 86,
+   "places": 156,
+   "ways": 1010
+  },
+  {
+   "key": "13/4272/2945",
+   "bytes": 45632,
+   "gzip": 33603,
+   "brotli": 32835,
+   "seats": 20,
+   "places": 43,
+   "ways": 787
+  }
+ ],
+ "seats": {
+  "kept": 3077,
+  "fromOsm": 3077,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "no way near": 111,
+   "disused": 5,
+   "railway platform": 32,
+   "next to a bench": 22,
+   "same stop twice": 15,
+   "blocked": 12,
+   "level": 25,
+   "indoor": 4
+  }
+ },
+ "places": {
+  "kept": 5463,
+  "dropped": {
+   "no way near": 29,
+   "level": 36,
+   "no path in park": 145,
+   "disused": 12,
+   "blocked": 16,
+   "access": 17,
+   "indoor": 23,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1551,
+  "main road without a pavement": 200,
+  "access": 2406,
+  "cycle path": 459,
+  "bridleway": 1,
+  "road tunnel": 114,
+  "driveway": 657,
+  "moving walkway": 30,
+  "area": 4,
+  "indoor": 267
+ }
+}

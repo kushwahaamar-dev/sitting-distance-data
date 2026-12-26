@@ -1,0 +1,199 @@
+{
+ "id": "vilnius",
+ "name": {
+  "local": "Vilnius",
+  "en": "Vilnius"
+ },
+ "country": "LT",
+ "tz": "Europe/Vilnius",
+ "box": {
+  "west": 25.202,
+  "south": 54.651,
+  "east": 25.358,
+  "north": 54.723
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4669/2602",
+   "bytes": 110056,
+   "gzip": 83755,
+   "brotli": 82779,
+   "seats": 308,
+   "places": 95,
+   "ways": 3136
+  },
+  {
+   "key": "13/4670/2602",
+   "bytes": 139499,
+   "gzip": 106361,
+   "brotli": 105663,
+   "seats": 211,
+   "places": 148,
+   "ways": 4405
+  },
+  {
+   "key": "13/4671/2602",
+   "bytes": 145614,
+   "gzip": 110436,
+   "brotli": 109269,
+   "seats": 440,
+   "places": 200,
+   "ways": 4691
+  },
+  {
+   "key": "13/4672/2602",
+   "bytes": 102562,
+   "gzip": 76929,
+   "brotli": 76001,
+   "seats": 104,
+   "places": 86,
+   "ways": 2433
+  },
+  {
+   "key": "13/4673/2602",
+   "bytes": 39035,
+   "gzip": 28332,
+   "brotli": 27810,
+   "seats": 9,
+   "places": 30,
+   "ways": 654
+  },
+  {
+   "key": "13/4669/2603",
+   "bytes": 111688,
+   "gzip": 84806,
+   "brotli": 83954,
+   "seats": 121,
+   "places": 99,
+   "ways": 3179
+  },
+  {
+   "key": "13/4670/2603",
+   "bytes": 103535,
+   "gzip": 80102,
+   "brotli": 78954,
+   "seats": 276,
+   "places": 158,
+   "ways": 2905
+  },
+  {
+   "key": "13/4671/2603",
+   "bytes": 170107,
+   "gzip": 129176,
+   "brotli": 127137,
+   "seats": 643,
+   "places": 428,
+   "ways": 5042
+  },
+  {
+   "key": "13/4672/2603",
+   "bytes": 69595,
+   "gzip": 52495,
+   "brotli": 51699,
+   "seats": 36,
+   "places": 35,
+   "ways": 1554
+  },
+  {
+   "key": "13/4673/2603",
+   "bytes": 44528,
+   "gzip": 33621,
+   "brotli": 32988,
+   "seats": 39,
+   "places": 38,
+   "ways": 849
+  },
+  {
+   "key": "13/4669/2604",
+   "bytes": 55252,
+   "gzip": 41896,
+   "brotli": 41327,
+   "seats": 49,
+   "places": 56,
+   "ways": 1500
+  },
+  {
+   "key": "13/4670/2604",
+   "bytes": 67604,
+   "gzip": 51680,
+   "brotli": 50887,
+   "seats": 70,
+   "places": 78,
+   "ways": 1820
+  },
+  {
+   "key": "13/4671/2604",
+   "bytes": 80512,
+   "gzip": 61725,
+   "brotli": 60638,
+   "seats": 126,
+   "places": 151,
+   "ways": 2169
+  },
+  {
+   "key": "13/4672/2604",
+   "bytes": 37612,
+   "gzip": 28236,
+   "brotli": 27646,
+   "seats": 11,
+   "places": 45,
+   "ways": 647
+  },
+  {
+   "key": "13/4673/2604",
+   "bytes": 21203,
+   "gzip": 16003,
+   "brotli": 15672,
+   "seats": 11,
+   "places": 25,
+   "ways": 416
+  }
+ ],
+ "seats": {
+  "kept": 2454,
+  "fromOsm": 2454,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "next to a bench": 12,
+   "no way near": 65,
+   "blocked": 24,
+   "access": 2,
+   "level": 5,
+   "same stop twice": 3,
+   "railway platform": 6,
+   "other level": 1
+  }
+ },
+ "places": {
+  "kept": 1672,
+  "dropped": {
+   "level": 57,
+   "no way near": 25,
+   "indoor": 3,
+   "access": 7,
+   "blocked": 8,
+   "no path in park": 11
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 1091,
+  "driveway": 13863,
+  "cycle path": 81,
+  "main road without a pavement": 60,
+  "road tunnel": 169,
+  "access": 894,
+  "indoor": 58,
+  "bridleway": 2,
+  "area": 3
+ }
+}

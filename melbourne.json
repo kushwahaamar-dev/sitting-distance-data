@@ -1,0 +1,260 @@
+{
+ "id": "melbourne",
+ "name": {
+  "local": "Melbourne",
+  "en": "Melbourne"
+ },
+ "country": "AU",
+ "tz": "Australia/Melbourne",
+ "box": {
+  "west": 144.88,
+  "south": -37.88,
+  "east": 145.05,
+  "north": -37.77
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  },
+  {
+   "name": "City of Melbourne",
+   "licence": "CC BY 4.0",
+   "url": "https://data.melbourne.vic.gov.au/explore/dataset/street-furniture-including-bollards-bicycle-rails-bins-drinking-fountains-horse-/",
+   "date": "2026-12-24"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/7392/5025",
+   "bytes": 170342,
+   "gzip": 124902,
+   "brotli": 123601,
+   "seats": 109,
+   "places": 257,
+   "ways": 3614
+  },
+  {
+   "key": "13/7393/5025",
+   "bytes": 250307,
+   "gzip": 185864,
+   "brotli": 184739,
+   "seats": 344,
+   "places": 546,
+   "ways": 5992
+  },
+  {
+   "key": "13/7394/5025",
+   "bytes": 304981,
+   "gzip": 225508,
+   "brotli": 223500,
+   "seats": 496,
+   "places": 688,
+   "ways": 7777
+  },
+  {
+   "key": "13/7395/5025",
+   "bytes": 268596,
+   "gzip": 203359,
+   "brotli": 201363,
+   "seats": 342,
+   "places": 635,
+   "ways": 6933
+  },
+  {
+   "key": "13/7396/5025",
+   "bytes": 180904,
+   "gzip": 137315,
+   "brotli": 135462,
+   "seats": 220,
+   "places": 300,
+   "ways": 4211
+  },
+  {
+   "key": "13/7392/5026",
+   "bytes": 191776,
+   "gzip": 138013,
+   "brotli": 136574,
+   "seats": 158,
+   "places": 279,
+   "ways": 5780
+  },
+  {
+   "key": "13/7393/5026",
+   "bytes": 230009,
+   "gzip": 169883,
+   "brotli": 168229,
+   "seats": 590,
+   "places": 471,
+   "ways": 6530
+  },
+  {
+   "key": "13/7394/5026",
+   "bytes": 550789,
+   "gzip": 398286,
+   "brotli": 395372,
+   "seats": 2785,
+   "places": 1497,
+   "ways": 16659
+  },
+  {
+   "key": "13/7395/5026",
+   "bytes": 348142,
+   "gzip": 262833,
+   "brotli": 260421,
+   "seats": 658,
+   "places": 691,
+   "ways": 9535
+  },
+  {
+   "key": "13/7396/5026",
+   "bytes": 195532,
+   "gzip": 145796,
+   "brotli": 144236,
+   "seats": 239,
+   "places": 386,
+   "ways": 4736
+  },
+  {
+   "key": "13/7392/5027",
+   "bytes": 147461,
+   "gzip": 109430,
+   "brotli": 108197,
+   "seats": 67,
+   "places": 305,
+   "ways": 3395
+  },
+  {
+   "key": "13/7393/5027",
+   "bytes": 101583,
+   "gzip": 76266,
+   "brotli": 75433,
+   "seats": 112,
+   "places": 117,
+   "ways": 2269
+  },
+  {
+   "key": "13/7394/5027",
+   "bytes": 243727,
+   "gzip": 182467,
+   "brotli": 180474,
+   "seats": 639,
+   "places": 556,
+   "ways": 6686
+  },
+  {
+   "key": "13/7395/5027",
+   "bytes": 298164,
+   "gzip": 217770,
+   "brotli": 215666,
+   "seats": 648,
+   "places": 590,
+   "ways": 8825
+  },
+  {
+   "key": "13/7396/5027",
+   "bytes": 192702,
+   "gzip": 143235,
+   "brotli": 141966,
+   "seats": 230,
+   "places": 408,
+   "ways": 5139
+  },
+  {
+   "key": "13/7392/5028",
+   "bytes": 35268,
+   "gzip": 26655,
+   "brotli": 26222,
+   "seats": 22,
+   "places": 16,
+   "ways": 603
+  },
+  {
+   "key": "13/7393/5028",
+   "bytes": 39694,
+   "gzip": 30164,
+   "brotli": 29627,
+   "seats": 41,
+   "places": 83,
+   "ways": 831
+  },
+  {
+   "key": "13/7394/5028",
+   "bytes": 25331,
+   "gzip": 19977,
+   "brotli": 19503,
+   "seats": 10,
+   "places": 40,
+   "ways": 644
+  },
+  {
+   "key": "13/7395/5028",
+   "bytes": 203665,
+   "gzip": 150915,
+   "brotli": 149692,
+   "seats": 138,
+   "places": 514,
+   "ways": 5489
+  },
+  {
+   "key": "13/7396/5028",
+   "bytes": 201732,
+   "gzip": 148563,
+   "brotli": 147478,
+   "seats": 235,
+   "places": 452,
+   "ways": 5786
+  }
+ ],
+ "seats": {
+  "kept": 8083,
+  "fromOsm": 5713,
+  "fromLists": {
+   "melbourne": 3646
+  },
+  "merged": 1276,
+  "dropped": {
+   "railway platform": 441,
+   "same stop twice": 56,
+   "next to a bench": 85,
+   "no way near": 296,
+   "blocked": 62,
+   "level": 93,
+   "melbourne: no way near": 109,
+   "other level": 10,
+   "disused": 2,
+   "indoor": 5,
+   "melbourne: blocked": 19,
+   "melbourne: other level": 3
+  }
+ },
+ "places": {
+  "kept": 8831,
+  "dropped": {
+   "indoor": 12,
+   "no path in park": 340,
+   "access": 26,
+   "blocked": 46,
+   "no way near": 34,
+   "level": 129,
+   "disused": 2,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 2222,
+  "main road without a pavement": 141,
+  "access": 3290,
+  "cycle path": 331,
+  "road tunnel": 180,
+  "indoor": 1079,
+  "driveway": 2641,
+  "bridleway": 16,
+  "moving walkway": 216,
+  "area": 1,
+  "cars only": 2
+ }
+}

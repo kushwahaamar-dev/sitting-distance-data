@@ -1,0 +1,232 @@
+{
+ "id": "thehague",
+ "name": {
+  "local": "Den Haag",
+  "en": "The Hague"
+ },
+ "country": "NL",
+ "tz": "Europe/Amsterdam",
+ "box": {
+  "west": 4.2,
+  "south": 52.03,
+  "east": 4.37,
+  "north": 52.12
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Basisregistratie Grootschalige Topografie, Kadaster",
+   "licence": "CC0 1.0",
+   "url": "https://api.pdok.nl/lv/bgt/ogc/v1",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4193/2701",
+   "bytes": 40636,
+   "gzip": 31499,
+   "brotli": 30894,
+   "seats": 183,
+   "places": 70,
+   "ways": 977
+  },
+  {
+   "key": "13/4194/2701",
+   "bytes": 44903,
+   "gzip": 33847,
+   "brotli": 33249,
+   "seats": 86,
+   "places": 7,
+   "ways": 784
+  },
+  {
+   "key": "13/4195/2701",
+   "bytes": 43288,
+   "gzip": 33205,
+   "brotli": 32551,
+   "seats": 81,
+   "places": 35,
+   "ways": 924
+  },
+  {
+   "key": "13/4192/2702",
+   "bytes": 29224,
+   "gzip": 22694,
+   "brotli": 22315,
+   "seats": 170,
+   "places": 25,
+   "ways": 623
+  },
+  {
+   "key": "13/4193/2702",
+   "bytes": 157340,
+   "gzip": 119831,
+   "brotli": 118120,
+   "seats": 1050,
+   "places": 357,
+   "ways": 3646
+  },
+  {
+   "key": "13/4194/2702",
+   "bytes": 147567,
+   "gzip": 112386,
+   "brotli": 110684,
+   "seats": 882,
+   "places": 268,
+   "ways": 3860
+  },
+  {
+   "key": "13/4195/2702",
+   "bytes": 190567,
+   "gzip": 146877,
+   "brotli": 145331,
+   "seats": 873,
+   "places": 140,
+   "ways": 5331
+  },
+  {
+   "key": "13/4191/2703",
+   "bytes": 13566,
+   "gzip": 10603,
+   "brotli": 10417,
+   "seats": 25,
+   "places": 3,
+   "ways": 335
+  },
+  {
+   "key": "13/4192/2703",
+   "bytes": 147419,
+   "gzip": 112989,
+   "brotli": 111599,
+   "seats": 715,
+   "places": 190,
+   "ways": 3939
+  },
+  {
+   "key": "13/4193/2703",
+   "bytes": 173012,
+   "gzip": 132344,
+   "brotli": 130702,
+   "seats": 1041,
+   "places": 568,
+   "ways": 4262
+  },
+  {
+   "key": "13/4194/2703",
+   "bytes": 240901,
+   "gzip": 179428,
+   "brotli": 177717,
+   "seats": 1318,
+   "places": 483,
+   "ways": 6238
+  },
+  {
+   "key": "13/4195/2703",
+   "bytes": 143551,
+   "gzip": 110996,
+   "brotli": 109700,
+   "seats": 536,
+   "places": 121,
+   "ways": 3973
+  },
+  {
+   "key": "13/4191/2704",
+   "bytes": 49847,
+   "gzip": 39006,
+   "brotli": 38202,
+   "seats": 152,
+   "places": 27,
+   "ways": 1246
+  },
+  {
+   "key": "13/4192/2704",
+   "bytes": 114427,
+   "gzip": 88333,
+   "brotli": 87293,
+   "seats": 505,
+   "places": 99,
+   "ways": 3144
+  },
+  {
+   "key": "13/4193/2704",
+   "bytes": 143848,
+   "gzip": 110172,
+   "brotli": 108946,
+   "seats": 687,
+   "places": 181,
+   "ways": 3948
+  },
+  {
+   "key": "13/4194/2704",
+   "bytes": 133539,
+   "gzip": 100639,
+   "brotli": 99608,
+   "seats": 807,
+   "places": 147,
+   "ways": 3406
+  },
+  {
+   "key": "13/4195/2704",
+   "bytes": 111946,
+   "gzip": 85241,
+   "brotli": 84286,
+   "seats": 427,
+   "places": 93,
+   "ways": 3243
+  }
+ ],
+ "seats": {
+  "kept": 9538,
+  "fromOsm": 4249,
+  "fromLists": {
+   "bgt": 8111
+  },
+  "merged": 2822,
+  "dropped": {
+   "railway platform": 361,
+   "next to a bench": 10,
+   "blocked": 164,
+   "bgt: blocked": 311,
+   "bgt: no way near": 1043,
+   "no way near": 356,
+   "access": 28,
+   "same stop twice": 19,
+   "other level": 13,
+   "level": 72,
+   "bgt: other level": 13,
+   "indoor": 2
+  }
+ },
+ "places": {
+  "kept": 2814,
+  "dropped": {
+   "indoor": 4,
+   "no way near": 6,
+   "no path in park": 42,
+   "access": 11,
+   "blocked": 19,
+   "disused": 1,
+   "level": 37,
+   "other level": 1
+  }
+ },
+ "waysDropped": {
+  "driveway": 1222,
+  "access": 4497,
+  "foot not allowed": 4598,
+  "bridleway": 118,
+  "indoor": 70,
+  "cars only": 7,
+  "main road without a pavement": 35,
+  "road tunnel": 96,
+  "moving walkway": 10,
+  "area": 1
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "id": "nottingham",
+ "name": {
+  "local": "Nottingham",
+  "en": "Nottingham"
+ },
+ "country": "GB",
+ "tz": "Europe/London",
+ "box": {
+  "west": -1.217,
+  "south": 52.919,
+  "east": -1.083,
+  "north": 52.991
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4068/2668",
+   "bytes": 106643,
+   "gzip": 80730,
+   "brotli": 79889,
+   "seats": 58,
+   "places": 215,
+   "ways": 3249
+  },
+  {
+   "key": "13/4069/2668",
+   "bytes": 143206,
+   "gzip": 108040,
+   "brotli": 106571,
+   "seats": 45,
+   "places": 286,
+   "ways": 4223
+  },
+  {
+   "key": "13/4070/2668",
+   "bytes": 96785,
+   "gzip": 73315,
+   "brotli": 72018,
+   "seats": 72,
+   "places": 276,
+   "ways": 2463
+  },
+  {
+   "key": "13/4071/2668",
+   "bytes": 23951,
+   "gzip": 18418,
+   "brotli": 17993,
+   "seats": 43,
+   "places": 35,
+   "ways": 411
+  },
+  {
+   "key": "13/4068/2669",
+   "bytes": 95782,
+   "gzip": 72731,
+   "brotli": 71635,
+   "seats": 29,
+   "places": 307,
+   "ways": 2389
+  },
+  {
+   "key": "13/4069/2669",
+   "bytes": 132417,
+   "gzip": 100452,
+   "brotli": 98849,
+   "seats": 127,
+   "places": 462,
+   "ways": 3496
+  },
+  {
+   "key": "13/4070/2669",
+   "bytes": 101877,
+   "gzip": 77037,
+   "brotli": 75793,
+   "seats": 71,
+   "places": 303,
+   "ways": 2697
+  },
+  {
+   "key": "13/4071/2669",
+   "bytes": 76691,
+   "gzip": 58484,
+   "brotli": 57397,
+   "seats": 47,
+   "places": 199,
+   "ways": 1909
+  },
+  {
+   "key": "13/4068/2670",
+   "bytes": 126064,
+   "gzip": 96175,
+   "brotli": 94933,
+   "seats": 363,
+   "places": 226,
+   "ways": 3391
+  },
+  {
+   "key": "13/4069/2670",
+   "bytes": 258377,
+   "gzip": 195806,
+   "brotli": 193265,
+   "seats": 446,
+   "places": 613,
+   "ways": 7821
+  },
+  {
+   "key": "13/4070/2670",
+   "bytes": 174383,
+   "gzip": 134351,
+   "brotli": 132728,
+   "seats": 171,
+   "places": 282,
+   "ways": 4809
+  },
+  {
+   "key": "13/4071/2670",
+   "bytes": 60585,
+   "gzip": 46699,
+   "brotli": 46130,
+   "seats": 58,
+   "places": 68,
+   "ways": 1603
+  },
+  {
+   "key": "13/4068/2671",
+   "bytes": 93281,
+   "gzip": 72002,
+   "brotli": 70920,
+   "seats": 73,
+   "places": 218,
+   "ways": 2407
+  },
+  {
+   "key": "13/4069/2671",
+   "bytes": 113496,
+   "gzip": 87048,
+   "brotli": 85970,
+   "seats": 48,
+   "places": 176,
+   "ways": 2976
+  },
+  {
+   "key": "13/4070/2671",
+   "bytes": 122688,
+   "gzip": 94638,
+   "brotli": 93521,
+   "seats": 99,
+   "places": 246,
+   "ways": 3115
+  },
+  {
+   "key": "13/4071/2671",
+   "bytes": 15936,
+   "gzip": 12488,
+   "brotli": 12252,
+   "seats": 9,
+   "places": 12,
+   "ways": 366
+  }
+ ],
+ "seats": {
+  "kept": 1759,
+  "fromOsm": 1759,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 56,
+   "next to a bench": 7,
+   "same stop twice": 7,
+   "blocked": 31,
+   "no way near": 62,
+   "other level": 2,
+   "level": 18,
+   "disused": 1,
+   "access": 12
+  }
+ },
+ "places": {
+  "kept": 3924,
+  "dropped": {
+   "level": 71,
+   "no path in park": 23,
+   "disused": 8,
+   "no way near": 7,
+   "access": 19,
+   "blocked": 3,
+   "indoor": 7,
+   "other level": 2
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 246,
+  "main road without a pavement": 108,
+  "cars only": 118,
+  "access": 3402,
+  "road tunnel": 89,
+  "indoor": 148,
+  "driveway": 3774,
+  "area": 164,
+  "bridleway": 51,
+  "moving walkway": 12
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "id": "reykjavik",
+ "name": {
+  "local": "Reykjavík",
+  "en": "Reykjavík"
+ },
+ "country": "IS",
+ "tz": "Atlantic/Reykjavik",
+ "box": {
+  "west": -22.013,
+  "south": 64.113,
+  "east": -21.787,
+  "north": 64.167
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/3595/2176",
+   "bytes": 28957,
+   "gzip": 22260,
+   "brotli": 22080,
+   "seats": 32,
+   "places": 24,
+   "ways": 752
+  },
+  {
+   "key": "13/3596/2176",
+   "bytes": 38798,
+   "gzip": 30643,
+   "brotli": 30100,
+   "seats": 50,
+   "places": 49,
+   "ways": 1162
+  },
+  {
+   "key": "13/3597/2176",
+   "bytes": 7546,
+   "gzip": 6080,
+   "brotli": 5993,
+   "seats": 8,
+   "places": 3,
+   "ways": 169
+  },
+  {
+   "key": "13/3598/2176",
+   "bytes": 20625,
+   "gzip": 16161,
+   "brotli": 15881,
+   "seats": 22,
+   "places": 24,
+   "ways": 495
+  },
+  {
+   "key": "13/3599/2176",
+   "bytes": 13967,
+   "gzip": 10177,
+   "brotli": 10096,
+   "seats": 11,
+   "places": 3,
+   "ways": 185
+  },
+  {
+   "key": "13/3600/2176",
+   "bytes": 41381,
+   "gzip": 31072,
+   "brotli": 30685,
+   "seats": 45,
+   "places": 30,
+   "ways": 1014
+  },
+  {
+   "key": "13/3595/2177",
+   "bytes": 15220,
+   "gzip": 11994,
+   "brotli": 11807,
+   "seats": 4,
+   "places": 4,
+   "ways": 408
+  },
+  {
+   "key": "13/3596/2177",
+   "bytes": 103655,
+   "gzip": 80703,
+   "brotli": 79884,
+   "seats": 359,
+   "places": 135,
+   "ways": 3066
+  },
+  {
+   "key": "13/3597/2177",
+   "bytes": 127922,
+   "gzip": 99869,
+   "brotli": 98938,
+   "seats": 192,
+   "places": 163,
+   "ways": 3816
+  },
+  {
+   "key": "13/3598/2177",
+   "bytes": 98218,
+   "gzip": 76259,
+   "brotli": 75415,
+   "seats": 160,
+   "places": 90,
+   "ways": 2776
+  },
+  {
+   "key": "13/3599/2177",
+   "bytes": 43230,
+   "gzip": 33529,
+   "brotli": 33077,
+   "seats": 42,
+   "places": 31,
+   "ways": 1146
+  },
+  {
+   "key": "13/3600/2177",
+   "bytes": 67991,
+   "gzip": 51771,
+   "brotli": 51360,
+   "seats": 80,
+   "places": 42,
+   "ways": 1764
+  },
+  {
+   "key": "13/3595/2178",
+   "bytes": 2562,
+   "gzip": 2036,
+   "brotli": 2087,
+   "seats": 0,
+   "places": 1,
+   "ways": 31
+  },
+  {
+   "key": "13/3596/2178",
+   "bytes": 18688,
+   "gzip": 14630,
+   "brotli": 14376,
+   "seats": 18,
+   "places": 14,
+   "ways": 451
+  },
+  {
+   "key": "13/3597/2178",
+   "bytes": 92483,
+   "gzip": 72070,
+   "brotli": 71360,
+   "seats": 101,
+   "places": 80,
+   "ways": 2484
+  },
+  {
+   "key": "13/3598/2178",
+   "bytes": 98555,
+   "gzip": 76762,
+   "brotli": 75910,
+   "seats": 117,
+   "places": 85,
+   "ways": 2762
+  },
+  {
+   "key": "13/3599/2178",
+   "bytes": 73630,
+   "gzip": 56783,
+   "brotli": 56045,
+   "seats": 86,
+   "places": 62,
+   "ways": 2087
+  },
+  {
+   "key": "13/3600/2178",
+   "bytes": 58707,
+   "gzip": 44750,
+   "brotli": 44396,
+   "seats": 57,
+   "places": 33,
+   "ways": 1479
+  }
+ ],
+ "seats": {
+  "kept": 1384,
+  "fromOsm": 1384,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "no way near": 26,
+   "same stop twice": 15,
+   "next to a bench": 8,
+   "blocked": 4,
+   "other level": 1
+  }
+ },
+ "places": {
+  "kept": 873,
+  "dropped": {
+   "level": 7,
+   "access": 3,
+   "indoor": 1,
+   "blocked": 2,
+   "no path in park": 4,
+   "no way near": 1
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 2816,
+  "driveway": 404,
+  "access": 379,
+  "area": 1,
+  "bridleway": 39,
+  "road tunnel": 30,
+  "indoor": 13,
+  "main road without a pavement": 4
+ }
+}

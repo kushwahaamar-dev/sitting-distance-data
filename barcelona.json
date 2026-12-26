@@ -1,0 +1,241 @@
+{
+ "id": "barcelona",
+ "name": {
+  "local": "Barcelona",
+  "en": "Barcelona"
+ },
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "box": {
+  "west": 2.08,
+  "south": 41.34,
+  "east": 2.24,
+  "north": 41.46
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Ajuntament de Barcelona",
+   "licence": "CC BY 4.0",
+   "url": "https://opendata-ajuntament.barcelona.cat/data/en/dataset/infraestructures-inventari-bancs",
+   "date": "2026-10-01"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4143/3057",
+   "bytes": 129762,
+   "gzip": 93419,
+   "brotli": 91885,
+   "seats": 47,
+   "places": 227,
+   "ways": 2681
+  },
+  {
+   "key": "13/4144/3057",
+   "bytes": 77282,
+   "gzip": 54412,
+   "brotli": 53460,
+   "seats": 51,
+   "places": 13,
+   "ways": 730
+  },
+  {
+   "key": "13/4145/3057",
+   "bytes": 266001,
+   "gzip": 188350,
+   "brotli": 186141,
+   "seats": 1627,
+   "places": 443,
+   "ways": 6270
+  },
+  {
+   "key": "13/4146/3057",
+   "bytes": 248220,
+   "gzip": 176118,
+   "brotli": 173563,
+   "seats": 572,
+   "places": 752,
+   "ways": 6330
+  },
+  {
+   "key": "13/4143/3058",
+   "bytes": 107116,
+   "gzip": 74310,
+   "brotli": 73011,
+   "seats": 114,
+   "places": 125,
+   "ways": 1310
+  },
+  {
+   "key": "13/4144/3058",
+   "bytes": 361369,
+   "gzip": 256784,
+   "brotli": 253729,
+   "seats": 2230,
+   "places": 578,
+   "ways": 8791
+  },
+  {
+   "key": "13/4145/3058",
+   "bytes": 680229,
+   "gzip": 475150,
+   "brotli": 471447,
+   "seats": 7156,
+   "places": 1648,
+   "ways": 18187
+  },
+  {
+   "key": "13/4146/3058",
+   "bytes": 375422,
+   "gzip": 263626,
+   "brotli": 261165,
+   "seats": 3444,
+   "places": 867,
+   "ways": 11314
+  },
+  {
+   "key": "13/4143/3059",
+   "bytes": 189385,
+   "gzip": 137532,
+   "brotli": 135626,
+   "seats": 371,
+   "places": 239,
+   "ways": 4034
+  },
+  {
+   "key": "13/4144/3059",
+   "bytes": 592050,
+   "gzip": 419907,
+   "brotli": 416070,
+   "seats": 4962,
+   "places": 1833,
+   "ways": 16206
+  },
+  {
+   "key": "13/4145/3059",
+   "bytes": 678143,
+   "gzip": 474680,
+   "brotli": 471306,
+   "seats": 6325,
+   "places": 3131,
+   "ways": 19355
+  },
+  {
+   "key": "13/4146/3059",
+   "bytes": 135563,
+   "gzip": 97324,
+   "brotli": 95850,
+   "seats": 1653,
+   "places": 353,
+   "ways": 3881
+  },
+  {
+   "key": "13/4143/3060",
+   "bytes": 340716,
+   "gzip": 249068,
+   "brotli": 247127,
+   "seats": 170,
+   "places": 733,
+   "ways": 10394
+  },
+  {
+   "key": "13/4144/3060",
+   "bytes": 470627,
+   "gzip": 339235,
+   "brotli": 335931,
+   "seats": 2873,
+   "places": 1219,
+   "ways": 13353
+  },
+  {
+   "key": "13/4145/3060",
+   "bytes": 181029,
+   "gzip": 132589,
+   "brotli": 130757,
+   "seats": 1078,
+   "places": 393,
+   "ways": 5691
+  },
+  {
+   "key": "13/4143/3061",
+   "bytes": 262706,
+   "gzip": 177696,
+   "brotli": 175267,
+   "seats": 2177,
+   "places": 253,
+   "ways": 7887
+  },
+  {
+   "key": "13/4144/3061",
+   "bytes": 63939,
+   "gzip": 47944,
+   "brotli": 47403,
+   "seats": 39,
+   "places": 80,
+   "ways": 2051
+  },
+  {
+   "key": "13/4145/3061",
+   "bytes": 523,
+   "gzip": 470,
+   "brotli": 432,
+   "seats": 0,
+   "places": 1,
+   "ways": 19
+  }
+ ],
+ "seats": {
+  "kept": 34889,
+  "fromOsm": 9490,
+  "fromLists": {
+   "barcelona": 27383
+  },
+  "merged": 1984,
+  "dropped": {
+   "railway platform": 109,
+   "no way near": 338,
+   "barcelona: no way near": 1240,
+   "indoor": 116,
+   "same stop twice": 51,
+   "next to a bench": 37,
+   "barcelona: blocked": 341,
+   "level": 76,
+   "blocked": 200,
+   "barcelona: other level": 7,
+   "other level": 10,
+   "access": 3,
+   "disused": 2
+  }
+ },
+ "places": {
+  "kept": 12888,
+  "dropped": {
+   "blocked": 39,
+   "no path in park": 344,
+   "no way near": 55,
+   "level": 185,
+   "indoor": 72,
+   "disused": 9,
+   "access": 28
+  }
+ },
+ "waysDropped": {
+  "access": 3733,
+  "foot not allowed": 3842,
+  "main road without a pavement": 55,
+  "road tunnel": 255,
+  "cycle path": 5149,
+  "driveway": 378,
+  "moving walkway": 463,
+  "area": 6,
+  "indoor": 1368,
+  "cars only": 3
+ }
+}

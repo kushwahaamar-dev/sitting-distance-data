@@ -1,0 +1,219 @@
+{
+ "id": "york",
+ "name": {
+  "local": "York",
+  "en": "York"
+ },
+ "country": "GB",
+ "tz": "Europe/London",
+ "box": {
+  "west": -1.15,
+  "south": 53.93,
+  "east": -1.03,
+  "north": 53.99
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "City of York Council",
+   "licence": "Open Government Licence v2.0",
+   "url": "https://data.yorkopendata.org/dataset/seats",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4069/2630",
+   "bytes": 10328,
+   "gzip": 8140,
+   "brotli": 7924,
+   "seats": 19,
+   "places": 13,
+   "ways": 212
+  },
+  {
+   "key": "13/4070/2630",
+   "bytes": 45027,
+   "gzip": 34983,
+   "brotli": 34182,
+   "seats": 80,
+   "places": 65,
+   "ways": 1184
+  },
+  {
+   "key": "13/4071/2630",
+   "bytes": 73097,
+   "gzip": 56980,
+   "brotli": 55874,
+   "seats": 67,
+   "places": 106,
+   "ways": 1863
+  },
+  {
+   "key": "13/4072/2630",
+   "bytes": 32299,
+   "gzip": 25559,
+   "brotli": 25167,
+   "seats": 50,
+   "places": 43,
+   "ways": 839
+  },
+  {
+   "key": "13/4069/2631",
+   "bytes": 17421,
+   "gzip": 13687,
+   "brotli": 13375,
+   "seats": 25,
+   "places": 18,
+   "ways": 385
+  },
+  {
+   "key": "13/4070/2631",
+   "bytes": 87243,
+   "gzip": 66815,
+   "brotli": 65716,
+   "seats": 183,
+   "places": 138,
+   "ways": 2215
+  },
+  {
+   "key": "13/4071/2631",
+   "bytes": 187424,
+   "gzip": 142950,
+   "brotli": 140751,
+   "seats": 550,
+   "places": 488,
+   "ways": 5071
+  },
+  {
+   "key": "13/4072/2631",
+   "bytes": 48398,
+   "gzip": 37695,
+   "brotli": 36811,
+   "seats": 49,
+   "places": 92,
+   "ways": 1125
+  },
+  {
+   "key": "13/4069/2632",
+   "bytes": 10479,
+   "gzip": 8120,
+   "brotli": 7980,
+   "seats": 0,
+   "places": 2,
+   "ways": 197
+  },
+  {
+   "key": "13/4070/2632",
+   "bytes": 90325,
+   "gzip": 68784,
+   "brotli": 67540,
+   "seats": 219,
+   "places": 215,
+   "ways": 2040
+  },
+  {
+   "key": "13/4071/2632",
+   "bytes": 136152,
+   "gzip": 104627,
+   "brotli": 103009,
+   "seats": 481,
+   "places": 194,
+   "ways": 3719
+  },
+  {
+   "key": "13/4072/2632",
+   "bytes": 76877,
+   "gzip": 59083,
+   "brotli": 58093,
+   "seats": 303,
+   "places": 79,
+   "ways": 2090
+  },
+  {
+   "key": "13/4069/2633",
+   "bytes": 20128,
+   "gzip": 15816,
+   "brotli": 15428,
+   "seats": 16,
+   "places": 15,
+   "ways": 455
+  },
+  {
+   "key": "13/4070/2633",
+   "bytes": 28002,
+   "gzip": 21768,
+   "brotli": 21292,
+   "seats": 32,
+   "places": 42,
+   "ways": 617
+  },
+  {
+   "key": "13/4071/2633",
+   "bytes": 26339,
+   "gzip": 20700,
+   "brotli": 20239,
+   "seats": 22,
+   "places": 46,
+   "ways": 626
+  },
+  {
+   "key": "13/4072/2633",
+   "bytes": 7209,
+   "gzip": 5692,
+   "brotli": 5589,
+   "seats": 0,
+   "places": 5,
+   "ways": 151
+  }
+ ],
+ "seats": {
+  "kept": 2096,
+  "fromOsm": 1514,
+  "fromLists": {
+   "york": 965
+  },
+  "merged": 383,
+  "dropped": {
+   "next to a bench": 22,
+   "blocked": 55,
+   "no way near": 34,
+   "york: no way near": 68,
+   "york: blocked": 56,
+   "disused": 6,
+   "railway platform": 13,
+   "same stop twice": 7,
+   "indoor": 1,
+   "access": 6,
+   "york: other level": 2
+  }
+ },
+ "places": {
+  "kept": 1561,
+  "dropped": {
+   "indoor": 10,
+   "blocked": 5,
+   "no path in park": 37,
+   "access": 17,
+   "no way near": 2,
+   "level": 23,
+   "disused": 10
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 216,
+  "foot not allowed": 261,
+  "cars only": 66,
+  "access": 1060,
+  "driveway": 1397,
+  "bridleway": 12,
+  "indoor": 71,
+  "road tunnel": 46
+ }
+}

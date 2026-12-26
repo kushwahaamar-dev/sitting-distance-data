@@ -1,0 +1,172 @@
+{
+ "id": "florence",
+ "name": {
+  "local": "Firenze",
+  "en": "Florence"
+ },
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "box": {
+  "west": 11.199,
+  "south": 43.738,
+  "east": 11.311,
+  "north": 43.802
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4350/2985",
+   "bytes": 138140,
+   "gzip": 105219,
+   "brotli": 104125,
+   "seats": 41,
+   "places": 256,
+   "ways": 3356
+  },
+  {
+   "key": "13/4351/2985",
+   "bytes": 329759,
+   "gzip": 246791,
+   "brotli": 244824,
+   "seats": 445,
+   "places": 724,
+   "ways": 9397
+  },
+  {
+   "key": "13/4352/2985",
+   "bytes": 273494,
+   "gzip": 199707,
+   "brotli": 197907,
+   "seats": 516,
+   "places": 809,
+   "ways": 8019
+  },
+  {
+   "key": "13/4353/2985",
+   "bytes": 74267,
+   "gzip": 56224,
+   "brotli": 55310,
+   "seats": 54,
+   "places": 101,
+   "ways": 1563
+  },
+  {
+   "key": "13/4350/2986",
+   "bytes": 130384,
+   "gzip": 98470,
+   "brotli": 97231,
+   "seats": 83,
+   "places": 260,
+   "ways": 3029
+  },
+  {
+   "key": "13/4351/2986",
+   "bytes": 124603,
+   "gzip": 92838,
+   "brotli": 91367,
+   "seats": 76,
+   "places": 279,
+   "ways": 3048
+  },
+  {
+   "key": "13/4352/2986",
+   "bytes": 180939,
+   "gzip": 133381,
+   "brotli": 131746,
+   "seats": 165,
+   "places": 466,
+   "ways": 4970
+  },
+  {
+   "key": "13/4353/2986",
+   "bytes": 102646,
+   "gzip": 78934,
+   "brotli": 78096,
+   "seats": 65,
+   "places": 163,
+   "ways": 2527
+  },
+  {
+   "key": "13/4350/2987",
+   "bytes": 42919,
+   "gzip": 31083,
+   "brotli": 30453,
+   "seats": 2,
+   "places": 17,
+   "ways": 444
+  },
+  {
+   "key": "13/4351/2987",
+   "bytes": 44214,
+   "gzip": 33185,
+   "brotli": 32467,
+   "seats": 5,
+   "places": 86,
+   "ways": 827
+  },
+  {
+   "key": "13/4352/2987",
+   "bytes": 31958,
+   "gzip": 23635,
+   "brotli": 23131,
+   "seats": 1,
+   "places": 49,
+   "ways": 469
+  },
+  {
+   "key": "13/4353/2987",
+   "bytes": 44495,
+   "gzip": 33707,
+   "brotli": 32973,
+   "seats": 12,
+   "places": 65,
+   "ways": 891
+  }
+ ],
+ "seats": {
+  "kept": 1465,
+  "fromOsm": 1465,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 22,
+   "same stop twice": 7,
+   "no way near": 79,
+   "level": 7,
+   "blocked": 29,
+   "other level": 7,
+   "next to a bench": 3
+  }
+ },
+ "places": {
+  "kept": 3275,
+  "dropped": {
+   "level": 27,
+   "blocked": 9,
+   "no path in park": 162,
+   "access": 15,
+   "no way near": 10,
+   "indoor": 85
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 350,
+  "access": 2138,
+  "main road without a pavement": 44,
+  "road tunnel": 170,
+  "area": 44,
+  "driveway": 578,
+  "cycle path": 471,
+  "bridleway": 14,
+  "indoor": 87,
+  "moving walkway": 5
+ }
+}

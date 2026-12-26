@@ -1,0 +1,117 @@
+{
+ "id": "nice",
+ "name": {
+  "local": "Nice",
+  "en": "Nice"
+ },
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "box": {
+  "west": 7.215,
+  "south": 43.677,
+  "east": 7.315,
+  "north": 43.723
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4260/2987",
+   "bytes": 73494,
+   "gzip": 52571,
+   "brotli": 51717,
+   "seats": 74,
+   "places": 288,
+   "ways": 926
+  },
+  {
+   "key": "13/4261/2987",
+   "bytes": 180454,
+   "gzip": 131790,
+   "brotli": 129614,
+   "seats": 359,
+   "places": 656,
+   "ways": 4122
+  },
+  {
+   "key": "13/4262/2987",
+   "bytes": 75695,
+   "gzip": 55650,
+   "brotli": 54635,
+   "seats": 43,
+   "places": 140,
+   "ways": 1239
+  },
+  {
+   "key": "13/4260/2988",
+   "bytes": 107231,
+   "gzip": 78789,
+   "brotli": 77434,
+   "seats": 352,
+   "places": 465,
+   "ways": 1885
+  },
+  {
+   "key": "13/4261/2988",
+   "bytes": 157440,
+   "gzip": 117172,
+   "brotli": 115060,
+   "seats": 427,
+   "places": 893,
+   "ways": 4109
+  },
+  {
+   "key": "13/4262/2988",
+   "bytes": 78950,
+   "gzip": 58775,
+   "brotli": 57728,
+   "seats": 171,
+   "places": 213,
+   "ways": 1502
+  }
+ ],
+ "seats": {
+  "kept": 1426,
+  "fromOsm": 1426,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "next to a bench": 131,
+   "same stop twice": 7,
+   "blocked": 120,
+   "railway platform": 61,
+   "no way near": 49,
+   "indoor": 1,
+   "level": 5
+  }
+ },
+ "places": {
+  "kept": 2655,
+  "dropped": {
+   "no path in park": 49,
+   "disused": 2,
+   "access": 9,
+   "blocked": 15,
+   "level": 20,
+   "no way near": 6,
+   "indoor": 3
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 275,
+  "access": 2507,
+  "driveway": 440,
+  "main road without a pavement": 14,
+  "cycle path": 184,
+  "road tunnel": 47,
+  "moving walkway": 23,
+  "indoor": 54
+ }
+}

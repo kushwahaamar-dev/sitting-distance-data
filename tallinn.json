@@ -1,0 +1,239 @@
+{
+ "id": "tallinn",
+ "name": {
+  "local": "Tallinn",
+  "en": "Tallinn"
+ },
+ "country": "EE",
+ "tz": "Europe/Tallinn",
+ "box": {
+  "west": 24.657,
+  "south": 59.405,
+  "east": 24.833,
+  "north": 59.469
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4657/2402",
+   "bytes": 3495,
+   "gzip": 2717,
+   "brotli": 2659,
+   "seats": 0,
+   "places": 0,
+   "ways": 69
+  },
+  {
+   "key": "13/4658/2402",
+   "bytes": 5746,
+   "gzip": 4435,
+   "brotli": 4357,
+   "seats": 19,
+   "places": 6,
+   "ways": 100
+  },
+  {
+   "key": "13/4660/2402",
+   "bytes": 4857,
+   "gzip": 3603,
+   "brotli": 3505,
+   "seats": 8,
+   "places": 0,
+   "ways": 200
+  },
+  {
+   "key": "13/4661/2402",
+   "bytes": 46963,
+   "gzip": 36195,
+   "brotli": 35595,
+   "seats": 125,
+   "places": 42,
+   "ways": 1128
+  },
+  {
+   "key": "13/4657/2403",
+   "bytes": 58336,
+   "gzip": 45002,
+   "brotli": 44325,
+   "seats": 324,
+   "places": 62,
+   "ways": 1553
+  },
+  {
+   "key": "13/4658/2403",
+   "bytes": 75751,
+   "gzip": 57956,
+   "brotli": 57051,
+   "seats": 368,
+   "places": 93,
+   "ways": 1882
+  },
+  {
+   "key": "13/4659/2403",
+   "bytes": 25311,
+   "gzip": 19479,
+   "brotli": 19092,
+   "seats": 71,
+   "places": 9,
+   "ways": 630
+  },
+  {
+   "key": "13/4660/2403",
+   "bytes": 49382,
+   "gzip": 37299,
+   "brotli": 36595,
+   "seats": 247,
+   "places": 36,
+   "ways": 1259
+  },
+  {
+   "key": "13/4661/2403",
+   "bytes": 130227,
+   "gzip": 96135,
+   "brotli": 95421,
+   "seats": 507,
+   "places": 56,
+   "ways": 2660
+  },
+  {
+   "key": "13/4657/2404",
+   "bytes": 55391,
+   "gzip": 42310,
+   "brotli": 41696,
+   "seats": 306,
+   "places": 42,
+   "ways": 1433
+  },
+  {
+   "key": "13/4658/2404",
+   "bytes": 172843,
+   "gzip": 130855,
+   "brotli": 129426,
+   "seats": 789,
+   "places": 214,
+   "ways": 4757
+  },
+  {
+   "key": "13/4659/2404",
+   "bytes": 233658,
+   "gzip": 176138,
+   "brotli": 174256,
+   "seats": 1332,
+   "places": 473,
+   "ways": 6505
+  },
+  {
+   "key": "13/4660/2404",
+   "bytes": 152979,
+   "gzip": 115757,
+   "brotli": 114687,
+   "seats": 656,
+   "places": 142,
+   "ways": 4199
+  },
+  {
+   "key": "13/4661/2404",
+   "bytes": 105841,
+   "gzip": 81997,
+   "brotli": 81526,
+   "seats": 315,
+   "places": 122,
+   "ways": 2764
+  },
+  {
+   "key": "13/4657/2405",
+   "bytes": 178339,
+   "gzip": 133960,
+   "brotli": 132735,
+   "seats": 517,
+   "places": 129,
+   "ways": 5590
+  },
+  {
+   "key": "13/4658/2405",
+   "bytes": 151460,
+   "gzip": 115433,
+   "brotli": 114328,
+   "seats": 510,
+   "places": 128,
+   "ways": 4414
+  },
+  {
+   "key": "13/4659/2405",
+   "bytes": 44094,
+   "gzip": 34355,
+   "brotli": 33916,
+   "seats": 135,
+   "places": 47,
+   "ways": 1195
+  },
+  {
+   "key": "13/4660/2405",
+   "bytes": 51450,
+   "gzip": 39444,
+   "brotli": 38738,
+   "seats": 209,
+   "places": 56,
+   "ways": 1436
+  },
+  {
+   "key": "13/4661/2405",
+   "bytes": 11000,
+   "gzip": 8566,
+   "brotli": 8417,
+   "seats": 11,
+   "places": 14,
+   "ways": 234
+  }
+ ],
+ "seats": {
+  "kept": 6449,
+  "fromOsm": 6449,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "blocked": 161,
+   "no way near": 172,
+   "next to a bench": 173,
+   "railway platform": 80,
+   "same stop twice": 124,
+   "other level": 5,
+   "level": 11,
+   "disused": 4,
+   "access": 12,
+   "indoor": 1
+  }
+ },
+ "places": {
+  "kept": 1671,
+  "dropped": {
+   "level": 79,
+   "no path in park": 10,
+   "access": 13,
+   "no way near": 10,
+   "indoor": 31,
+   "blocked": 12,
+   "disused": 1,
+   "other level": 6
+  }
+ },
+ "waysDropped": {
+  "foot not allowed": 2449,
+  "access": 1850,
+  "driveway": 4433,
+  "cycle path": 218,
+  "indoor": 175,
+  "road tunnel": 231,
+  "main road without a pavement": 18,
+  "area": 6,
+  "moving walkway": 14
+ }
+}

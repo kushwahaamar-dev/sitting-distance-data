@@ -1,0 +1,148 @@
+{
+ "id": "washington",
+ "name": {
+  "local": "Washington",
+  "en": "Washington"
+ },
+ "country": "US",
+ "tz": "America/New_York",
+ "box": {
+  "west": -77.08,
+  "south": 38.86,
+  "east": -76.97,
+  "north": 38.94
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/2342/3132",
+   "bytes": 267836,
+   "gzip": 195342,
+   "brotli": 193545,
+   "seats": 179,
+   "places": 326,
+   "ways": 7294
+  },
+  {
+   "key": "13/2343/3132",
+   "bytes": 326587,
+   "gzip": 237658,
+   "brotli": 236098,
+   "seats": 115,
+   "places": 529,
+   "ways": 9492
+  },
+  {
+   "key": "13/2344/3132",
+   "bytes": 138423,
+   "gzip": 100854,
+   "brotli": 100065,
+   "seats": 47,
+   "places": 238,
+   "ways": 4240
+  },
+  {
+   "key": "13/2342/3133",
+   "bytes": 345274,
+   "gzip": 248908,
+   "brotli": 246925,
+   "seats": 692,
+   "places": 645,
+   "ways": 11068
+  },
+  {
+   "key": "13/2343/3133",
+   "bytes": 480503,
+   "gzip": 346361,
+   "brotli": 343358,
+   "seats": 539,
+   "places": 979,
+   "ways": 16901
+  },
+  {
+   "key": "13/2344/3133",
+   "bytes": 250015,
+   "gzip": 180705,
+   "brotli": 179130,
+   "seats": 67,
+   "places": 276,
+   "ways": 7820
+  },
+  {
+   "key": "13/2342/3134",
+   "bytes": 41334,
+   "gzip": 30882,
+   "brotli": 30252,
+   "seats": 162,
+   "places": 26,
+   "ways": 1037
+  },
+  {
+   "key": "13/2343/3134",
+   "bytes": 250325,
+   "gzip": 181646,
+   "brotli": 179602,
+   "seats": 580,
+   "places": 364,
+   "ways": 8103
+  },
+  {
+   "key": "13/2344/3134",
+   "bytes": 231810,
+   "gzip": 167216,
+   "brotli": 165673,
+   "seats": 45,
+   "places": 364,
+   "ways": 6954
+  }
+ ],
+ "seats": {
+  "kept": 2426,
+  "fromOsm": 2426,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "indoor": 23,
+   "same stop twice": 12,
+   "blocked": 35,
+   "no way near": 90,
+   "level": 15,
+   "disused": 2,
+   "next to a bench": 4,
+   "railway platform": 1,
+   "other level": 27
+  }
+ },
+ "places": {
+  "kept": 3747,
+  "dropped": {
+   "blocked": 5,
+   "level": 67,
+   "no way near": 10,
+   "no path in park": 142,
+   "access": 32,
+   "disused": 4,
+   "indoor": 62
+  }
+ },
+ "waysDropped": {
+  "access": 2930,
+  "foot not allowed": 1843,
+  "driveway": 1215,
+  "cars only": 62,
+  "main road without a pavement": 241,
+  "road tunnel": 139,
+  "moving walkway": 35,
+  "indoor": 85,
+  "area": 2,
+  "bridleway": 1
+ }
+}

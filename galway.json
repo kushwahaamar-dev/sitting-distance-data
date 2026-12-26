@@ -1,0 +1,124 @@
+{
+ "id": "galway",
+ "name": {
+  "local": "Gaillimh",
+  "en": "Galway"
+ },
+ "country": "IE",
+ "tz": "Europe/Dublin",
+ "box": {
+  "west": -9.1,
+  "south": 53.249,
+  "east": -9.01,
+  "north": 53.295
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/3888/2657",
+   "bytes": 14538,
+   "gzip": 10787,
+   "brotli": 10585,
+   "seats": 0,
+   "places": 0,
+   "ways": 193
+  },
+  {
+   "key": "13/3889/2657",
+   "bytes": 79160,
+   "gzip": 60443,
+   "brotli": 59611,
+   "seats": 50,
+   "places": 64,
+   "ways": 1911
+  },
+  {
+   "key": "13/3890/2657",
+   "bytes": 98028,
+   "gzip": 74313,
+   "brotli": 73351,
+   "seats": 41,
+   "places": 155,
+   "ways": 2394
+  },
+  {
+   "key": "13/3888/2658",
+   "bytes": 86434,
+   "gzip": 64547,
+   "brotli": 63842,
+   "seats": 54,
+   "places": 84,
+   "ways": 1963
+  },
+  {
+   "key": "13/3889/2658",
+   "bytes": 137621,
+   "gzip": 103033,
+   "brotli": 101754,
+   "seats": 156,
+   "places": 218,
+   "ways": 3239
+  },
+  {
+   "key": "13/3890/2658",
+   "bytes": 50518,
+   "gzip": 39018,
+   "brotli": 38135,
+   "seats": 43,
+   "places": 125,
+   "ways": 1226
+  },
+  {
+   "key": "13/3888/2659",
+   "bytes": 590,
+   "gzip": 541,
+   "brotli": 489,
+   "seats": 3,
+   "places": 1,
+   "ways": 3
+  }
+ ],
+ "seats": {
+  "kept": 347,
+  "fromOsm": 347,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "same stop twice": 8,
+   "no way near": 24,
+   "blocked": 9,
+   "next to a bench": 3,
+   "level": 4,
+   "railway platform": 2
+  }
+ },
+ "places": {
+  "kept": 647,
+  "dropped": {
+   "blocked": 9,
+   "no way near": 1,
+   "indoor": 19,
+   "level": 7,
+   "access": 3,
+   "no path in park": 13
+  }
+ },
+ "waysDropped": {
+  "main road without a pavement": 11,
+  "access": 619,
+  "driveway": 3618,
+  "foot not allowed": 41,
+  "road tunnel": 14,
+  "area": 1,
+  "indoor": 25,
+  "cycle path": 174
+ }
+}

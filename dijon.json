@@ -1,0 +1,146 @@
+{
+ "id": "dijon",
+ "name": {
+  "local": "Dijon",
+  "en": "Dijon"
+ },
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "box": {
+  "west": 4.995,
+  "south": 47.295,
+  "east": 5.087,
+  "north": 47.349
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4209/2869",
+   "bytes": 68733,
+   "gzip": 51554,
+   "brotli": 50622,
+   "seats": 58,
+   "places": 83,
+   "ways": 1327
+  },
+  {
+   "key": "13/4210/2869",
+   "bytes": 139364,
+   "gzip": 104546,
+   "brotli": 103226,
+   "seats": 158,
+   "places": 177,
+   "ways": 3267
+  },
+  {
+   "key": "13/4211/2869",
+   "bytes": 49252,
+   "gzip": 37848,
+   "brotli": 37156,
+   "seats": 25,
+   "places": 34,
+   "ways": 1128
+  },
+  {
+   "key": "13/4209/2870",
+   "bytes": 99041,
+   "gzip": 73845,
+   "brotli": 72916,
+   "seats": 131,
+   "places": 123,
+   "ways": 1976
+  },
+  {
+   "key": "13/4210/2870",
+   "bytes": 244129,
+   "gzip": 178776,
+   "brotli": 176670,
+   "seats": 865,
+   "places": 669,
+   "ways": 6860
+  },
+  {
+   "key": "13/4211/2870",
+   "bytes": 155727,
+   "gzip": 116728,
+   "brotli": 115042,
+   "seats": 333,
+   "places": 288,
+   "ways": 3816
+  },
+  {
+   "key": "13/4209/2871",
+   "bytes": 70855,
+   "gzip": 53762,
+   "brotli": 52845,
+   "seats": 59,
+   "places": 69,
+   "ways": 1419
+  },
+  {
+   "key": "13/4210/2871",
+   "bytes": 99895,
+   "gzip": 76176,
+   "brotli": 75176,
+   "seats": 135,
+   "places": 162,
+   "ways": 2509
+  },
+  {
+   "key": "13/4211/2871",
+   "bytes": 70978,
+   "gzip": 54338,
+   "brotli": 53362,
+   "seats": 51,
+   "places": 79,
+   "ways": 1657
+  }
+ ],
+ "seats": {
+  "kept": 1815,
+  "fromOsm": 1815,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "blocked": 22,
+   "no way near": 65,
+   "railway platform": 51,
+   "next to a bench": 9,
+   "same stop twice": 15
+  }
+ },
+ "places": {
+  "kept": 1684,
+  "dropped": {
+   "blocked": 3,
+   "no path in park": 57,
+   "no way near": 10,
+   "indoor": 11,
+   "other level": 1,
+   "level": 8,
+   "access": 12,
+   "disused": 7
+  }
+ },
+ "waysDropped": {
+  "access": 1227,
+  "foot not allowed": 287,
+  "main road without a pavement": 81,
+  "cars only": 30,
+  "driveway": 305,
+  "cycle path": 317,
+  "area": 8,
+  "indoor": 68,
+  "road tunnel": 37,
+  "bridleway": 2,
+  "moving walkway": 3
+ }
+}

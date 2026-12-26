@@ -1,0 +1,176 @@
+{
+ "id": "bologna",
+ "name": {
+  "local": "Bologna",
+  "en": "Bologna"
+ },
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "box": {
+  "west": 11.286,
+  "south": 44.463,
+  "east": 11.4,
+  "north": 44.527
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4352/2962",
+   "bytes": 109135,
+   "gzip": 82636,
+   "brotli": 81898,
+   "seats": 152,
+   "places": 170,
+   "ways": 2658
+  },
+  {
+   "key": "13/4353/2962",
+   "bytes": 235887,
+   "gzip": 175188,
+   "brotli": 174010,
+   "seats": 370,
+   "places": 401,
+   "ways": 5472
+  },
+  {
+   "key": "13/4354/2962",
+   "bytes": 255923,
+   "gzip": 189783,
+   "brotli": 187856,
+   "seats": 357,
+   "places": 697,
+   "ways": 6967
+  },
+  {
+   "key": "13/4355/2962",
+   "bytes": 76618,
+   "gzip": 58121,
+   "brotli": 57290,
+   "seats": 46,
+   "places": 134,
+   "ways": 1953
+  },
+  {
+   "key": "13/4352/2963",
+   "bytes": 90187,
+   "gzip": 67821,
+   "brotli": 66764,
+   "seats": 81,
+   "places": 200,
+   "ways": 2203
+  },
+  {
+   "key": "13/4353/2963",
+   "bytes": 102876,
+   "gzip": 76902,
+   "brotli": 75757,
+   "seats": 237,
+   "places": 269,
+   "ways": 2428
+  },
+  {
+   "key": "13/4354/2963",
+   "bytes": 195485,
+   "gzip": 144222,
+   "brotli": 142230,
+   "seats": 444,
+   "places": 809,
+   "ways": 4797
+  },
+  {
+   "key": "13/4355/2963",
+   "bytes": 106628,
+   "gzip": 82070,
+   "brotli": 81040,
+   "seats": 120,
+   "places": 246,
+   "ways": 2717
+  },
+  {
+   "key": "13/4352/2964",
+   "bytes": 33717,
+   "gzip": 26122,
+   "brotli": 25694,
+   "seats": 15,
+   "places": 59,
+   "ways": 776
+  },
+  {
+   "key": "13/4353/2964",
+   "bytes": 15627,
+   "gzip": 11209,
+   "brotli": 10979,
+   "seats": 13,
+   "places": 43,
+   "ways": 149
+  },
+  {
+   "key": "13/4354/2964",
+   "bytes": 53886,
+   "gzip": 40521,
+   "brotli": 39765,
+   "seats": 66,
+   "places": 103,
+   "ways": 1105
+  },
+  {
+   "key": "13/4355/2964",
+   "bytes": 34797,
+   "gzip": 26634,
+   "brotli": 26063,
+   "seats": 23,
+   "places": 100,
+   "ways": 774
+  }
+ ],
+ "seats": {
+  "kept": 1924,
+  "fromOsm": 1924,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 22,
+   "blocked": 22,
+   "no way near": 80,
+   "level": 8,
+   "same stop twice": 11,
+   "other level": 2,
+   "indoor": 1,
+   "next to a bench": 4
+  }
+ },
+ "places": {
+  "kept": 3231,
+  "dropped": {
+   "no way near": 28,
+   "blocked": 20,
+   "no path in park": 117,
+   "access": 4,
+   "level": 11,
+   "indoor": 20,
+   "disused": 4,
+   "other level": 2
+  }
+ },
+ "waysDropped": {
+  "access": 3076,
+  "main road without a pavement": 56,
+  "foot not allowed": 364,
+  "cycle path": 627,
+  "road tunnel": 165,
+  "driveway": 1455,
+  "bridleway": 3,
+  "area": 17,
+  "indoor": 250,
+  "moving walkway": 47,
+  "cars only": 2
+ }
+}

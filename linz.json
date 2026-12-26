@@ -1,0 +1,174 @@
+{
+ "id": "linz",
+ "name": {
+  "local": "Linz",
+  "en": "Linz"
+ },
+ "country": "AT",
+ "tz": "Europe/Vienna",
+ "box": {
+  "west": 14.236,
+  "south": 48.273,
+  "east": 14.344,
+  "north": 48.337
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4419/2836",
+   "bytes": 37716,
+   "gzip": 27727,
+   "brotli": 27257,
+   "seats": 11,
+   "places": 3,
+   "ways": 507
+  },
+  {
+   "key": "13/4420/2836",
+   "bytes": 99795,
+   "gzip": 73992,
+   "brotli": 73202,
+   "seats": 55,
+   "places": 87,
+   "ways": 1684
+  },
+  {
+   "key": "13/4421/2836",
+   "bytes": 208361,
+   "gzip": 157248,
+   "brotli": 155706,
+   "seats": 324,
+   "places": 244,
+   "ways": 5619
+  },
+  {
+   "key": "13/4422/2836",
+   "bytes": 61124,
+   "gzip": 45410,
+   "brotli": 44875,
+   "seats": 24,
+   "places": 42,
+   "ways": 1218
+  },
+  {
+   "key": "13/4419/2837",
+   "bytes": 40895,
+   "gzip": 30371,
+   "brotli": 29891,
+   "seats": 19,
+   "places": 19,
+   "ways": 635
+  },
+  {
+   "key": "13/4420/2837",
+   "bytes": 163087,
+   "gzip": 122277,
+   "brotli": 121152,
+   "seats": 246,
+   "places": 176,
+   "ways": 3417
+  },
+  {
+   "key": "13/4421/2837",
+   "bytes": 309007,
+   "gzip": 228860,
+   "brotli": 226744,
+   "seats": 763,
+   "places": 653,
+   "ways": 9710
+  },
+  {
+   "key": "13/4422/2837",
+   "bytes": 52433,
+   "gzip": 39311,
+   "brotli": 38732,
+   "seats": 45,
+   "places": 29,
+   "ways": 918
+  },
+  {
+   "key": "13/4419/2838",
+   "bytes": 38765,
+   "gzip": 29932,
+   "brotli": 29310,
+   "seats": 18,
+   "places": 41,
+   "ways": 774
+  },
+  {
+   "key": "13/4420/2838",
+   "bytes": 137976,
+   "gzip": 106243,
+   "brotli": 104777,
+   "seats": 153,
+   "places": 210,
+   "ways": 3186
+  },
+  {
+   "key": "13/4421/2838",
+   "bytes": 175529,
+   "gzip": 132664,
+   "brotli": 131262,
+   "seats": 351,
+   "places": 220,
+   "ways": 4134
+  },
+  {
+   "key": "13/4422/2838",
+   "bytes": 56552,
+   "gzip": 42766,
+   "brotli": 42240,
+   "seats": 23,
+   "places": 62,
+   "ways": 1324
+  }
+ ],
+ "seats": {
+  "kept": 2032,
+  "fromOsm": 2032,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 34,
+   "disused": 1,
+   "no way near": 106,
+   "level": 12,
+   "same stop twice": 22,
+   "blocked": 38,
+   "next to a bench": 11,
+   "indoor": 2,
+   "access": 4
+  }
+ },
+ "places": {
+  "kept": 1786,
+  "dropped": {
+   "blocked": 18,
+   "level": 62,
+   "no way near": 8,
+   "access": 29,
+   "indoor": 11,
+   "no path in park": 32,
+   "disused": 2
+  }
+ },
+ "waysDropped": {
+  "access": 18258,
+  "foot not allowed": 760,
+  "main road without a pavement": 28,
+  "driveway": 1637,
+  "road tunnel": 166,
+  "indoor": 283,
+  "cycle path": 235,
+  "area": 4,
+  "moving walkway": 21
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "id": "portland",
+ "name": {
+  "local": "Portland",
+  "en": "Portland"
+ },
+ "country": "US",
+ "tz": "America/Los_Angeles",
+ "box": {
+  "west": -122.721,
+  "south": 45.479,
+  "east": -122.579,
+  "north": 45.561
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-25"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/1303/2928",
+   "bytes": 70313,
+   "gzip": 53033,
+   "brotli": 52269,
+   "seats": 24,
+   "places": 152,
+   "ways": 1824
+  },
+  {
+   "key": "13/1304/2928",
+   "bytes": 112553,
+   "gzip": 84196,
+   "brotli": 82991,
+   "seats": 161,
+   "places": 304,
+   "ways": 3081
+  },
+  {
+   "key": "13/1305/2928",
+   "bytes": 64964,
+   "gzip": 48462,
+   "brotli": 47655,
+   "seats": 52,
+   "places": 181,
+   "ways": 1526
+  },
+  {
+   "key": "13/1306/2928",
+   "bytes": 66538,
+   "gzip": 50020,
+   "brotli": 49429,
+   "seats": 43,
+   "places": 94,
+   "ways": 1765
+  },
+  {
+   "key": "13/1303/2929",
+   "bytes": 83928,
+   "gzip": 61511,
+   "brotli": 60499,
+   "seats": 90,
+   "places": 142,
+   "ways": 1684
+  },
+  {
+   "key": "13/1304/2929",
+   "bytes": 233020,
+   "gzip": 172692,
+   "brotli": 170614,
+   "seats": 385,
+   "places": 480,
+   "ways": 7525
+  },
+  {
+   "key": "13/1305/2929",
+   "bytes": 116965,
+   "gzip": 86628,
+   "brotli": 85268,
+   "seats": 116,
+   "places": 330,
+   "ways": 3121
+  },
+  {
+   "key": "13/1306/2929",
+   "bytes": 94463,
+   "gzip": 69763,
+   "brotli": 68676,
+   "seats": 68,
+   "places": 264,
+   "ways": 2536
+  },
+  {
+   "key": "13/1303/2930",
+   "bytes": 111220,
+   "gzip": 79135,
+   "brotli": 77645,
+   "seats": 64,
+   "places": 126,
+   "ways": 1929
+  },
+  {
+   "key": "13/1304/2930",
+   "bytes": 264473,
+   "gzip": 195758,
+   "brotli": 193588,
+   "seats": 662,
+   "places": 471,
+   "ways": 7933
+  },
+  {
+   "key": "13/1305/2930",
+   "bytes": 137476,
+   "gzip": 101252,
+   "brotli": 99734,
+   "seats": 137,
+   "places": 367,
+   "ways": 4350
+  },
+  {
+   "key": "13/1306/2930",
+   "bytes": 114496,
+   "gzip": 86432,
+   "brotli": 85331,
+   "seats": 122,
+   "places": 224,
+   "ways": 3495
+  },
+  {
+   "key": "13/1303/2931",
+   "bytes": 111121,
+   "gzip": 80584,
+   "brotli": 79196,
+   "seats": 106,
+   "places": 274,
+   "ways": 2655
+  },
+  {
+   "key": "13/1304/2931",
+   "bytes": 97808,
+   "gzip": 72001,
+   "brotli": 70894,
+   "seats": 64,
+   "places": 171,
+   "ways": 2183
+  },
+  {
+   "key": "13/1305/2931",
+   "bytes": 102818,
+   "gzip": 76600,
+   "brotli": 75704,
+   "seats": 66,
+   "places": 282,
+   "ways": 2685
+  },
+  {
+   "key": "13/1306/2931",
+   "bytes": 81601,
+   "gzip": 61854,
+   "brotli": 60748,
+   "seats": 50,
+   "places": 217,
+   "ways": 2192
+  }
+ ],
+ "seats": {
+  "kept": 2210,
+  "fromOsm": 2210,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "no way near": 108,
+   "disused": 1,
+   "railway platform": 96,
+   "same stop twice": 5,
+   "next to a bench": 11,
+   "other level": 2,
+   "level": 6,
+   "blocked": 11,
+   "access": 1
+  }
+ },
+ "places": {
+  "kept": 4079,
+  "dropped": {
+   "no path in park": 41,
+   "access": 17,
+   "indoor": 41,
+   "level": 20,
+   "disused": 6,
+   "no way near": 15,
+   "blocked": 6,
+   "other level": 2
+  }
+ },
+ "waysDropped": {
+  "access": 3852,
+  "driveway": 3315,
+  "main road without a pavement": 306,
+  "foot not allowed": 732,
+  "cars only": 20,
+  "road tunnel": 146,
+  "indoor": 37
+ }
+}

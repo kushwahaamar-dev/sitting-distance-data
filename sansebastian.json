@@ -1,0 +1,98 @@
+{
+ "id": "sansebastian",
+ "name": {
+  "local": "Donostia / San Sebastián",
+  "en": "San Sebastián"
+ },
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "box": {
+  "west": -2.018,
+  "south": 43.3,
+  "east": -1.944,
+  "north": 43.336
+ },
+ "made": "2026-12-26",
+ "sources": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "date": "2026-12-26"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "13/4050/2999",
+   "bytes": 7049,
+   "gzip": 5577,
+   "brotli": 5710,
+   "seats": 17,
+   "places": 5,
+   "ways": 204
+  },
+  {
+   "key": "13/4051/2999",
+   "bytes": 35397,
+   "gzip": 26095,
+   "brotli": 25539,
+   "seats": 7,
+   "places": 34,
+   "ways": 507
+  },
+  {
+   "key": "13/4050/3000",
+   "bytes": 204335,
+   "gzip": 151276,
+   "brotli": 148917,
+   "seats": 546,
+   "places": 663,
+   "ways": 4793
+  },
+  {
+   "key": "13/4051/3000",
+   "bytes": 208040,
+   "gzip": 154016,
+   "brotli": 152063,
+   "seats": 322,
+   "places": 561,
+   "ways": 5179
+  }
+ ],
+ "seats": {
+  "kept": 892,
+  "fromOsm": 892,
+  "fromLists": {},
+  "merged": 0,
+  "dropped": {
+   "railway platform": 13,
+   "same stop twice": 3,
+   "next to a bench": 6,
+   "no way near": 29,
+   "blocked": 14,
+   "level": 5,
+   "other level": 2
+  }
+ },
+ "places": {
+  "kept": 1263,
+  "dropped": {
+   "level": 14,
+   "access": 2,
+   "indoor": 6,
+   "no path in park": 42,
+   "blocked": 5,
+   "no way near": 1
+  }
+ },
+ "waysDropped": {
+  "cycle path": 242,
+  "foot not allowed": 93,
+  "road tunnel": 60,
+  "access": 255,
+  "driveway": 67,
+  "main road without a pavement": 14,
+  "moving walkway": 50,
+  "indoor": 30
+ }
+}
